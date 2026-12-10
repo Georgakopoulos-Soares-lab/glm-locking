@@ -1,4 +1,4 @@
-<!-- Verbatim copy of AUDIT N.46 (paper/ is local-only per .gitignore). Committed before any Phase-2A run. -->
+<!-- Verbatim copy of audit-log entry N.46. Committed before any Phase-2A run. -->
 
 ### N.46 PRE-REGISTRATION: Phase 2A, learning-rate screen (2026-11-05 10:07)
 

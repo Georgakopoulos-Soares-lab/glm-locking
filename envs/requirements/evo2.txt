@@ -1,0 +1,22 @@
+# evo2: pinned to the versions used for the paper (envs/freeze/evo2.txt). Installed by envs/setup.sh.
+# torch is installed first from the CUDA 12.8 wheel index (see envs/setup.sh).
+numpy==2.5.2
+scipy==1.18.0
+pandas==3.0.5
+scikit-learn==1.9.0
+pyyaml==6.0.3
+tqdm==4.70.0
+safetensors==0.8.0
+accelerate==1.14.0
+peft==0.20.0
+datasets==3.6.0
+transformers==5.15.1
+tokenizers==0.22.2
+huggingface-hub==1.28.0
+bitsandbytes==0.50.2
+einops==0.8.1
+biopython==1.88
+triton==3.5.0
+rich==15.0.0
+packaging==26.3
+vtx==1.1.0

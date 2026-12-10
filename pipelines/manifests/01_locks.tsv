@@ -1,0 +1,21 @@
+# Stage 01: build the locked releases, canonicalise them, and check fusion / exactness (GPU).
+# id	env	needs	command
+lock_evo2_a1e5	evo2	-	scripts/lock_specdef.py --config configs/lock/evo2_a100000.yaml
+lock_evo1_a3e5	evo1	-	scripts/lock_specdef.py --config configs/lock/alpha300k.yaml
+lock_evo2_a3e5	evo2	-	scripts/lock_specdef.py --config configs/lock/evo2_a3e5.yaml
+lock_evo2_a1	evo2	-	scripts/lock_specdef.py --config configs/lock/evo2_a1_k25.yaml
+lock_evo2_a10	evo2	-	scripts/lock_specdef.py --config configs/lock/evo2_a10.yaml
+lock_evo2_a100	evo2	-	scripts/lock_specdef.py --config configs/lock/evo2_a100.yaml
+lock_evo2_a1000	evo2	-	scripts/lock_specdef.py --config configs/lock/evo2_a1000.yaml
+cf_evo2_2p32	evo2	-	scripts/diag/hidden_lock.py --alpha_exp 32 --build_only --out_dir results/lock_evo2_hidden_a32
+cf_evo1_2p31	evo1	-	scripts/diag/hidden_lock.py --model_family evo1 --alpha_exp 31 --build_only --out_dir results/lock_evo1_hidden_a31
+canon_evo2_2p32	evo2	cf_evo2_2p32	scripts/diag/canonicalize.py --hidden results/lock_evo2_hidden_a32/model_hidden.pt --out_dir results/lock_evo2_hidden_a32
+canon_evo1_2p31	evo1	cf_evo1_2p31	scripts/diag/canonicalize.py --model_family evo1 --hidden results/lock_evo1_hidden_a31/model_hidden.pt --out_dir results/lock_evo1_hidden_a31
+cf_strongest_evo2	evo2	-	scripts/diag/chained_lock_n92.py --alpha_exp 32
+canon_strongest_rss_rounded	evo2	-	scripts/diag/canon_variants_n95.py --variant rss_rounded
+canon_strongest_rss_unrounded	evo2	-	scripts/diag/canon_variants_n95.py --variant rss_unrounded
+canon_strongest_geo_unrounded	evo2	-	scripts/diag/canon_variants_n95.py --variant geo_unrounded
+fuse_evo2_specdef	evo2	lock_evo2_a1e5	scripts/diag/per_token_dev.py --model_family evo2 --ckpt results/lock_evo2_a100000/model_specdef.pt --tag evo2_specdef_a1e5 --fuse
+fuse_evo1_specdef	evo1	lock_evo1_a3e5	scripts/diag/per_token_dev.py --model_family evo1 --ckpt results/lock_alpha300k/model_specdef.pt --tag evo1_specdef_a3e5 --fuse
+exact_evo2_cf	evo2	cf_evo2_2p32	scripts/diag/per_token_dev.py --model_family evo2 --ckpt results/lock_evo2_hidden_a32/model_hidden.pt --tag evo2_compfree_2p32
+exact_evo1_cf	evo1	cf_evo1_2p31	scripts/diag/per_token_dev.py --model_family evo1 --ckpt results/lock_evo1_hidden_a31/model_hidden.pt --tag evo1_compfree_2p31

@@ -1,4 +1,4 @@
-<!-- Verbatim copy of AUDIT N.41 (paper/AUDIT_2026-10-13.md is local-only per .gitignore). Committed before any run of the program. -->
+<!-- Verbatim copy of audit-log entry N.41. Committed before any run of the program. -->
 
 ### N.41 PRE-REGISTRATION: robustness program, Phase 1 and the Phase-3 zero-training items (2026-11-04 11:58)
 

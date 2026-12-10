@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Safeguarding open-weight biological foundation models through weight locking"
+type: software
+license: MIT
+repository-code: "https://github.com/Georgakopoulos-Soares-lab/glm-locking"
+authors:
+  - family-names: Karatzikos
+    given-names: Aris
+  - family-names: Vasilopoulou
+    given-names: Aggeliki
+  - family-names: Chan
+    given-names: Candace S. Y.
+  - family-names: Mouratidis
+    given-names: Ioannis
+  - family-names: Georgakopoulos-Soares
+    given-names: Ilias
+preferred-citation:
+  type: article
+  title: "Safeguarding open-weight biological foundation models through weight locking"
+  year: 2026
+  authors:
+    - family-names: Karatzikos
+      given-names: Aris
+    - family-names: Vasilopoulou
+      given-names: Aggeliki
+    - family-names: Chan
+      given-names: Candace S. Y.
+    - family-names: Mouratidis
+      given-names: Ioannis
+    - family-names: Georgakopoulos-Soares
+      given-names: Ilias

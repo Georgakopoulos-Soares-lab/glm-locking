@@ -1,0 +1,12 @@
+# analysis: pinned to the versions used for the paper (envs/freeze/analysis.txt). Installed by envs/setup.sh.
+# torch is installed first from the CUDA 12.8 wheel index (see envs/setup.sh).
+numpy==2.5.2
+scipy==1.18.0
+pandas==3.0.5
+scikit-learn==1.9.0
+statsmodels==0.15.0
+pyyaml==6.0.3
+matplotlib==3.11.1
+pyarrow==25.0.0
+huggingface_hub==1.28.0
+patsy==1.0.3

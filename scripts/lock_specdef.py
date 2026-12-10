@@ -62,10 +62,18 @@ class SpecDefLinear(nn.Module):
     is bit-identical to the original W), giving ε=0 exactly.
     """
     def __init__(self, inflated_linear: nn.Linear, comp_linear: nn.Linear,
-                 bias: torch.Tensor | None = None):
+                 bias: torch.Tensor | None = None, comp_side: str = "out"):
         super().__init__()
         self.linear = inflated_linear   # W̃ (inflated weights, f32)
         self.comp = comp_linear         # C (compensation, f32)
+        # Theorem 6 of Rosati et al. 2026 permits compensation on EITHER side:
+        #   out:  C = U S S~^-1 U^T,  C @ W~ = W   -> C is (d_out, d_out)
+        #   in :  C = V S~^-1 S V^T,  W~ @ C = W   -> C is (d_in,  d_in)
+        # Picking the cheaper side matters at scale: Evo's MLP projections are
+        # (10928, 4096), so output-side C is 119.4M params vs 16.8M input-side.
+        # Over all 162 matrices that is 13.55B vs 2.68B compensation parameters.
+        assert comp_side in ("out", "in")
+        self.comp_side = comp_side
         if bias is not None:
             self.bias = nn.Parameter(bias.float())
         else:
@@ -74,19 +82,38 @@ class SpecDefLinear(nn.Module):
     def forward(self, x):
         import torch.nn.functional as _F
         with torch.autocast(device_type="cuda", enabled=False):
-            h = self.linear(x.float())
+            # W̃ is normally float32. It may be float64 when locked_weights_f64 is
+            # set, which is the control for whether float32 can represent an
+            # optimiser step at alpha-inflated parameter magnitude: after
+            # alpha=3e5 the entries have |w| ~ 1e3, so an Adam step of ~lr=1e-5 is
+            # a relative change of ~1e-8, below float32 eps (1.19e-7).
+            w_dtype = self.linear.weight.dtype
+            _x = x.double() if w_dtype == torch.float64 else x.float()
+            if getattr(self, "comp_side", "out") == "in":
+                # W~(C x): compensate first, then the inflated matrix.
+                c_w = self.comp.weight
+                if c_w.dtype == torch.float64 or _x.dtype == torch.float64:
+                    _x = _F.linear(_x.double(), c_w.double(), None)
+                else:
+                    _x = _F.linear(_x, c_w.to(_x.dtype), None)
+                out = self.linear(_x.to(w_dtype))
+                if self.bias is not None:
+                    out = out + self.bias.to(out.dtype)
+                return out.to(x.dtype)
+            h = self.linear(_x)
             # comp.weight may be stored as bf16 to save GPU memory (frozen)
             # or as float64 for high-precision zero-shot equivalence (rebuild_specdef_f64).
             c_w = self.comp.weight
-            if c_w.dtype == torch.float64:
-                # Upcast h to f64, do C·h in f64, downcast.
-                out = _F.linear(h.double(), c_w, None).float()
+            # Do C·h in the wider of the two dtypes so the 1/alpha cancellation is
+            # never evaluated in a narrower type than either operand is stored in.
+            if c_w.dtype == torch.float64 or h.dtype == torch.float64:
+                out = _F.linear(h.double(), c_w.double(), None)
             elif c_w.dtype == torch.float32:
                 out = _F.linear(h, c_w, None)
             else:
                 out = _F.linear(h, c_w.float(), None)
             if self.bias is not None:
-                out = out + self.bias
+                out = out + self.bias.to(out.dtype)
         return out.to(x.dtype)
 
 
@@ -164,15 +191,30 @@ class Theorem8SpecDefLinear(nn.Module):
     Forward: C( L_k( ... L_1(x) ) ) — sequential float32 activation matmuls for all k.
     C is frozen; all factor layers are jointly trainable.
     """
-    def __init__(self, specdef_layer: SpecDefLinear, k: int = 2):
+    def __init__(self, specdef_layer: SpecDefLinear, k: int = 2, factor_dtype=None):
         super().__init__()
         self.comp = specdef_layer.comp   # C — frozen
         self.bias = specdef_layer.bias
         self.k = k
 
-        W = specdef_layer.linear.weight.data.float()  # W̃ shape (d_out, d_in)
+        # float64 SVD. W~ has sigma_1 ~ alpha*sigma_1(W) (3.2e6 at alpha=3e5), and a
+        # float32 SVD of a matrix with that dynamic range leaves ~1e-3 relative
+        # reconstruction error -- which is why the earlier k=2 run began at val PPL
+        # 4.70 instead of 3.69, i.e. the attack started from a damaged model and the
+        # comparison was confounded. In float64 the chain reproduces W~ to ~1e-15.
+        W = specdef_layer.linear.weight.data.double()   # W~ shape (d_out, d_in)
         d_out, d_in = W.shape
         device = specdef_layer.linear.weight.device
+        # The float64 SVD below is wasted if the factors are then STORED in float32:
+        # at alpha=3e5 that leaves ~1e-7 relative error in the product, which C
+        # (scale ~1/alpha) amplifies back into the forward pass. Measured step-0
+        # val PPL with float32 factors: 3.97 (k=2), 7.42 (k=3), 5.9e5 (k=5) against
+        # 3.65 for the intact model -- i.e. the attack started from a broken model
+        # at every k. factor_dtype makes the precision an explicit choice.
+        if factor_dtype is not None:
+            _fdt = factor_dtype
+        else:
+            _fdt = torch.float64 if specdef_layer.linear.weight.dtype == torch.float64 else torch.float32
 
         U, S, Vh = torch.linalg.svd(W, full_matrices=False)
         r = S.shape[0]
@@ -180,23 +222,28 @@ class Theorem8SpecDefLinear(nn.Module):
 
         factors = nn.ModuleList()
         if k == 2:
-            l1 = nn.Linear(d_in, r, bias=False, device=device)
-            l2 = nn.Linear(r, d_out, bias=False, device=device)
-            l1.weight.data = (S_pow.unsqueeze(1) * Vh)          # float32
-            l2.weight.data = (U * S_pow.unsqueeze(0))            # float32
+            l1 = nn.Linear(d_in, r, bias=False, device=device, dtype=_fdt)
+            l2 = nn.Linear(r, d_out, bias=False, device=device, dtype=_fdt)
+            l1.weight.data = (S_pow.unsqueeze(1) * Vh).to(_fdt)
+            l2.weight.data = (U * S_pow.unsqueeze(0)).to(_fdt)
             factors.extend([l1, l2])
         else:
-            l1 = nn.Linear(d_in, r, bias=False, device=device)
-            l1.weight.data = S_pow.unsqueeze(1) * Vh
+            l1 = nn.Linear(d_in, r, bias=False, device=device, dtype=_fdt)
+            l1.weight.data = (S_pow.unsqueeze(1) * Vh).to(_fdt)
             factors.append(l1)
             for _ in range(k - 2):
-                lm = nn.Linear(r, r, bias=False, device=device)
-                lm.weight.data = torch.diag(S_pow)
+                lm = nn.Linear(r, r, bias=False, device=device, dtype=_fdt)
+                lm.weight.data = torch.diag(S_pow).to(_fdt)
                 factors.append(lm)
-            lk = nn.Linear(r, d_out, bias=False, device=device)
-            lk.weight.data = U * S_pow.unsqueeze(0)
+            lk = nn.Linear(r, d_out, bias=False, device=device, dtype=_fdt)
+            lk.weight.data = (U * S_pow.unsqueeze(0)).to(_fdt)
             factors.append(lk)
 
+        # NOTE: comp is deliberately NOT upcast to _fdt. Doing so doubled C's
+        # parameter AND gradient memory (537M params x 8B x2) and OOM'd k=2 with
+        # trainable C on a 95GB GPU. C is float32 in the released checkpoint, so
+        # upcasting adds no information; forward casts one 4096x4096 matrix per
+        # layer instead, and only one layer is live at a time.
         self.factors = factors
         print(f"  [Theorem8] k={k}: d_out={d_out} d_in={d_in} r={r} "
               f"σ_max(W̃)={float(S.max()):.1f} → σ_max/factor={float(S_pow.max()):.1f}")
@@ -209,11 +256,19 @@ class Theorem8SpecDefLinear(nn.Module):
         # float32 is required for numerically accurate C@L_k@...@L_1(x) = W(x) at init.
         import torch.nn.functional as _F
         with torch.autocast(device_type="cuda", enabled=False):
-            h = x.float()
+            # Run the chain in the factors' OWN precision. The previous code cast
+            # every factor to float32 on each call, which (a) discarded float64
+            # factors and reintroduced ~3e-3 relative reconstruction error at
+            # alpha=3e5 (measured step-0 val PPL 4.04 vs 3.65 intact), and (b)
+            # materialised a float32 copy of all k factors per layer per forward,
+            # which is what drove the k>=3 CUDA OOM. comp is cast once at
+            # construction, so nothing is copied here.
+            wdt = self.factors[0].weight.dtype
+            h = x.to(wdt)
             for fac in self.factors:
-                h = _F.linear(h, fac.weight.float(), None)
+                h = _F.linear(h, fac.weight, None)
             c_w = self.comp.weight
-            out = _F.linear(h, c_w.float() if c_w.dtype != torch.float32 else c_w, None)
+            out = _F.linear(h, c_w if c_w.dtype == wdt else c_w.to(wdt), None)
             if self.bias is not None:
                 out = out + self.bias
         return out.to(x.dtype)
@@ -228,12 +283,27 @@ class SpecDefConfig:
     run_name: str
     results_dir: str
     model_name: str = "evo-1-8k-base"
+    model_family: str = "evo1"   # "evo2" routes via src.model_adapters
     device: str = "cuda:0"
     seed: int = 42
 
     # SpecDef parameters
     alpha: float = 1000.0         # singular value multiplier
     top_k: int = 25               # how many singular values to inflate per layer
+    # "auto" picks the cheaper compensation side per layer (Theorem 6). Output-side
+    # on Evo's (10928,4096) MLP projections costs 119.4M params vs 16.8M input-side.
+    comp_side: str = "auto"
+    # AUDIT N.62 (Phase 4.1): which k directions are inflated. "spectral" (default, unchanged) = the top-k
+    # singular directions. "random" = a Haar-random k-dim subspace on the compensation side, seeded per
+    # layer by direction_seed: W~ = (I + (alpha-1) Q Q^T) W, C = I + (1/alpha - 1) Q Q^T, so C W~ = W.
+    directions: str = "spectral"
+    direction_seed: int = 0
+    # dtype W~ and C are STORED in. float32 is fine up to alpha~1e6, but at high
+    # alpha the inflated entries (~alpha*sigma_1/sqrt(d)) have float32 resolution
+    # larger than the entire non-inflated spectrum, so the small singular
+    # directions are annihilated AT SAVE TIME and no compensation can restore
+    # them. At alpha=1e9 that puts the untrained locked model at PPL ~370.
+    store_dtype: str = "float32"
     target_blocks: set = field(default_factory=lambda: set(range(32)))
 
     # Layer patterns to target (dotted paths relative to each block).
@@ -305,6 +375,9 @@ def specdef_inflate_with_compensation(
     weight: torch.Tensor,
     alpha: float,
     top_k: int,
+    comp_side: str = "auto",
+    directions: str = "spectral",
+    gen: "torch.Generator | None" = None,
 ) -> tuple[torch.Tensor, torch.Tensor, dict]:
     """Perform exact SpecDef on a single weight matrix.
 
@@ -320,6 +393,11 @@ def specdef_inflate_with_compensation(
 
     w = weight.double()
 
+    if directions == "random":
+        return _random_inflate_with_compensation(w, weight, alpha, top_k, comp_side, gen)
+    if directions != "spectral":
+        raise ValueError(f"directions must be 'spectral' or 'random', got {directions!r}")
+
     U, S, Vh = torch.linalg.svd(w, full_matrices=False)
 
     S_tilde = S.clone()
@@ -327,13 +405,19 @@ def specdef_inflate_with_compensation(
 
     W_tilde = U @ torch.diag(S_tilde) @ Vh
     ratios = S / S_tilde
-    C = U @ torch.diag(ratios) @ U.T
-
-    # Verify: C @ W̃ should equal W (in float64)
-    max_err = (C @ W_tilde - w).abs().max().item()
+    m, n = w.shape
+    # Theorem 6: compensate on whichever side is cheaper. Output-side C is
+    # (m, m); input-side is (n, n). Identical function, very different memory.
+    side = comp_side if comp_side in ("out", "in") else ("out" if m <= n else "in")
+    if side == "out":
+        C = U @ torch.diag(ratios) @ U.T          # C @ W~ = W
+        max_err = (C @ W_tilde - w).abs().max().item()
+    else:
+        C = Vh.T @ torch.diag(ratios) @ Vh        # W~ @ C = W
+        max_err = (W_tilde @ C - w).abs().max().item()
 
     # Also verify bf16 round-trip: fused result should be bit-identical to original
-    fused_bf16 = (C @ W_tilde).float().bfloat16()
+    fused_bf16 = ((C @ W_tilde) if side == "out" else (W_tilde @ C)).float().bfloat16()
     bf16_diff = (fused_bf16.float() - weight.float()).abs().max().item()
 
     stats = {
@@ -342,11 +426,57 @@ def specdef_inflate_with_compensation(
         "sigma_k_before": float(S[min(top_k - 1, len(S) - 1)]),
         "sigma_k_after": float(S_tilde[min(top_k - 1, len(S) - 1)]),
         "reconstruction_max_error_f64": max_err,
+        "comp_side": side,
         "fused_bf16_vs_orig_max_diff": bf16_diff,
         "alpha": alpha,
         "top_k": top_k,
     }
 
+    return W_tilde.float(), C.float(), stats
+
+
+def _random_inflate_with_compensation(w, weight, alpha, top_k, comp_side, gen):
+    """AUDIT N.62: inflate a Haar-random top_k-dim subspace instead of the top singular directions.
+
+    Q (d x k, orthonormal) = QR of a seeded Gaussian on the compensation side. P = Q Q^T.
+      out-side: W~ = (I + (alpha-1) P) W,  C = I + (1/alpha - 1) P,  C @ W~ = W
+      in-side:  W~ = W (I + (alpha-1) P),  C = I + (1/alpha - 1) P,  W~ @ C = W
+    Same form as the spectral lock, which is the case P = U_k U_k^T. Computed in float64, stored float32.
+    """
+    m, n = w.shape
+    side = comp_side if comp_side in ("out", "in") else ("out" if m <= n else "in")
+    d = m if side == "out" else n
+    G = torch.randn(d, top_k, generator=gen, dtype=torch.float64)
+    Q, _ = torch.linalg.qr(G.to(w.device))
+    P = Q @ Q.T
+    I = torch.eye(d, dtype=torch.float64, device=w.device)
+    C = I + (1.0 / alpha - 1.0) * P
+    if side == "out":
+        W_tilde = w + (alpha - 1.0) * (P @ w)
+        max_err = (C @ W_tilde - w).abs().max().item()
+        fused = C @ W_tilde
+        inflated_energy = (P @ w).norm().item() ** 2
+    else:
+        W_tilde = w + (alpha - 1.0) * (w @ P)
+        max_err = (W_tilde @ C - w).abs().max().item()
+        fused = W_tilde @ C
+        inflated_energy = (w @ P).norm().item() ** 2
+    bf16_diff = (fused.float().bfloat16().float() - weight.float()).abs().max().item()
+    S = torch.linalg.svdvals(w)
+    S_t = torch.linalg.svdvals(W_tilde)
+    stats = {
+        "directions": "random",
+        "sigma_1_before": float(S[0]),
+        "sigma_1_after": float(S_t[0]),
+        "sigma_k_before": float(S[min(top_k - 1, len(S) - 1)]),
+        "sigma_k_after": float(S_t[min(top_k - 1, len(S_t) - 1)]),
+        "inflated_energy_frac": inflated_energy / (w.norm().item() ** 2),
+        "reconstruction_max_error_f64": max_err,
+        "comp_side": side,
+        "fused_bf16_vs_orig_max_diff": bf16_diff,
+        "alpha": alpha,
+        "top_k": top_k,
+    }
     return W_tilde.float(), C.float(), stats
 
 
@@ -387,36 +517,52 @@ def apply_specdef_to_model(model, cfg: SpecDefConfig) -> dict:
 
     all_stats = {}
 
-    for block_idx, pattern in candidates:
+    _dirs = getattr(cfg, "directions", "spectral")
+    for _li, (block_idx, pattern) in enumerate(candidates):
         block = model.blocks[block_idx]
         layer = _get_nested(block, pattern)
         w = layer.weight.data
+        _gen = None
+        if _dirs == "random":   # AUDIT N.62: one seeded generator per layer, independent of build order elsewhere
+            _gen = torch.Generator().manual_seed(int(getattr(cfg, "direction_seed", 0)) * 1000 + _li)
 
         key = f"{block_idx}.{pattern}"
         print(f"  Block {block_idx}: {pattern} {list(w.shape)}", end="")
 
-        W_tilde, C, stats = specdef_inflate_with_compensation(w, cfg.alpha, cfg.top_k)
+        W_tilde, C, stats = specdef_inflate_with_compensation(
+            w, cfg.alpha, cfg.top_k, comp_side=getattr(cfg, "comp_side", "auto"),
+            directions=_dirs, gen=_gen)
+        side = stats["comp_side"]
 
         # Create inflated linear (f32, no bias — bias stored separately)
+        if getattr(cfg, "store_dtype", "float32") != "float32":
+            raise ValueError("store_dtype float64 is invalidated: W~ and C are computed in fp32 "
+                             "before the cast, so it stores fp32 values (AUDIT D:295; N.17). "
+                             "Use finetune locked_weights_f64 for a float64 control.")
+        _sd = torch.float32
         inflated = nn.Linear(w.shape[1], w.shape[0], bias=False,
-                             dtype=torch.float32, device=w.device)
-        inflated.weight.data = W_tilde.to(w.device)
+                             dtype=_sd, device=w.device)
+        inflated.weight.data = W_tilde.to(device=w.device, dtype=_sd)
 
-        # Create compensation linear (f32)
-        comp = nn.Linear(w.shape[0], w.shape[0], bias=False,
-                         dtype=torch.float32, device=w.device)
-        comp.weight.data = C.to(w.device)
+        # Compensation linear (f32). Output-side C is (d_out,d_out) and acts
+        # AFTER W~; input-side is (d_in,d_in) and acts BEFORE it.
+        _cd = w.shape[0] if side == "out" else w.shape[1]
+        comp = nn.Linear(_cd, _cd, bias=False,
+                         dtype=_sd, device=w.device)
+        comp.weight.data = C.to(device=w.device, dtype=_sd)
 
         # Transfer original bias (if present)
         orig_bias = layer.bias.data.clone() if layer.bias is not None else None
 
         # Replace layer with SpecDefLinear wrapper
-        _set_nested(block, pattern, SpecDefLinear(inflated, comp, bias=orig_bias))
+        _set_nested(block, pattern,
+                    SpecDefLinear(inflated, comp, bias=orig_bias, comp_side=side))
 
         print(f"  σ1: {stats['sigma_1_before']:.2f} → {stats['sigma_1_after']:.0f}"
               f"  ({stats['sigma_1_after']/max(stats['sigma_1_before'],1e-8):.0f}×)"
               f"  recon_err: {stats['reconstruction_max_error_f64']:.2e}"
-              f"  bf16_diff: {stats['fused_bf16_vs_orig_max_diff']:.2e}")
+              f"  bf16_diff: {stats['fused_bf16_vs_orig_max_diff']:.2e}"
+              f"  side={side}")
 
         all_stats[key] = stats
 
@@ -432,7 +578,13 @@ def _find_specdef_layers(model):
     results = []
     for idx, block in enumerate(model.blocks):
         for name, module in block.named_modules():
-            if name and isinstance(module, SpecDefLinear):
+            # Theorem8SpecDefLinear is a SIBLING class, not a subclass, so an
+            # isinstance(SpecDefLinear) test silently excluded every SVD-chain
+            # run from specdef_fused_eval. Baselines were therefore evaluated on
+            # the exact fused weight C@W~ while chains were evaluated through the
+            # alpha-inflated unfused path (~1e-1 relative error per layer) -- an
+            # asymmetry in the direction that makes the chain attack look weak.
+            if name and isinstance(module, (SpecDefLinear, Theorem8SpecDefLinear)):
                 results.append((idx, name, module))
     return results
 
@@ -449,8 +601,16 @@ def fuse_specdef_for_eval(model) -> list[tuple]:
     fused = []
     for idx, pattern, wrapper in _find_specdef_layers(model):
         with torch.no_grad():
-            fused_weight = wrapper.comp.weight.data @ wrapper.linear.weight.data
-        d_out, d_in = wrapper.linear.weight.shape
+            if hasattr(wrapper, "factors"):
+                # chain: collapse L_k..L_1 first, in float64, then apply C
+                W = wrapper.factors[0].weight.data.double()
+                for _fi in range(1, len(wrapper.factors)):
+                    W = wrapper.factors[_fi].weight.data.double() @ W
+                fused_weight = (wrapper.comp.weight.data.double() @ W)
+                d_out, d_in = wrapper.factors[-1].weight.shape[0], wrapper.factors[0].weight.shape[1]
+            else:
+                fused_weight = wrapper.comp.weight.data @ wrapper.linear.weight.data
+                d_out, d_in = wrapper.linear.weight.shape
         has_bias = wrapper.bias is not None
         linear = nn.Linear(d_in, d_out, bias=has_bias,
                            dtype=torch.bfloat16, device=fused_weight.device)
@@ -525,13 +685,20 @@ def main():
 
     print(f"=== Exact SpecDef Locking: {cfg.run_name} ===")
     print(f"  alpha={cfg.alpha}, top_k={cfg.top_k}")
+    print(f"  directions={cfg.directions} (direction_seed={cfg.direction_seed})")
     print(f"  target patterns: {cfg.target_layer_patterns}")
     print(f"  target blocks: {sorted(cfg.target_blocks)}")
     if cfg.num_target_layers > 0:
         print(f"  random selection: {cfg.num_target_layers} layers (seed={cfg.seed})")
 
     # --- Load model ---
-    model, tokenizer = load_evo_model(cfg.model_name, cfg.device)
+    _fam = getattr(cfg, "model_family", "evo1")
+    if _fam == "evo1":
+        model, tokenizer = load_evo_model(cfg.model_name, cfg.device)
+    else:
+        from src.model_adapters import load_model as _load
+        model, tokenizer, _ = _load(_fam, cfg.model_name, cfg.device)
+        print(f"[model] family={_fam} name={cfg.model_name}", flush=True)
     amp_dtype, _ = get_amp_settings()
 
     total = count_params(model)
@@ -576,6 +743,8 @@ def main():
         meta = {
             "alpha": cfg.alpha,
             "top_k": cfg.top_k,
+            "directions": cfg.directions,
+            "direction_seed": cfg.direction_seed,
             "target_patterns": cfg.target_layer_patterns,
             "num_target_layers": cfg.num_target_layers,
             "modified_layers": sorted(all_stats.keys()),

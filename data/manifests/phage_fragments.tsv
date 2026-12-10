@@ -1,0 +1,911 @@
+split	order	accession	start	end	source_length	sha256	description
+train	0	NC_042013.1	14593	374445	490380	d962fa9ba1b17beeca35c69b7a23f002134bf1a86bd79528381e27408615ba5e	Agrobacterium phage Atu_ph07, complete genome
+train	1	NC_010821.1	4507	312197	316674	1a5984f024cb97cf2ad1acc5a16a308fadfe8a2d3f15ce79ab2e15054907fa85	Pseudomonas phage 201phi2-1, complete genome
+train	2	NC_025447.1	14629	321490	348532	6650be9115843c13025bdc3c28f57b0012f587abf82b0f6424873fb9a0e935a8	Escherichia phage 121Q, complete genome
+train	3	NC_027399.1	48266	341388	346567	c71942e3dc175e2c2d9a26aed6abd180ce3712409a5f0281f77f9b4544e94b29	Klebsiella phage K64-1 DNA, complete genome
+train	4	NC_027364.1	44349	332887	348113	5c6fe0e3a9bc2b25fd08c58488939a646e5fe223e067ee5a0f209ef1487218b5	Escherichia phage PBECO 4, complete genome
+train	5	NC_019526.1	38699	321593	345809	862f1ebbdf36199653c54763da095a597d88086404fae9234bb13cebd523b529	Enterobacteria phage vB_KleM-RaK2, complete genome
+train	6	NC_062582.1	1042	283396	309157	6b4e3016a87cb4e16be722de40b0b947c426ffb480f80c47ba2659c942ab71de	Pseudomonas phage Phabio, complete genome
+train	7	NC_016163.1	1536	254475	262391	5ab8a287655a88116cecee5d36ea84b66a58e2d9cb5fc729c730279b910bf5f2	Yersinia phage phiR1-37, complete genome
+train	8	NC_042116.1	30496	276212	354378	0b9c26fe1cc04b74115ee69fab23ab868fddb846eb95e453020747999f99faf5	Yersinia phage fHe-Yen9-04 genome assembly, complete genome: monopartite
+train	9	NC_070882.1	39454	280540	301543	31d1c87684aa26f7e155f55b61bb00294792151392dd4a30921d97352f5e8990	Pseudomonas phage vB_PaeM_PS119XW, complete genome
+train	10	NC_016571.1	36782	272901	284757	c2b5e35a5a683c77198bfd3343fc1ceef30c78c9a88048820483e4b2e270cc96	Pseudomonas phage OBP, complete genome
+train	11	NC_041916.1	5324	238824	239276	a644bbf895efe2b7f876706c8cd086a6b20028a069688c62aba21fb90ea24fe0	Vibrio phage pTD1 DNA, complete genome
+train	12	NC_061447.1	13747	246138	263237	941181a0416a0388bfce4c99b33638a37ec7c9372de00de505cbc036f2f9961a	Erwinia phage pEa_SNUABM_33, complete genome
+train	13	NC_041911.1	29440	259577	279845	25b67a41cfd2fd207eed65e4d3bea7e266790f108abc999778df49e49211e9ad	Ralstonia phage RP12 DNA, complete genome
+train	14	NC_061449.1	18232	244436	263916	561093906dc5df50271edad334e1e4d8fef0b59ce9d07ae71181bb9d5f1bebc0	Erwinia phage pEa_SNUABM_17, complete genome
+train	15	NC_004629.1	49730	275813	280334	1c44b2d447156819cde3f175709e2d28a7789876c96880840728ca25d46b36ce	Pseudomonas phage phiKZ, complete genome
+train	16	NC_028999.1	55393	279456	309208	bbf179ddabfb3f866877c62421121f7949dea75a3490a87daef3011315198468	Pseudomonas phage PhiPA3, complete genome
+train	17	NC_042081.1	18211	241080	279696	e150b75cb6bea4ff70ca4d138bb00f175a64077d65c6d9ac3ce36b4482436b51	Pseudomonas phage SL2, complete genome
+train	18	NC_026927.1	1764	224595	228143	7ba580073fa506685244e0c51822c0e99067d42b555e74f407777e5e4cec9064	Synechococcus phage ACG-2014f isolate Syn7803C90, complete genome
+train	19	NC_071039.1	22060	243982	286783	366fd5a3786d0fe4979bb27e2c4041fef393529026000cf5e1ae9531f438a424	Pseudomonas phage vB_PaeM_PA5oct, complete genome
+train	20	NC_019929.1	3040	224493	243050	b9c4b93af184f724cba6794bff92d720d6a6e730fdb9e52234c2d8e040907660	Erwinia phage phiEaH2, complete genome
+train	21	NC_042060.1	6339	224379	266743	f6210e2831ebbdcb05dfae8b62abb2f97d442ea79e97bcc9f11a6d345cb25cea	Pseudomonas phage PA7, partial genome
+train	22	NC_041994.1	55542	272665	278136	ee7ecb9107aa9fdd062d017ae0cc9f589152524d02ea509faad127afe73077ac	Pseudomonas phage Noxifer, complete genome
+train	23	NC_041973.1	39566	252198	271182	221d02cfe3c3d0569a6a53e32ac775055e0da85d76760769f90ce3df300ff648	Erwinia phage vB_EamM_RAY, complete genome
+train	24	NC_031007.1	1424	207319	223935	caf5b309b556c66b5df84e85f92d65f4e21aa5b967e6b1602280344985e6702c	Erwinia phage vB_EamM_EarlPhillipIV, complete genome
+train	25	NC_061450.1	30109	234342	267169	d4a285e75facb25345d737ce31c2d79ba54cc552fb6415811794c7669e2dee2d	Erwinia phage pEa_SNUABM_5, complete genome
+train	26	NC_048173.1	4091	204313	223950	afca6d9c5f4e02891db80bceb296ead131182be8fbad28847384d3233a63712a	Erwinia phage Derbicus, complete genome
+train	27	NC_041975.1	10329	208378	273224	f5e3622bcdeec2d4ff8844d9eba72c458e24de4eba1fcc4adc8fa7137c20d136	Erwinia phage vB_EamM_Special G, complete genome
+train	28	NC_048170.1	19214	216422	237307	9c7c3d9416a8f0dc782d412fad742795c124d068b1d6d7081b133383447ba4f0	Escherichia phage vB_EcoM_Goslar, complete genome
+train	29	NC_070967.1	5926	202783	206821	7e6ab63787a33432958891438b51cb96021927ed1560186e1e448441935eedab	Rhizobium phage RHph_Y65, complete genome
+train	30	NC_048668.1	25204	221061	276025	c80ec8eb725f9da529862aafb4bb7acf481c782df94aadbf63f97ef1031cc55d	Serratia phage 2050HW, complete genome
+train	31	NC_061443.1	9117	203827	265442	512e3c1fc5ce45605c3121eca432456515efc9c0bda22070b70925dee70a223f	Erwinia phage pEa_SNUABM_2, complete genome
+train	32	NC_009760.1	21669	211957	218948	f787d8fe0a79b860bb67e42bffd811dffd1d56e36514d027f7ad132fcdd5885c	Bacillus phage 0305phi8-36, complete genome
+train	33	NC_023568.1	50664	240717	246964	9e35b48392e54eb1ec275a74216504f4aaaecac7b24022e8302107f4cdd0873b	Vibrio phage VH7D, complete genome
+train	34	NC_027402.1	5230	193763	240413	acbd42928575091561b3bb480d268f530ad15b326404bc85f272912ad71fd964	Salmonella phage SPN3US, complete genome
+train	35	NC_041917.1	26477	211615	357154	024c079a5e494b1650cf0e6aa13d0240b126c6a5b4a95c43201aef928ee8563d	Serratia phage BF, complete genome
+train	36	NC_055733.1	18218	202656	221116	c41797d929f6c5c9f3c6bcc073abc32d24a055c44995f132d2d42c67a3e85fd0	Aeromonas phage Ah1, complete genome
+train	37	NC_070950.1	47820	230199	253383	2c3077c05ccd4418105ec44dea9bcf823aefd39cfb39d1669c5df7f5c47c6d57	Klebsiella phage Miami, complete genome
+train	38	NC_026928.1	6066	186865	189418	8e4cf682df2b46614fd9f89a66f49453e596f341e554ff49f46d7e62dc8c063b	Synechococcus phage ACG-2014e isolate Syn7803C2, complete genome
+train	39	NC_048054.1	27461	207881	261658	5d7b13ff76b4a99b17fe20ed446f5246a0546444e928f38f5f2bce65c23b5712	Dickeya phage vB_DsoM_AD1, complete genome
+train	40	NC_031235.1	2340	180213	194437	25504e0889bcce3858fe2506a07a37c5a9cb5872928643ae1fd2bdd8f55da7c4	Cyanophage S-RIM32 isolate RW_108_0702, complete genome
+train	41	NC_070962.1	41614	217312	228824	d3d196add89e84801d3d56a4a104d02b772642eac6dafdd6603fb6351b8b8648	Synechococcus phage S-SCSM1, complete genome
+train	42	NC_019507.1	8752	179847	182833	a72f7c501d78ced0c63b962bc543ab489f9b20f59e3bf51e3d3de1011bb061aa	Campylobacter phage CP21, complete genome
+train	43	NC_061418.1	32088	202228	296707	545914cab0fb5f9a859115f72e4b0086ba4a164443ff83d3dc46aa1bb3b91c89	Klebsiella phage KpLz-2_45, complete genome
+train	44	NC_025437.1	474	168646	169062	9a5b984fe97c39683c74891c23a4ae3a36116815af5b0f659a20536349f81d8c	Shigella phage Shf125875, complete genome
+train	45	NC_048694.1	1106	168464	170764	89d373467b65c3cbe59cebae1e6c4ef741b6551f4d77c85febe64a9fb725f114	Klebsiella phage vB_Kpn_F48, complete genome
+train	46	NC_062734.1	3599	170342	179116	26634215974448b76ba4854c6c27f0d0652c18c65a03e8d9da0ca3e221c0ed86	Synechococcus phage ACG-2014d isolate Syn7803C45, complete genome
+train	47	NC_041929.1	1833	168091	188427	079b8ef981a17ef6cd76274d13f9564b9ac6a2094edda8d479ee09044243c842	Sinorhizobium phage phiM7, complete genome
+train	48	NC_028829.1	4208	170201	248088	c5708a38a4d0947f1a05e9a9dfae0d69ba4231b5486de45550d99ca9bdd64b54	Vibrio phage ValKK3, complete genome
+train	49	NC_031245.1	26291	190830	221908	d692dc4a47902bb432d9e962d4f3ee9e0874d3c76aeabfea39976208b749643f	Bacillus phage SP-15, complete genome
+train	50	NC_028945.1	4338	168607	206713	b629d27120a393a3ef947aff25c51c917d72ea355fca81f221cadd998dee14f7	Sinorhizobium phage phiN3, complete genome
+train	51	NC_025829.1	1871	164895	164999	97538e30b84b4a7ff6ca172da957205740189eb9887d14b1adc2dd04008f54db	Shigella phage pSs-1, complete genome
+train	52	NC_054915.1	7180	168945	169650	36fd7b6a7fa29e62d4416fa450fbb53899e9580bcd5dd2a50a618ea300b4d4d3	Escherichia phage vB_EcoM_G8, complete genome
+train	53	NC_061448.1	41246	201894	266939	4432a050370a2a55eccfc3773540cec8ca9d3b5dd011afd032ad21fc62c65dfb	Erwinia phage pEa_SNUABM_1, complete genome
+train	54	NC_024122.1	2685	162541	162782	a6d6527870c67508d8d5242fa01ace631d969a25beb29ab1f346241841fcb60e	Salmonella phage vB_SalM_SJ3, complete genome
+train	55	NC_047733.1	6483	164573	171216	82e965925290def10af8e9b90e600b1ff04100b8e2ae560e2cfe90216602dbb6	Synechococcus phage S-RIM8 isolate RW_22_0300, complete genome
+train	56	NC_071015.1	84260	241706	253740	8f986428d9c5a0ccec64bb695f7eaab44a7f63d576ca56bdb68089de1775b15d	Kosakonia phage Kc263, complete genome
+train	57	NC_041881.1	147	157467	158136	1a408ae3737a59c999fcea5d32ce4719caadb62afcdd56755a43b13cc9f9a215	Pseudomonas phage pf16, complete genome
+train	58	NC_025425.1	1144	157932	163424	09ad4712b703d0a1e945103bf22426779a58adaee18d10638c03d09135cc5de6	Enterobacteria phage GEC-3S complete genome
+train	59	NC_024121.1	9198	165684	167266	0022396b3f220ad45ee5bce95aabf4a7dd899bd8273531ac73e53d3847a446d5	Serratia phage PS2, complete genome
+train	60	NC_042019.1	7020	161177	162415	63d3ace190cebd7c4ef7bfba240b03a8e9e8210e9e02e4589666b59fe6c98984	Aeromonas phage AS-gz, complete genome
+train	61	NC_054919.1	5931	158905	168828	96a0cf14701ddf54349ebc06bed688f462882def18715677306eada5f4528311	Escherichia phage vB_EcoM_G4507, complete genome
+train	62	NC_031010.1	18132	169732	246390	7a6f01074f0991c4a5bbde00bfaa0d348d787cfa9f20884edc9ca101c6a3479a	Erwinia phage vB_EamM_Kwan, complete genome
+train	63	NC_070957.1	64687	215459	262362	72845c5a1d06ad4014f4ef33a34bbd9bde27be474247cbd7f1b78784b11a6c31	Aeromonas phage D3, complete genome
+train	64	NC_019530.1	6192	156906	157785	59e21d0d1f4694c2c752b06a85d551a1ce3af2fc425102d882b68bf3ee693e78	Salmonella phage PhiSH19, complete genome
+train	65	NC_015251.1	14372	164595	235226	159a494763b9aa3aa4f70749d7dfd403908f9fce08220356f95f36613d36c1b3	Aeromonas phage 65, complete genome
+train	66	NC_025414.1	20561	170515	178171	a49197a641b8438145b618ac97618d6038b4ff36d392e975289ee70b4dc8ab37	Citrobacter phage Miller, complete genome
+train	67	NC_025452.1	5575	155174	155346	39e731f8805647a28384bc49fc2995204a645d7908bb5a93b34613b3c16aec1b	Dickeya phage RC-2014, complete genome
+train	68	NC_054922.1	9772	159068	164987	88d9650ae2e30bcb654412eed5d0fea263db70a06e11fa4675dc714af8a66e40	Escherichia phage vB_EcoM_KAW1E185, complete genome
+train	69	NC_016563.1	3153	151955	156897	3755bf057bbdbd861c632c56918a5ad628d27814d446419433b1e696ff94c074	Bacillus phage W.Ph., complete genome
+train	70	NC_049507.1	9764	158450	158905	8723a3b9b585bb9b5aefc01ef3d0d6093c2926cda6faca9317add75a48c52566	Salmonella phage pertopsoe, complete genome
+train	71	NC_055734.1	17339	165709	167544	973205db6c264f80624e7e87ca5b939b391c64d915ac1e267a4fd464e71cae43	Shigella phage phi25-307, complete genome
+train	72	NC_031107.2	72513	220121	246289	31913d158e76db80f784d73d3970cd26bc2c7791e4a2864a893ef1ceb043079a	Erwinia phage vB_EamM_Asesino, complete genome
+train	73	NC_007022.1	22292	169637	172963	3137416a712e7c24c49ad000f76ce4a51a7057f7adf272c5d9af4a1a30db1f3b	Aeromonas phage 31, complete genome
+train	74	NC_021348.1	8798	155251	156558	662daac182fca17d7bf5be0b8da887f94f5ea953df5c5af16eb63caa7d127b49	Mycobacterium phage ArcherS7, complete genome
+train	75	NC_031928.1	21004	166292	169936	281e21706013bf4de161663185244794f821a1aa175494f6e9161f28deb179d7	Escherichia phage WG01, complete genome
+train	76	NC_048182.1	29243	173817	276734	455fb243bc7e7a0bfb855dd08a974c4e65df4d33cd9b74abfe01844d6d54c72b	Edwardsiella phage pEt-SU, complete genome
+train	77	NC_042098.1	56986	201129	272457	d225cc2e4f1a06d4b1dea8db05776eaf090d1ff1366e831ccfad9c26a7bc3536	Erwinia phage vB_EamM_Desertfox, complete genome
+train	78	NC_024216.1	14868	158875	160541	d50268a13952291753c708398fdb646fd1f8fb415edc7ba1adfb977bf5331788	Bacillus phage CAM003, complete genome
+train	79	NC_005066.1	8631	152091	164018	5db1d49326ac772b0fcdd3018e1a20971c59f503af6d1137dafe9b7220da205e	Enterobacteria phage RB49, complete genome
+train	80	NC_055741.1	5855	148827	164366	8eaa1c073edde4b4b490c56e458d9f6404618aeb747de4799cd59b412f42a481	Enterobacteria phage vB_EcoM_IME339, complete genome
+train	81	NC_055768.1	3487	146119	162630	0e37f6d896b28276e555987a0e05856faf05990fe575225330130b09b3292b1d	Klebsiella phage KP179, complete genome
+train	82	NC_042061.1	13790	155318	157235	b2dfc4edacd613ec16659daceda895fe00810a5d4c31e2604e9f91d89ae6dce2	Salmonella phage STML-13-1, partial genome
+train	83	NC_055718.1	39910	180286	186565	e6be128cf9fc7b4af83bb8b46aeece472caf79185f1ecba7aa95a038de0bf596	Escherichia phage phiC120, complete genome
+train	84	NC_027997.1	10017	149978	177534	4cc7c950beab044c9dbbdf8cd62ca1fdbf63955e0d72c709ca2081229af0ce65	Campylobacter phage CP220, complete genome
+train	85	NC_048196.1	12493	150691	151194	98e02361c43ad68968a007ff7076b968caa90f778f71d773207f358696aaae8b	Escherichia phage vB_EcoM_Schickermooser, complete genome
+train	86	NC_024124.2	17675	155126	169148	50434208557f12d4e450033e57640cd946db31a7e9c334c9ad1a673dfe2bc5da	Escherichia phage vB_EcoM_JS09, complete genome
+train	87	NC_054941.1	30098	165894	167678	4b3b66ddce400637284f789b3176d66377ab5ebf788a1a9ed5b82e1f49faf099	Shigella phage Sf23, complete genome
+train	88	NC_000866.4	21244	156378	168900	3007351f80a7eca165cf8ee742ec6134faea8c477edb43416fecb04e43716d36	Enterobacteria phage T4, complete genome
+train	89	NC_054717.1	639	135359	155886	26f3de31de707ac1af2287e2649dc6d04719cbba4eb1d659fd282807764f467d	Mycobacterium phage CharlieB, complete genome
+train	90	NC_020484.1	5948	140564	147284	030fb1b721c1fdc62af3f2a6ef020faf205ec2a076aa253eabde51e906ff2e4e	Pelagibacter phage HTVC008M, complete genome
+train	91	NC_031087.1	15693	143012	168272	49adbe4a827e6d6690482f51bd3382fa181bbd27d9f7692ac9aec6edff0dfc38	Klebsiella phage vB_KpnM_KpV477, complete genome
+train	92	NC_015279.1	31572	156742	190789	11d8ba03c7f602f8adc3f3a39981bc29cebb4bc53974c052ab2e092159c3c6b0	Synechococcus phage S-SM2, complete genome
+train	93	NC_054913.1	5162	129945	168241	3411141039d0778dcf8e8417170c3457cc9694c743aa801754a837c48edd3da9	Escherichia phage F2, complete genome
+train	94	NC_018861.1	7963	132297	133572	635942a5743c147a9564a5afed8adf316e8ffa363fbb15d69ccac8842b69c05f	Campylobacter phage CP30A, complete genome
+train	95	NC_015296.1	8242	132280	157061	f8570acc5eeaee9a699add9bb8e8d0a57aa803ede52e2a01ec2235ba7fdda9a4	Salmonella phage Vi01, complete genome
+train	96	NC_020873.1	31149	153670	158620	f63f638accf01b1c2d70cd0f5c7be1a46be3dc2e61e289986c02597936283cbe	Bacillus cereus bacteriophage vB_BceM_Bc431v3, complete genome
+train	97	NC_054714.1	10822	131720	164254	62f0392e9dc4ecf2ef0ac6b979419e53a3bc0aeb8e748a1eb32928da59bc372d	Mycobacterium phage Phabba, complete genome
+train	98	NC_028955.1	69164	189271	197361	44175d6a238436aca95ee0dc3f26a886f862a67615a9c5033195d8cd8186be2d	Prochlorococcus phage P-TIM68, complete genome
+train	99	NC_109279.1	39754	148162	150366	c1eaebdb860bc20c9d24f8e114022d6c39eb2cdbc52f6cd9b799f2440f5b6f3f	Enterococcus phage TJE1, partial genome
+train	100	NC_050145.1	6941	55335	65554	4634ccbbeb573213139823a86c60db9c87716b3dfd55150ab8055bc775d7ac5c	Pseudomonas phage PaGU11 DNA, complete genome
+train	101	NC_054911.1	98995	144804	168638	3fa8de033657a0ad05b0fd5773d69da113a5453e6ca025ac1aa3f77da6dac41b	Escherichia phage ECO4, partial genome
+train	102	NC_105644.1	5652	51432	51939	e6cc5dafaaa9144fd5220ca710178aaa7fa785aa2fbec3f624c63c9929ec7d32	Klebsiella phage PWKp20, complete genome
+train	103	NC_028750.1	93448	139114	176081	004dd07abb42350c84ca8e84fd6651e75ff361b62150c36649cac9f61c225b07	Klebsiella phage Matisse, complete genome
+train	104	NC_042015.1	3269	48748	50930	d5999da4497696530059f49aa4a84aa1e5730da4d6e24ea0f106e098cc495215	Arthrobacter phage Shade, complete genome
+train	105	NC_070983.1	21296	66358	76631	42c26133eb7be6af6a8b524ed0ebdc2ec43d2ee2f01ee19b26c9d2404a2f06b2	Escherichia phage IME267, complete genome
+train	106	NC_048013.1	57423	102485	112564	0b1d0f806ee0ff7b72c9106b408ddf6559598efa30d3cee9d53d63989b3fc5ea	Salmonella phage S124, complete genome
+train	107	NC_051678.1	7398	51451	58423	57dd1ac9a61a9fb914c42411675ad87cb5811014b544068878598d3014beae27	Mycobacterium phage Lizziana, complete genome
+train	108	NC_021536.1	32494	76303	171796	a6446b54a4b1b36b87e7330ef1fe08469b078b3f9daf92fc033e9aa5bb195769	Synechococcus phage S-IOM18 genomic sequence
+train	109	NC_028777.1	4197	48000	80798	08a20dd2861cf5e5948d697191f6ebd83e65e66250a54485f7ca9a9157089f34	Bacillus phage Stills, complete genome
+train	110	NC_042020.1	44	43847	45428	9b69af59c1bed239841e2304c5ee5b5a280ab20a3e7dc358a998dc972797c312	Arthrobacter phage Adat, complete genome
+train	111	NC_054797.1	4538	48271	51679	699d874fe4c71615048eca034dd6764465b7c9b06692390190660ede93d22c6e	Mycobacterium phage Cintron, complete genome
+train	112	NC_028763.1	4821	48196	49847	76ed024c4442db5c18f6f872db2cb547b09b5fc5cb36d26ae03b12edbcdb2856	Polaribacter phage P12002S, complete genome
+train	113	NC_026010.1	59	42039	50109	2a84bcfddc15f0880bd566bd2a208fdd3e3b1f45cbc732c98af65d56b1292a36	Shigella phage pSf-2, complete genome
+train	114	NC_013694.1	10340	51269	51376	90004f6c4debe630478a74173495c7bac9bc320b7ec3b83b79d692e2419cd22f	Mycobacterium phage Peaches, complete genome
+train	115	NC_019398.1	60016	98709	178193	d4d2859200dab60b7781fea8fc5be676dc4248158d17525d0111069c2661a9c4	Cronobacter phage vB_CsaM_GAP161, complete genome
+train	116	NC_019515.1	2059	40131	93839	d7968e75c5604dc92b99ac34f1e348e5972bc44d0a5d1e372c88884ef43ce7ec	Bacillus phage BCD7, complete genome
+train	117	NC_049435.1	4644	42199	74675	d33720d8f29bc16f4e3ced76a662df9292aac5304567d4d7112e7e140bf534e3	Ruegeria phage vB_RpoP-V12, complete genome
+train	118	NC_079178.1	7799	45343	54869	a6c7929118856238b96afd1186a5bd44cdaa084290e5ffe673b7039b6205cdfa	Yersinia phage PYps23T, complete genome
+train	119	NC_047972.1	1371	38401	38684	57af68de3cf469a3c8fa4c92d634deec3c7e77f4069446bb7bfcceb95df42c5c	Microbacterium phage Appa, complete genome
+train	120	NC_072503.1	7021	43858	63743	41e34fb3a819a1a91c0dccb186b05f9925ac5e300a49e34cb4ba957c8b4c1072	Sphingomonas phage vB_StuS_MMDA13, complete genome
+train	121	NC_104627.1	2168	38373	48826	f4fb3a6b871e58ee0ac1c2e005b60e1b0919f986e4374c987609c82576276b5c	Klebsiella phage vB_KpnS-VAC11, complete genome
+train	122	NC_070874.1	15926	51480	72231	8989d0bde02ac4d114e11f04c6b893a7336e397f4f2a0c11e6f28d74c45976c6	Escherichia phage vB_EcoP-ZQ2, complete genome
+train	123	NC_070861.1	26678	61952	76232	5abb7a57ecc4ddb3ca3c164e418ca913a64e3b85905f1886e5aab88fb1dd09b0	Kosakonia phage Kc283, complete genome
+train	124	NC_029058.1	12364	47393	106071	925b15230e656f5aa0bae6f55cf7ac5e0d94cd0d205bab604117d8bc434da5f2	Lactobacillus phage LfeInf, complete genome
+train	125	NC_021347.1	86375	120765	142563	dfc6536aefb9986aa41d64c625bd7172c823fc4e114119b6adca5e5c80805a2f	Rhodococcus phage E3, complete genome
+train	126	NC_055791.1	46439	80383	135653	e2a03e6d21c24f28754d5389f59fc6bc523e0028b7ddef020a72d48f48a58aeb	Streptomyces phage EGole, complete genome
+train	127	NC_055041.1	6736	40236	46048	874fac77f7a59a7297781967e233a62d21b76e5ec72d6df8fb3a7e3a89b9c9b1	Staphylococcus phage LH1, complete genome
+train	128	NC_070706.1	222	33722	35988	a92846534a3637e64d1bdbbff52b6543c04e516f077237414144cddda8619523	Streptococcus phage P7632, complete genome
+train	129	NC_021530.1	15890	49102	171407	535c129baabff9f78b25cecb32fb5c36ac305f738697214bc5ebe163ff0ba041	Synechococcus phage S-CAM8 strain S-CAM8 06008BI06, complete genome
+train	130	NC_054456.1	5560	37407	41278	fcd6eb04ac3500d2ba635c804bf70e96890c07f7d4c68f85e98e20509aaecc8d	Mycobacterium phage Jamie19, complete genome
+train	131	NC_022090.1	32592	64397	134643	f1dbe6eeb0cc28c6f38b03d161e0939c49c0879e7cba65858b856730ab4c83e5	Staphylococcus phage vB_SauM_Remus, complete genome
+train	132	NC_028982.1	24932	56666	137918	a2678d9c1979c4105bcac9513d64d95b3ce07b20826df5a5c9c23e4e9bb706c4	Bacillus phage JL, complete genome
+train	133	NC_073372.1	14701	46409	53614	ef2d2700a8247afd0c8f54b692eade23a16e653ca3e0ada0fd85dd47da54d660	Microbacterium phage NoodlelyBoi, complete genome
+train	134	NC_024371.1	27649	59334	68386	106d945652622a5b65bafeb16a7282776185e54da4be841ef5f8db61093e08ed	Mycobacterium phage Damien, complete genome
+train	135	NC_028898.1	2282	33897	35764	ed01057b99955f00aa5c1af560fa32021f29d6a60bc88f620d0b4dd47636d8c2	Mannheimia phage vB_MhM_587AP1, complete genome
+train	136	NC_062780.1	16372	47862	92132	dd066927850c861c16b2dc71209e89c78097ee86acf336ab35108d89ec937038	Uncultured phage cr13_1, complete genome
+train	137	NC_019451.1	29042	60522	66116	8d99c0ad77b44c66dfa42164a215643fdae9fe5e0463de9310da865c7fc19dd7	Pseudomonas phage NH-4, complete genome
+train	138	NC_074662.1	3209	34601	54250	be173eb8b5d5fc5fe888eeebb4dc3f0f4eea1815b11b7c74a8d8706d4139c719	Pseudomonas phage PP9W2, complete genome
+train	139	NC_013646.1	5343	36592	38764	210348cecd1e66a9ce27855a37aa415909c1485a3278d073ff0868f1f05ce715	Enterococcus phage phiFL1A, complete genome
+train	140	NC_073453.1	242	31490	41471	9be40deba2eeca213f72a23a8e39713cc7385c18662e17f3a32b76944311dafa	Microbacterium phage CroZenni, complete genome
+train	141	NC_020865.1	12347	43564	45730	01b77af8d31a5e382d1488672cf16545cc409a64bc8e2fff10ff7a468ae1ae1a	Cyanophage KBS-P-1A genomic sequence
+train	142	NC_041893.1	1363	32462	37429	fafba68afda93b81f959fbd79d1bf4cc5a0ad26aa59c8084010d4f6ef98ac3a4	Propionibacterium phage Doucette, complete genome
+train	143	NC_054430.1	7957	38437	43850	a96765f9a559cb0a5d817c8cdcb4a86ff5fcd9309ea3a40f086395691125104b	Arthrobacter phage Wawa, complete genome
+train	144	NC_070711.1	1752	32037	35535	f79a7442c7dd3029dfa3cfbb3f8937bcfa284947b4b89e62354eceef706ae30a	Streptococcus phage P9902, complete genome
+train	145	NC_053174.1	1922	32069	50678	2cdf081ea12608ce095525193ebddfa6bd1cdd89d5710109a112cbcf6dde80b3	Gordonia phage William, complete genome
+train	146	NC_028654.1	12419	42552	56275	abed64fc24b273e6a6ead649cca0bead1bcc001c25bf32e351bb0010ab298274	Mycobacterium phage Sparkdehlily, complete genome
+train	147	NC_001978.3	6397	36515	41489	ec5120c6c313b1fd8c8cebd6bf96a7daa8a5aa1df7224ea2a7b4457191ffa7c2	Bacteriophage phi-C31 complete genome
+train	148	NC_042354.1	12847	42957	44530	8761a1015fb4f24769facbe1133fc72bd90c463103a720f8bb63469662bc35e2	Corynebacterium phage phi673, complete genome
+train	149	NC_055852.1	9348	39270	61691	0f6c986fc559836f34d7d7028f7747bd476050cedd7b035e207900deb6468050	Flavobacterium phage vB_FspP_elemoA_7-9A, complete genome
+train	150	NC_054806.1	22826	52637	53136	def4236bb6cb14acebb709a7764fdb21a64d31a0b279fbbf87da0af90d31f5dc	Mycobacterium phage Benvolio, complete genome
+train	151	NC_073678.1	63789	93539	97330	1a3ed7375f76b6b91318edf08fd12dd8c1990d3a51a15f13674110f5f326dbf2	Pseudomonas phage PPSC2, complete genome
+train	152	NC_026926.1	49781	79422	192108	8034cf54fd279e245b1d3e42a7012f6bf59c94a3c3c5d3a2c2681fbc6a15b3d1	Synechococcus phage ACG-2014j isolate Syn7803US103, complete genome
+train	153	NC_047958.1	3567	33147	42250	f9b925984915fa1fb1634560c75118877210be4594af71a251679712f773ff78	Burkholderia phage vB_BmuP_KL4, complete genome
+train	154	NC_015286.1	142134	171709	175230	3804c3543e7b98b58b9543ef965923ac4219b2d6eeb3aa61f50e3a7a094adac9	Synechococcus phage Syn19, complete genome
+train	155	NC_015720.1	12255	41609	45530	b4b957bfd08c7cc064fc9bc700c0b7ec0d28855c05a0e3cbf191facd149d5091	Gordonia phage GTE2, complete genome
+train	156	NC_048071.1	937	30278	40060	16850b14031d1619f732bbec47a465ef6d9ba619f44494a44679647da22abbb9	Escherichia phage IMM-002, complete genome
+train	157	NC_013085.1	153139	182414	194454	a72cfaafc5330ca53b05c932db27cd791685bcb2148fe40df5db3c5c1298a09e	Synechococcus phage S-RSM4, complete genome
+train	158	NC_062753.1	16478	45639	53385	c1f343dfc1d510ac24f8e751bb483d3980285069868733caaf4fe7619929876d	Cellulophaga phage Nekkels_1, complete genome
+train	159	NC_071135.1	5159	34255	47129	d47b29a7f9d087358fc05473b806ad6f6145dbdbf0566d82cac7f487761a8403	Klebsiella phage MEW1, complete genome
+train	160	NC_015263.1	66563	95537	114768	bd50a5df30cc66a70ccf160a98bfca771c4b1067b35ec17a2811570929ba42f0	Lactococcus phage 949, complete genome
+train	161	NC_019505.1	48713	77475	166452	6d8d5b23419eebdf6d23048b99e261aa8b89e4a0066e6aa02c6884bc3a083405	Escherichia phage wV7, complete genome
+train	162	NC_018088.1	8908	37582	104936	347b328f9dc6815d20171f2df63b6a1e1262fce4f96798d76370c571847d6528	Colwellia phage 9A, complete genome
+train	163	NC_031900.1	105848	134433	191983	9a5b4df2003ef9b7c275daca10d28517eaa4cc2959de52df0cc8e6f9f086da24	Synechococcus phage S-CAM4 isolate 0809SB33, complete genome
+train	164	NC_022918.1	74669	103102	132123	87f72d6e3e54a32f7cd283868e946e2b12ee420b549e3ef9108864a9b6b922a8	Staphylococcus phage S25-4 DNA, complete genome
+train	165	NC_041886.1	18971	47319	52738	f3a8c35002f0c1dc68dce94b7efcc9cc0ed2bbccee39c0e01845af81637053b9	Gordonia phage Strosahl, complete genome
+train	166	NC_107196.1	652	28977	40797	56acfeb3352d6a1245b17f02ee779bd1df3fe559e1b12cfeaccfb14a4178dda2	Plectonema phage JingP1, complete genome
+train	167	NC_019521.1	109898	138100	219372	284bb7e53c44e1d8160c5efa419a7c3ee7c80ced5536974bc3a831a5c07a9a6f	Sphingomonas phage PAU, complete genome
+train	168	NC_104262.1	8566	36735	37304	746615ab5576e61996b05f63b3e22f8a6283066691036220cdfb4302fee573d6	Ruminococcus phage phiRg507T2_2, complete genome
+train	169	NC_048063.1	4273	32441	39382	ec7f7baed64dbb56d0e598afe85eca1fe5f89a896d5f45a6d605150a848efd63	Escherichia phage LL2, complete genome
+train	170	NC_029009.1	87783	115906	147589	3cc8076d7fc09cc8645a377ea8eb98f62e16fddbe0be3c7f7bfc65513e3e00d0	Enterococcus phage EFDG1, complete genome
+train	171	NC_048043.1	7822	35932	50132	022e3b3b349d46890249de98a4a816173a66ac4b829d516ce1494b75ed6ceb6e	Klebsiella phage NJS2, complete genome
+train	172	NC_042065.1	6485	34519	41873	02bfe3d2e75e978b911cca8080c046220d7d323be782148296047fdc38fa30e2	Salmonella phage FSL SP-101, partial genome
+train	173	NC_023614.1	11005	39013	43153	2021ab2766b1794c8ce071c0b9091aaa44dc9bf492cbea63dce3f5a07f09a753	Croceibacter phage P2559Y, complete genome
+train	174	NC_047913.1	7492	35443	36636	7bd1b3a4b55f6083f7a7b2420caadaa0e8f351e03859b29e60599e926a9fd1f7	Faecalibacterium phage FP_Mushu, complete genome
+train	175	NC_048064.1	2378	30160	45185	6ee935e4ab6207bc75b9c2f5b2a25d0d8dcf6c9576a464e477ae09aa75423e99	Escherichia phage LL11, complete genome
+train	176	NC_004615.1	7509	35262	43604	5f37eabf908a68e8beec4315d734e5ca23cfb80fa0f2ddb5f2bcfe3a1ac66ab3	Staphylococcus phage phi 11, complete genome
+train	177	NC_073589.1	1639	29389	43182	4daf8b7d3a14899a02c8f360636c796f5e0840228344ddeb43110ea7d8c2bbfa	Arthrobacter phage Ryan, complete genome
+train	178	NC_018850.2	17618	45299	45517	65b4087212578ef34cc3321c342eba29f75fd631ccb2a76a04971288a2d2afb2	Pseudomonas phage UFV-P2, complete genome
+train	179	NC_030909.1	16577	44212	50183	6756f0eac9d1980449071c1457ed0eab587ff6f85435d0b5791486ae39f2c3cb	Pseudomonas phage YMC11/07/P54_PAE_BP, complete genome
+train	180	NC_042058.1	4341	31948	48448	0a26e0bd38f2590330ccca032508e08b8aed85d88218dbc460982aeabca95d94	Mycobacterium phage Wonder, complete genome
+train	181	NC_048780.1	2255	29718	45751	3425960a03828dc4a76186dff5a2491379a09632f9a048f1010db18e910df19e	Corynebacterium phage StAB, complete genome
+train	182	NC_041869.1	48435	75869	135400	12262aa1d39a06de990044f31c65db1822256fb4ec0161cab1d9830bd0c3ba4e	Escherichia phage APCEc02, complete genome
+train	183	NC_047785.1	5170	32558	50552	84ecf3e567cffb50bdb53880ecca6bb20fd8fefcb84d110bfac493a0f3159da2	Shigella phage SH6, complete genome
+train	184	NC_054916.1	142402	169610	170121	da24bc5adc232e70193ac6833b02b5e4df8b77a4d1ccfb70e99a1eaea3e4e6d1	Escherichia phage vB_EcoM-G28, complete genome
+train	185	NC_047941.1	10022	37184	41832	e89cf3ed2c15bb9715a694b6e4648f72e2378c12b34268eadae97f1e774a5de1	Salmonella phage vB_SpuP_Spp16, complete genome
+train	186	NC_071059.1	129	27103	35966	da0922a19f8af2477dcf6fdf3fc056361d90e54b43925f89218cf3f75a905770	Streptococcus phage P0095, complete genome
+train	187	NC_073333.1	9811	36499	58242	16a96515efb5d5b1945381071d3978cd17e691a9aec1a7ccf9aa697ff997f1f9	Arthrobacter phage Trustiboi, complete genome
+train	188	NC_021531.1	35204	61755	223989	f2e57291c40d59adbe5cbd533b14ba13187d2c8dfefd01c918be93ad94d416ab	Cronobacter phage CR5, complete genome
+train	189	NC_042046.1	3783	30269	47318	052da2e3c094dc160cc19a2ac79c9ade43535d853a9c28cc927bf1aa99bd635d	Escherichia phage C119, complete genome
+train	190	NC_021784.1	9065	35460	38099	fd25d55d1946944dcdee635fc26842c4a21d2618ca02bd6ab9964511fe372eb7	Phage phi OH2 DNA, complete genome
+train	191	NC_026587.1	17849	44188	86246	034e05188ce0230c08feabc8f91524a080956ddf21885d8a21873b11b87d4092	Pseudomonas phage vB_PaeM_PAO1_Ab03, complete genome
+train	192	NC_047754.1	27608	53870	103737	9b87c81df2189ec66d1081562ac5db6b35a40e6bafb811a9ee0174959bd26dd2	Escherichia phage APCEc03, complete genome
+train	193	NC_048726.1	26686	52912	153266	9cd1ed9d3c20524a93ec4170bdad8fdf2962a3a0d2d771286b4bb75c04601ef1	Bacillus phage BSP38, complete genome
+train	194	NC_042040.1	66245	92321	139262	c99b56453000ece69a8cea9830f896dbf93623378bbb926aba8bef7f64c7b8d2	Rhodococcus phage Trina, complete genome
+train	195	NC_070661.1	4115	30190	38840	66df6adb4d2bffd6ee2aedce2ae9232c6b5cb41a07943533962b32ba8e72d7e9	Streptococcus phage CHPC1041, complete genome
+train	196	NC_013154.1	379	25040	28625	8c9acdfb789945afa3075d4db709f8a93e07ac26c9fc2e43f0e57c166b9cc678	Lactococcus phage CB20, complete genome
+train	197	NC_054435.1	9067	29520	43143	89a243e5daed4389c0ad3ae11e3038be0f6a9d15c8b920f05414fa215c56e7fc	Gordonia phage Dardanus, complete genome
+train	198	NC_011271.1	930	21077	155372	a3768194c6fd465401a4119e5832765c9776ffa5540ba8c1140ad59264758a30	Mycobacterium phage Cali, complete genome
+train	199	NC_048207.1	50537	70045	75687	4b74769a41b88dadcc4f303a41c6f75032acf62b680a7abff10a4e45c345483e	Gordonia phage SteveFrench, complete genome
+train	200	NC_023594.2	17168	36319	54791	2ae8c57d8fc188dcbefa22775ce3ee1d394d46a4983389f77131d26fdba53a2b	Shewanella phage Spp001, complete genome
+train	201	NC_027297.1	97155	116268	123475	70aaaf8d42a965ee0bda7a15fffb1cff9c0c7a473a29486068c3ddb6a3ab2442	Salmonella phage Stitch, complete genome
+train	202	NC_054903.1	144620	163731	166503	127aca4410642fa6d521ee3736d2c57f5ff819701d2a269c3b221f6bd3c21799	Enterobacteria phage GiZh, complete genome
+train	203	NC_054464.1	18380	37422	40844	896928478f9c2d0478b76c49bd69d5c31fcd5a5d040125146f4a92c80a2fb4cb	Edwardsiella phage Edno5, complete genome
+train	204	NC_004586.1	1833	20791	34419	e14453c4dc62ea4f7a8d86ca967bd3ec64f82aeb44199da51baf6a055b168c1e	Streptococcus pyogenes phage 315.3, complete genome
+train	205	NC_018856.1	39074	58008	153962	22a1e305cc951fa3ac8e362692e66594361feb1dfde275ad6d9233f029945ab1	Bacillus phage Bastille, complete genome
+train	206	NC_073025.1	1181	20107	44200	97f2b0bba1d46435f004ab17ef035730299a4f663d42b214704c315ee4a78595	Sphingomonas phage Lucius, complete genome
+train	207	NC_049378.1	38822	57351	157458	6bdd6ff52d532ceb6959cb4cc39309d48a030e026fba831c7aca29c9ccb36dd6	Salmonella phage ST-W77, complete genome
+train	208	NC_054636.1	4177	22582	46453	0593eb941c25d93b3182e9484459ba0437ae215401f5073769e82159198ac21f	Shigella phage Sf11 SMD-2017, complete genome
+train	209	NC_011042.1	10102	28347	39252	3e4b082f071309500407dc35aec5445db9b3e830b22734d76ecbfe6994d07589	Enterobacteria phage EcoDS1, complete genome
+train	210	NC_048875.1	2615	20695	54982	85f3b78411d8bf94e9449ecae2dc0fb0d957f97d44131473c2e8fc9c5bf29fc5	Pantoea phage vB_PagM_SSEM1, complete genome
+train	211	NC_048811.1	27536	45475	111636	d9f7cdd422c549e1af6323dbc88d71347a95605806915afc3107d83db02796bb	Salmonella phage 1-29, complete genome
+train	212	NC_041875.1	21855	39758	46723	9fb3af4f9d94f480237dc7b0779b03300246c00a9aec64cc02ebea021068bd34	Arthrobacter phage Jasmine, complete genome
+train	213	NC_021307.1	11590	29415	49894	37df57746a1af7a77b20c5a4aec6181ff17c14012a205309c4c87b742738f17b	Mycobacterium phage Severus, complete genome
+train	214	NC_073084.1	13317	30536	44612	45b4063258225dec3aa4b3c8951804dc19116ac88fe8844c217f184724843561	Escherichia phage vb_EcoS_bov22_1, complete genome
+train	215	NC_134263.1	20258	37225	110393	40bb2cb21c1616038988540776c5238c1660630dbf1d826ac09814e5ed1f1c38	Escherichia phage T5_ev219 genome assembly, chromosome: 1
+train	216	NC_031231.1	10650	27416	58871	f41e1561254e11cf52e2b7a8312830f3f5c3a7de886ceef1422c4d97e8b222bb	Arthrobacter phage KellEzio, complete genome
+train	217	NC_028660.1	27021	43718	60996	4de716173dc942c01e8bf9b26a5d36b4769954cf6275d3893d990c2032218d1e	Escherichia phage phi191, complete genome
+train	218	NC_007603.1	5878	22527	46219	27b78738551389dfc1e171c7a4dcd3e26e52663d1ab86139f3366451285dce2a	Enterobacteria phage RTP, complete genome
+train	219	NC_048155.1	13492	29624	41267	bb59d1984d6d01ee2d63a727b3f50cd7b7b1e6c74c06c95e66c5292bf310b1c1	Streptomyces phage Lilbooboo, complete genome
+train	220	NC_041855.1	17486	33535	58866	7fc0bb19106f543b5cd4287e87ea2a8ae2404c806a64d74b6899c46ee4d1870e	Mycobacterium phage Dorothy, complete genome
+train	221	NC_026593.1	7085	23032	59419	789bbe0ced0c233c3852cc9c671b81a9b101ef3ed49178ecda14faef8a02f803	Mycobacterium phage BuzzLyseyear, complete genome
+train	222	NC_049478.1	2538	18431	60205	dcd666465e850d344f7f0ce34d82acf62b0d30bf30442a57793da04ea3b7212f	Arthrobacter phage Mufasa8, complete genome
+train	223	NC_055758.1	14578	30464	64105	243155f6b8cb0b4fa17ea4e8e0072fe3481627d3562744e7e6cb784c10256508	Gordonia phage Pleakley, complete genome
+train	224	NC_028922.1	26758	42639	45161	067bc92d128afddd455188610cb37c9a4f070b821add51a27f438c6df38b3cf7	Mycobacterium phage Cambiare, complete genome
+train	225	NC_055016.1	2865	18566	21006	75ac79ff61e19352cf23f20714d4c656703a58836537fd54139b3f148c84cfc5	Lactococcus phage vB_LacS_15, complete genome
+train	226	NC_047917.1	26888	42583	45495	c91bc93a06cf447a394cd03e3aa1cc20ccc2716c7be9ff7108b565ab63b11416	Erwinia phage vB_EamP-S2, complete genome
+train	227	NC_031051.1	7305	22928	37933	c84567f76478d9cb688cf65bf9255af0339ad561b577d206e61bc65cbdd0e93f	Enterococcus phage SANTOR1, complete genome
+train	228	NC_007066.1	86512	102129	138715	efc15aff9cdf6deec75f00d7875774dab555276913bd81902ae7c995308ae970	Staphylococcus phage G1, complete genome
+train	229	NC_028855.1	13057	28578	44846	7a05d6bb71bd69e501fdd02524cd4174c88225fe4720def8cd1894c57a1b5ad7	Acinetobacter phage YMC11/12/R2315, complete genome
+train	230	NC_048125.1	18259	33780	71992	e659e6912a40e977d8bc396c0434020390ea12a0bae278396b3abed078c256e7	Vibrio phage 1.261.O._10N.286.51.A7, partial genome
+train	231	NC_017968.1	25341	40844	43786	eb64fd8f4378785e1a9a2a93dc1a096e6d8f9ab67f4144fdb2eccc0644917a28	Staphylococcus phage TEM123, complete genome
+train	232	NC_042353.1	23013	38498	50672	ffc2e7cfc5572606465f8eae6a9581049c7a3ffd5cc8695f3ca071e67030973f	Salinibacter phage SRUTV-1, complete genome
+train	233	NC_070722.1	13097	28576	33930	173d40b6e54a936fc09958627d7e93618082959de47606f662d2888075d337db	Streptococcus phage SW8, complete genome
+train	234	NC_070987.1	21703	37133	76899	f5ef1dee59c18b2ded49364293eaf32798d9e875ad449d564ef85284416a921c	Escherichia phage MN05, complete genome
+train	235	NC_008196.1	7560	22943	56852	fd9c4bb36094a4f7a3b07aa95049f3a1015053aaaa2d7205b292560b9667e8fb	Mycobacterium phage Llij, complete genome
+train	236	NC_041980.1	46811	62188	175814	76edbded0d1c3a14cf2e7ade2a7a5a83b0d59df708d1ee6108eb6ac4bf8f2fae	Enterobacter phage phiEap-3, complete genome
+train	237	NC_073609.1	34796	50172	91394	23eafed4289da6fe6fd8af2ba04e263c690d36935a12fdfc1fabb8143f103844	Pseudomonas phage vB_PaM_EPA1, complete genome
+train	238	NC_010106.1	7105	22380	52975	9fd0a1a9237cc06439e0b395d0f7e23c92af7678a1a6251a44916513ec076f44	Enterobacteria phage phiEcoM-GJ1, complete genome
+train	239	NC_103120.1	28480	43749	51633	097f163f692ac6b2f9cdf7687c451f5b4fac22a64829ad3f8d5d6175c960e3c6	Klebsiella phage 066039, complete genome
+train	240	NC_048708.1	23873	39106	46807	687a946cf50011cb9fcdd3ce2818be12d35147ea2f7d67e1d342f9e05a2861bb	Rhodococcus phage Takoda, complete genome
+train	241	NC_047999.1	57200	72391	111607	f52c284c47749cc7951ad2aa7308cd53a12c0942f798ed1dcb4a06eaaadc0cec	Salmonella phage SH9, partial genome
+train	242	NC_105640.1	33517	48708	51637	58efac5e4d9af691a5ba530387140bac9c492f9d062d8d284bef3a730c36bb81	Klebsiella phage PWKp17, complete genome
+train	243	NC_022071.1	25245	40430	76129	07408c5a193f9a3ad4837fd7ddded0b65a0b18ea923e25564e916ea3d4d0ebd8	Mycobacterium phage Crossroads, complete genome
+train	244	NC_073477.1	779	15803	17554	98ea5ea54982d4000c6d90da806f762bdbae6f383d6db12bb33aced45c9c5768	Curtobacterium phage Reje, complete genome
+train	245	NC_041926.1	1455	16415	41289	b60c13aae8b6af0f72bb36dcc10454cc6dfda815f888ebf648116003c4d5dff5	Escherichia phage vB_EcoM_ECOO78, complete genome
+train	246	NC_054667.1	111	15042	50643	60a6af8d422d3a1fd0ff6efcff5727ee114a171215a40f1479fe6b91e0410110	Streptomyces phage Issmi, complete genome
+train	247	NC_070843.1	25826	40596	80647	75d845506bdc73dc650c2b9f7ee69a6ecb9520dd63805f80b29aaf419be223db	Bacillus phage PBC4, complete genome
+train	248	NC_048863.1	28266	42892	52464	d1cd855772c3a43d95cdddff8930251b65a9a8231a92d6b3742ad3ca18480e8c	Salmonella phage yarpen, complete genome
+train	249	NC_017973.1	21640	36184	52474	18f38b9953b382e6d40306a115fed0bc4cb154f6925f75ec2b1787ea2d23f578	Mycobacterium phage SWU1, complete genome
+train	250	NC_138482.1	20573	35066	49492	d746321acbbed0ba7ada8f28151833559accb0c99c5587884c39189c8e28efd4	Klebsiella phage cp1 genome assembly, chromosome: 1
+train	251	NC_022979.1	19682	34159	52823	8f5232e16669f0aa3215d902f9e806e241f6b69a2466075196b7433826c398f9	Mycobacterium phage Graduation, complete genome
+train	252	NC_070705.1	10135	24566	36164	b551d7b6f55fc409ec0d772a9076d0128e0fb535f58d7a25442632213e2d4c9b	Streptococcus phage P7631, complete genome
+train	253	NC_051653.1	21377	35419	56418	9b101b44f1fa7f6025a10989588cb0d9b3e1239ed71401460d7d2362546c02b4	Mycobacterium phage Emma, complete genome
+train	254	NC_051598.1	19377	33404	58150	adb61c74b231077684f7df972426bc9c57cb1014415cf66d65be277c4ff2c758	Mycobacterium phage Findley, complete genome
+train	255	NC_073042.1	4171	18172	40164	232e10171fc87fc6136d4b1217d94190c44d08d0add7e16689321a653294948a	Bacillus phage Carmel_SA, complete genome
+train	256	NC_028842.1	27555	41493	57328	2f57e166609e5c9b6e7881889fc37a493e324a4540f71f36ecb63cd3b5748657	Mycobacterium phage CaptainTrips, complete genome
+train	257	NC_049456.2	44389	58263	75873	ee3fa1d158858010706c39cc167594c4c6f7e7ecf631fbbf40bc831f51ac0fec	Pseudomonas phage Zuri, complete genome
+train	258	NC_027983.1	149188	163025	167435	33327b23d2e46ee983eb37cfa964f51fa9ed215bfb4c677ba08cbd96274ec546	Enterobacteria phage AR1 DNA, complete genome
+train	259	NC_047883.1	13307	27042	41730	fea72017a45f59865078f65cb640c75c10814b721f2b61535c4fb3220a7dfd61	Acinetobacter phage SWH-Ab-3, complete genome
+train	260	NC_071136.1	27	13747	48837	88a0f2a2353b40d317639afb1672184480bf131e569f5ebf638ab124a0a1f1f2	Klebsiella phage pKp383, complete genome
+train	261	NC_047909.1	18804	32509	61716	65b4c720836d25ab3b2f5b6ee560257dd8c5a41ae2bab2359c56165fea017408	Faecalibacterium phage FP_Brigit, complete genome
+train	262	NC_029043.2	28174	41799	53184	0e4752918fa5d877313400eb4325f757c2ebd1c3f1981acd294c85208e7b78f9	Mycobacterium phage SweetiePie, complete genome
+train	263	NC_073608.1	42238	55706	92549	39ed974a7167a478d7b88cd23e5ed252e13399f9176199f342db9e674c393b59	Pseudomonas phage Henu5, complete genome
+train	264	NC_055722.1	14477	27910	32090	e23b1e3b69f81894ca2312db93668362f1582f753550f97bd3882ad3d77f32ef	Burkholderia phage FLC5 DNA, complete genome
+train	265	NC_054791.1	14006	27337	50514	c9f07f7a38c1b8f728ad2999de5fdf4a906a3c2c0bb5068b6192c7872c6e40a3	Mycobacterium phage MyraDee, complete genome
+train	266	NC_070777.1	124043	137362	172763	31854a5c598ac5ce632a146600d5cedc45208d02ae9e91e0583d9f68c868e60d	Enterobacter phage vB_EhoM-IME523, complete genome
+train	267	NC_027384.1	21590	34885	37359	a70b62c3d94c584f51934d1aab602213ff9eed5f8902e38f0cfae77f3607e942	Pseudomonas phage H70, complete genome
+train	268	NC_019520.1	9300	22545	42608	5bfba1f01c55e34a5890d7cbbf5d7858d49d25c087d30c41e622272daddd54a0	Escherichia phage phiKT, complete genome
+train	269	NC_070815.1	21967	35186	47306	772e1c5ab862f3ee57bc37a247c5197753f792efd16ef054c5c78d79b682e809	Gordonia phage Suerte, complete genome
+train	270	NC_020082.1	26819	40014	42746	14f21fa20f5aca7df42998ac6ffd46b694521c34bf44465b74a2169e7fb836c3	Edwardsiella phage MSW-3 DNA, complete genome
+train	271	NC_031129.1	88185	101352	103445	f8aaf798e25cf53fbd8c3d3742f702f8f10160d38f8af1d7da0a6e5db3796407	Salmonella phage SJ46, complete genome
+train	272	NC_047975.1	14723	27887	62312	535f2e2f46b424d0555b18585cc5cfa2563e15875a9c11fd64206e9c7ec6bdc5	Microbacterium phage Squash, complete genome
+train	273	NC_028924.1	9657	22787	48689	cda14965acd74f94f7326771056a5c59860db65c5eb864eef7a07c5b6b9150c4	Polaribacter phage P12002L, complete genome
+train	274	NC_007451.1	95	13225	14954	5c1066589121251d5440858b245daeb4081a8a0a18a95e82c94687253a0ceb01	Enterobacteria phage PR4, complete genome
+train	275	NC_031946.1	15570	28641	40443	9620a49eb5afeb9d497002858bd16b016589a9af339fbef08b0a75971dafb8e7	Salmonella Phage 103203_sal5, complete genome
+train	276	NC_110374.1	597	13665	18270	491caf1591286a34e89b75bbd3aead0d6dcbeca49f2f949c0222c03521509943	Clostridium phage CPQ9, complete genome
+train	277	NC_054997.1	6791	19773	21704	a30efd47bd0a2cffd1f62afa3930e32d969d5075833c29ccbd6d721a198f5d49	Lactococcus phage 62403, complete genome
+train	278	NC_073487.1	6372	19336	38234	44425023d1bc33abdc52f3b22ccd607d9d1c66006629a8999fbc7a5dba5ec3ba	Streptomyces phage HFrancette, complete genome
+train	279	NC_049510.1	32400	45348	75929	d562efec4c488bb760126319e3cefeaaf0875627cf8cea7f4831a209ed75721e	Erwinia phage phiEaP-8, complete genome
+train	280	NC_051589.1	15990	28781	58899	a9c4ac59a056d5b650008446d26730d97c7be2b0399e5cf8c5e268c699d59f89	Mycobacterium phage Henu3, complete genome
+train	281	NC_024367.1	42996	55769	75028	b19fc26f7f833c55cf9f8efda39e58e8d667cf0315a91ec7c99e2ed289ab1227	Dinoroseobacter phage DFL12phi1, complete genome
+train	282	NC_002796.1	24608	37315	40003	3566d4ed8bb0ddbaa392c6a502aec329815c7063059a4373fe7af172142c0ffd	Lactococcus phage BK5-T, complete genome
+train	283	NC_021533.1	27863	40568	45942	d7da76baeca41cd39b8d62c84dda5a38e89386848c08dddc6a99cbccf62b733d	Mycobacterium phage BTCU-1, complete genome
+train	284	NC_030936.1	23054	35677	93843	ad9b9e9060146233218f725ab3b702e70b4001aa19c7620b93cd201eea8ea32d	Gordonia phage Bachita, complete genome
+train	285	NC_070852.1	30445	43058	77174	d7a80d1fd229de30c743934afd7eb1a699b2619e9633ea18eee9cd2b0193cf3f	Rhizobium phage RHph_I1_6, complete genome
+train	286	NC_012662.1	18266	30867	43931	dbf8bd839a524d194a0e61d8c33fd79bfba6f45c8b6744c5b2927282ccf2da8f	Vibrio phage VP93, complete genome
+train	287	NC_041884.1	31814	44408	234900	788382d4f1385c1ca7678213ddec2c316b1989cfcad49e921ba27956f057f710	Acinetobacter phage vB_AbaM_ME3, complete genome
+train	288	NC_055015.1	2185	14627	21108	4cda27f10e38bbf4fbfeaffd457d7c76cad2acf9411251d5e740df19d64b9a04	Lactococcus phage CHPC1242, partial genome
+train	289	NC_055742.1	139234	151665	172379	c21a99379c1f949b2a0a5923f49d1e76e2d302b02b6481a13153ecf6d366b455	Enterobacteria phage vB_EcoM_IME341, complete genome
+train	290	NC_073187.1	19512	31844	42894	141673a171116cc0045d2d05f6a773e2c2cb0aeb48bdad909cff17304a2410f5	Salmonella phage vB_SenS-EnJE1, complete genome
+train	291	NC_048048.2	232036	244336	317489	e4f414bcf0cd84eb5fa814dca4fff8854e09a742ca674b7c814fb8c1c0ebeea8	Caulobacter phage CcrSC, complete genome
+train	292	NC_112206.1	26707	39004	39936	af5e57e52644aff70b218a5ad7cc950fbebd8602657fe995aaf6d87a375d0470	Listeria phage HS5, complete genome
+train	293	NC_070714.1	13984	26275	34821	fd5b4769ca93d22e65bc7b41cf5a7e4036ca66af70f51a3f3e6e606147fffb57	Streptococcus phage SW1, complete genome
+train	294	NC_072810.1	14612	26884	42567	054a670a944f75a5ac228d02abee0d9b2d9a3a0dad27fd1b1eaeecf99049d174	Pseudomonas phage UF_RH1, complete genome
+train	295	NC_026599.1	31109	43364	45808	3e2c4f3c592a921a82a97648f4910110186c9d5fc8955eb6090e9a5cc5e17f7c	Pseudomonas phage vB_PaeP_C2-10_Ab22, complete genome
+train	296	NC_054963.1	16987	29198	61164	f012f2336ef3c15855e80ded5272f0508c5ae562739a6426201baaff64c550f9	Ralstonia phage Gervaise, complete genome
+train	297	NC_041866.1	18174	30335	47575	b543b12da9269ab039d8b0ef739794a2d2922740b68be82bee2ec6083f2172e4	Acinetobacter phage YMC11/11/R3177, complete genome
+train	298	NC_070893.1	31759	43876	48948	3100d2044a1debe8f54382ddbb90238545fa1edba253ab6bc0e3d7e2f269f856	Gordonia phage CherryonLim, complete genome
+train	299	NC_031904.1	35993	48012	88421	4dca159cdd822ab317de3d8244e49ea9143f342af50373a1d5fc67400a826abf	Flavobacterium phage Fpv3, complete genome
+train	300	NC_054793.1	5078	17093	50283	d936cb3bf083315aa7d86b2d2846caba520fbe3117a83790dc5a8cf2a1df945e	Mycobacterium phage Kimona, complete genome
+train	301	NC_047770.1	61472	73459	149813	fc2b5d4cabb384624d8b069874f273d5f0676d8a95ad04924e6e43f1424d27a3	Escherichia phage ESCO13, complete genome
+train	302	NC_042104.1	11006	22959	41651	fb722f89305c3ffffc7c2b50b0f026b889adb02be90bb8b72d4eda9a7c7f2173	Pseudomonas phage PollyC, complete genome
+train	303	NC_048077.1	234102	246032	255356	ac523eaca9a52cedfa5d6bc956cc01d7cad8c587d65fc8b959da5b52c56a92e8	Dickeya phage vB_DsoM_JA11, complete genome
+train	304	NC_071065.1	2641	14468	36876	e63a432d60c4e526c942510e1b009ce40452b5b856cd56c87f42ec3df3b02635	Streptococcus phage CHPC1246, complete genome
+train	305	NC_023727.1	9885	21682	68494	84a0515ca04881b5717bf251b7184a19521e48cc525d20d6ae935d9f1759e80d	Mycobacterium phage Vista, complete genome
+train	306	NC_031104.1	25103	36866	72979	4bacee759c6fcc8d4f0cbf657961910fb9c60ac7eda33b204ba3312e4aa4e4d7	Pseudomonas phage vB_PaeP_MAG4, complete genome
+train	307	NC_025430.1	23148	34864	42351	cff13f896256726d50d9c82d68f7de0936c41e5beefe98d9c9fa48e3e22f9473	Escherichia phage vB_EcoM-ep3, complete genome
+train	308	NC_030652.1	2105	13817	42140	8c9c6cc4951d3e5f22413d7121e6727d3f6496fa543ef4cd46ab320c951a1dd5	Staphylococcus phage 80, complete genome
+train	309	NC_052939.1	3340	15039	17450	601701cecfb39e8764df87919da773b616927e42332bf15f9401250a242b900f	Microbacterium phage Quaker, complete genome
+train	310	NC_048184.1	30535	42220	47175	4272ce10d0006236afaada474429ea364dc41c264095867a311faf1f55445260	Synechococcus phage S-CBP3, complete genome, *** SEQUENCING IN PROGRESS ***, 3 unordered pieces
+train	311	NC_052972.1	4081	15761	59572	a60b18fb36669b50dd1ee674005c5d0d2b2dbdddbe40a42fa1538fb18fbd5af4	Ruegeria phage vB_RpoS-V7, complete genome
+train	312	NC_029015.2	13768	25416	33509	795e8ef457ac160fe10fad3c45aa86298b61ca6aa70418383371af00b33ffaac	Salmonella phage SEN4, complete genome
+train	313	NC_049921.1	38279	49862	57123	8c78a16b087041b2a753388dc9a9cb28f841eb82940983381a8f42219e11f634	Stx1 converting phage AU6Stx1, complete genome
+train	314	NC_006548.1	25088	36595	38439	96ca476291bbf95a354078f0b0ba00a5298c819fc7196bd228f7b4f652850291	Pseudomonas phage B3, complete genome
+train	315	NC_073619.1	49858	61360	92467	c830828b6c95d6fcbe2f56f02a24f886ca5a831a9b2cd22d2238c1dcd9001bfd	Pseudomonas phage vB_PA45_GUMS, complete genome
+train	316	NC_055865.1	387	11820	53622	3cb1f86cd0521ec2698f6490726271571a7edeada88126592fef95d7be8c4926	Gordonia phage Azula, complete genome
+train	317	NC_048783.1	39140	50552	77394	ba410c49e9c34e459ed5c9a570b48d1d99890800b15698c6f4306c229f1e8131	Gordonia phage Beaver, complete genome
+train	318	NC_049927.1	27966	39301	42562	56050acb88d131b864c9df6183324340f6074f62527eb1e98b03675510614e25	Microbacterium phage McGalleon, complete genome
+train	319	NC_053209.1	35273	46559	48916	4fac0ff4cccf3cf724c832261e8c9577564b48033e84710fce654e9d01e8b599	Mycobacterium phage KilKor, complete genome
+train	320	NC_073026.1	39535	50813	56408	47c9cdf5aa8a1253deb5c5d233ee34b83878c5570b37c18bab717b4af29d19f6	Xanthomonas phage vB_Xar_IVIA-DoCa5, complete genome
+train	321	NC_031003.1	15999	27269	29254	2869b58a426def65ccce6bd11a61974168bb3b1fc09fbb8e9918215d7fe53274	Propionibacterium phage Moyashi, complete genome
+train	322	NC_030946.1	8944	20188	33477	762d66a852f5732c6500735e77f43ac4b2adbe02f4ca9453da064ec383ac8aed	Streptococcus phage phiARI0923, complete genome
+train	323	NC_054772.1	31828	43057	50657	5b1beefb89439aaed633a4757f2d6d301d04e64cd35692682ff9dfddaff5f65a	Mycobacterium phage BabyRay, complete genome
+train	324	NC_008204.1	25485	36698	67188	fb2c3c61d4eef987a0bff7ab2c88333a65b0bdb833ee352853e483a3ba473c01	Mycobacterium phage Qyrzula, complete genome
+train	325	NC_048653.1	43836	55030	76041	8cbcd2d234280fa6a7e9f5b3ccb8c4e381bf0b1daff850b0e67c8f907b3255ca	Pectobacterium phage vB_PatP_CB1, complete genome
+train	326	NC_051662.1	10817	21978	54974	7f355f5a229144cee5ae7d22de4dbc6470b3130644323693aa090dbec78f705c	Mycobacterium phage Gandalph, complete genome
+train	327	NC_055794.1	16729	27870	121089	5ffc00efedf1d3320b39b85f0b9d835ef855b95fd028efef05eae214efe93e36	Vibrio phage Achelous, complete genome
+train	328	NC_071031.1	884	11912	41850	6aeea837547b9fc26516074363a122d7311af6f4bde0b0d96a551a5f2ade02aa	Arthrobacter phage KeAlii, complete genome
+train	329	NC_049973.1	9698	20711	20784	80314b038009286aaeee716e32cf44fb1be788e97e9277f8d1bc50b90ab10d0a	Bacillus phage SRT01hs, complete genome
+train	330	NC_073437.1	21726	32716	42174	2ddb9d139c8a8273653eac700e5076bfccd1f6affb592be39377a7a9e214d668	Microbacterium phage Lahqtemish, complete genome
+train	331	NC_007902.1	5502	16478	52162	4208f12a6adad87de57f822d3fd60bc7571612cc18026e5bdcebdea87980dcec	Sodalis phage phiSG1, complete genome
+train	332	NC_054643.1	8894	19864	45049	9a96a36adad206e0cdf2e05201258df7f2d207b8cc75c815f567e94b9c3ce1db	Salmonella phage SeSz-2, complete genome
+train	333	NC_055745.1	11910	22871	52304	684c1e370a4e0650b2af49041f50dbd2cb832616dfb8c620f592f62227111a64	Gordonia phage Petra, complete genome
+train	334	NC_012663.1	17050	28000	60074	a3e3bd390459f5e3be8a6632d98e4cdfdcde7354305161f0f7dd5f282b75fa13	Lactococcus phage P087, complete genome
+train	335	NC_049491.1	85814	96754	164746	78465174a12fc0e465cb79c2aea5885cc74fc261eddb217644ff10dd80bf2611	Acinetobacter phage vB_AbaP_Apostate, complete genome
+train	336	NC_029092.1	29800	40739	44974	ba7789d41ed50c9e637d6ccda2f7d077a40c9f0cd3e967650c3749bef635472e	Caulobacter phage Percy, complete genome
+train	337	NC_048148.1	11060	21998	41024	aceff1ab5c5ca4978d449593565f672b06c42d7acbfa3bac526867062b23e16b	Providencia phage vB PstP PS3, complete genome
+train	338	NC_049494.1	72944	83881	166330	e1a30312ab6d3d9a4053041acc9148b58488c64bc1a10f956432d8f9a97edf55	Acinetobacter phage vB_AbaM_PhT2, complete genome
+train	339	NC_054147.1	8267	19203	42452	8b5c21f2ed57b67f35cbcbcfb0763e108f0c931b593f16501c61859f77410463	Achromobacter phage Mano, complete genome
+train	340	NC_019489.1	15412	26344	41726	69a9f54fbe03256ad0b486b4ededd23971d9474721028a588124651d726e9040	Lactobacillus phage Sha1, complete genome
+train	341	NC_005964.2	6137	17033	18855	9558f773c6b2e8e68802987918b39b95addfaadc3f23d95fd749a98a4cc722b0	Mycoplasma phage phiMFV1, complete genome
+train	342	NC_071131.1	3414	14287	48833	6dbbc6683e1f985a5a7b4bce97b554222ab9eb98a59b1ed3630cfe36cf350f40	Klebsiella phage VLCpiM12a, complete genome
+train	343	NC_048777.1	14695	25566	53932	56dd13901add7af23391bc3ca3d7b67699aebef51332ab36a92d142f9b33a47a	Microbacterium phage TinyTimothy, complete genome
+train	344	NC_017698.1	1320	12189	31772	e691d7a8d30e0e76999aba8b2f2f19a3d41a3c5452e5549f8e644cb0b2c69ec5	Lactococcus Phage ASCC465, complete genome
+train	345	NC_008694.1	8103	18967	38563	effd3072034ac6e053a07a0a2b37f03eef772ee2770474f3b6cabebf818006b1	Yersinia phage Berlin, complete genome
+train	346	NC_028940.1	5343	16206	170286	0213cccdfbddb05e6da3835ccd3975a1e24f231a1b3e24fd119551c3acfd3e9f	Pectobacterium bacteriophage PM2, complete genome
+train	347	NC_025434.1	15634	26492	62699	2348ff37408bcbac72f5afa3196c0e5c0115a6cde510a853e41a0206442695cc	Shigella phage POCJ13, complete genome
+train	348	NC_023549.1	31036	41892	56789	c0e43251730d8ac6b25d7df260001a17b7c346c8eeaac70e79d3f5daaf1b3783	Clavibacter phage CN1A, complete genome
+train	349	NC_022066.1	73921	84766	108297	e29ee6c036ba76ececb5169a53c15ab31cd2efb1af731ab1b516d23c756f166c	Mycobacterium phage Redno2, complete genome
+train	350	NC_030947.1	15239	26077	38243	7e98e3ed36b1e4c3f9629b09db74729bc378a73dc05cf0760a1636f6b65cc67e	Clostridium phage phiCT19406B, complete genome
+train	351	NC_041971.1	48352	59188	83724	5885e5a1b0024959466a4d35d69ce3423bb4f9a4870b4e88a36069761b4548d8	Mycobacterium phage Rey, complete genome
+train	352	NC_027386.1	3754	14572	29247	0fe4285a41bf000e9300862061a4485d3f9ff5d4f5fe43f69446fbcc2cc63d8a	Propionibacterium phage PHL152M00, complete genome
+train	353	NC_027350.1	20385	31198	49816	841b9241de894464135af22f738841f85163cac6e8266bc8f49e656e9949af09	Citrobacter phage Stevie, complete genome
+train	354	NC_021777.1	18963	29770	43447	9dd8b4c96caaa0fc7e039c5ec84d7f0ff6a7ae2fd4c95d714cfd4c63aed2694b	Salmonella phage Jersey, complete genome
+train	355	NC_007709.1	20445	31238	43784	b9c23dbf289873df0883568ef0d48368db2046ec323f8e9ceb48f73405923ba9	Xanthomonas oryzae phage OP1 DNA, complete genome
+train	356	NC_074751.1	22196	32986	38613	e880f1591a2ad52f5c120ded5abeb20224475e9cfcc53ab8d2bfceb09d88a426	Serratia phage vB_SmaS_Rovert, complete genome
+train	357	NC_049476.1	12998	23758	32697	1b51e2ded20330cfeb47ccc504386ae896e6f4731242fda7303b18a9a8eaca06	Lactococcus phage P4565, complete genome
+train	358	NC_028937.1	4981	15724	58338	e882fd40a522a917e0e3be5b7e07f219647c75c79fbbb59931be66de2eec6308	Mycobacterium phage Ovechkin, complete genome
+train	359	NC_105135.1	90521	101253	139980	22338e1a030a145b50f625765539b937cd180c262e449796009d696b02d72f92	Escherichia phage EmilHeitz, complete genome
+train	360	NC_041852.1	6679	17401	53972	6cd55f9bebda98fdca5f605d0251470dfb7cbe422489f44d4e9e2afc0f5fadc3	Mycobacterium phage Nepal, complete genome
+train	361	NC_047937.1	27863	38550	40075	630e801d563df33f35473e5d60c65f795dbb734d85f47e61f9839713b31a7c68	Yersinia phage fPS-54-ocr genome assembly, complete genome: monopartite
+train	362	NC_108593.1	1984	12663	20678	9a9b2509996646e0a1820ca9a694f8b1c530d1135bea3ca99789b671c78e79c6	Bacillus phage vB_BaeroP_SYYB1, complete genome
+train	363	NC_073482.1	3206	13851	14205	3f03587cb442508e3a2172fdefdea08c5ca1f49408875b82516307c41a0b97a0	Clostridium phage CI55P1, complete genome
+train	364	NC_011020.1	22755	33342	50968	a2fa4a7382f6a55b6ae77071833cfe12730b556b8695ed85ee4825498d9fd2c5	Mycobacterium phage Jasper, complete genome
+train	365	NC_071047.1	112297	122854	164998	424ba0f377df97b69e3bf90b6c022a40425de749536eea8cd3719e368ace116e	Bacillus phage vB_BanS_MrDarsey, complete genome
+train	366	NC_049438.1	18077	28586	165975	990bcde1e98644e13bad484e5357ed2474d2923d220cafa699a05634bb27ac73	Acinetobacter phage vB_ApiM_fHyAci03, complete genome
+train	367	NC_070806.1	22363	32847	47953	692cd00fe84891f1c23a2d88a093fbd831ec72630a037edadde9fc259e37f4e5	Gordonia phage Beenie, complete genome
+train	368	NC_004740.1	27529	38007	44082	5f80ee63bdf496100cf6fa3745fbbeeb2d993d604a83a0b332289620b31da746	Staphylococcus prophage phiN315, complete genome
+train	369	NC_069750.1	3459	13769	42828	797148e9cb2fd0a54078e88cd624cca4739cdb23bf3417d68161edc555d75bdf	Pseudomonas phage BUCT-PX-5, complete genome
+train	370	NC_054785.1	23737	34041	53432	1d53d7fe8c92d8ff629f6f91fa1986ddc836e40f3d80160ca36c255033d8bea9	Mycobacterium phage DarthPhader, complete genome
+train	371	NC_055753.1	46355	56636	58767	68fecfb034dc075d9eb21629da3e5800de0c1f4ebcda3b68def17405b32d03dc	Gordonia phage Rofo, complete genome
+train	372	NC_025448.1	114161	124440	165178	01d273aeb08af47a7995e151ccd1f57fb2506e166d16fca4c348176da8f0b771	Enterobacteria phage RB27, complete genome
+train	373	NC_028678.1	34194	44435	56669	b80c15003939cce5c276a8102145e9a30e28e3323a2f7d16ff3dad084bc8bf50	Mycobacterium phage Cabrinians, complete genome
+train	374	NC_042121.1	316	10440	10584	3d1a6fc55d631b8564a3e12fa4167d5d573f1690d646c60c72409339b730e965	Pseudoalteromonas phage Cr39582, complete genome
+train	375	NC_071144.1	31687	41397	48050	cb2f05a7a3717b50a4f8a718473ce39c21c8c3577e23889e593d660b54f2c87b	Klebsiella phage VLCpiS13f, complete genome
+train	376	NC_055803.1	28546	38191	59400	3fcee45bd03853cc76dbddae1999c5c229016021d0dd9406cf7fdb39e4a5934f	Gordonia phage Galadriel, complete genome
+train	377	NC_105155.1	17590	27217	48841	8126b1e7b1154f628e73057d5c9593895076629cc2d8e2ba07d81eaed649e1e2	Klebsiella phage vB_Kp_IME328, complete genome
+train	378	NC_048129.1	27909	37433	40236	0ba6e7296ba01ff29c65457f43f78390e36ff14cbc95992e90d28e785a377dc4	Klebsiella phage KN1-1 DNA, complete genome
+train	379	NC_041882.1	5680	15153	43478	f52420703765efd2b35ccf88d272363422a264950fdda8f97c3b23547a3d7909	Mycobacterium phage SkinnyPete, complete genome
+train	380	NC_047739.1	59088	68518	80617	9793e3a45947f9356f085f49876d7598655b4458cb7b79323db67ca69d68e5d5	Lactobacillus phage ATCC 8014-B2, complete genome
+train	381	NC_041864.1	121821	131219	160570	3101eaa2651f01b49b160ce51ef8c232ab67099166628aff47365f9836e5be19	Escherichia coli O157 typing phage 6, complete genome
+train	382	NC_073673.1	39999	49390	62874	f6455bb316da376efe74fc3130ddab99a754341c62d033b5cebe3d8cef127d76	Pseudomonas phage vB_PaeP_E220, complete genome
+train	383	NC_049813.1	22047	31437	44219	d10e1c5b7903924f7832c4eb4b769cb0a82546a669a5099a07f203cf3db1611e	Escherichia phage vB_EcoS-12210I, complete genome
+train	384	NC_008206.2	64790	74045	78296	92e0d84253e785c2fde7147231a3b582ac27a9f0452bdb953d7c98d49be9ede1	Mycobacteriophage Wildcat, complete genome
+train	385	NC_048163.1	5959	15147	39536	ee2966b30b350fa22dfa6587f8df14c11fc19baa774cdd02bfeab07e8840e6a1	Phage NC-A, complete genome
+train	386	NC_069155.1	6951	15978	39799	fa0a1669252a1975c6e809e0ff77c5f2dde8b6772a1104ce21a88a7e70625a8e	Serratia phage Tsm2, complete genome
+train	387	NC_048840.1	26144	35022	38214	d924dc70068a933d100a1a3d97cbfd778541a9099c9dc0d2bbe932224b1b1cc4	Flavobacterium phage vB_FspS_snork6-1, complete genome
+train	388	NC_042002.1	11153	19961	39122	d8ca5d1b74159c26099831b2a5fe7babf9fa4bbf445d893b3e3cf7fed4e1cd5a	Arthrobacter phage Abidatro, complete genome
+train	389	NC_047747.1	28847	37651	40525	4989293e4cad31ab9f4e18a51ec3ffb61a651226fad789391d822b70b14b1f0b	Pseudomonas phage phiPsa17, complete genome
+train	390	NC_106554.1	72423	81207	142921	a075870f2c22444aab047a668a8e69abf37c54f78ed8fa67b71adfb1425a60ab	Enterococcus phage vB_OCPT_Bob, complete genome
+train	391	NC_073327.1	666	9172	58405	4c5e3bacc61865ec601a95666750032487bb7fd35a4aa8f99fae16c78553ddcf	Arthrobacter phage Niktson, complete genome
+train	392	NC_070913.1	6261	14708	36481	0343c6f36b08b950406d3807a8bd21c65573dfbf2887a753e5f47b33d3eb9dfc	Yersinia phage vB_YenM_42.18, complete genome
+train	393	NC_019543.1	63271	71676	160646	a2fb685c9624b2b29d514325dc1d6ddc366959129ccb37c02e54ae4932531211	Aeromonas phage Aes508, complete genome
+train	394	NC_051730.1	32020	40418	46561	57cfd3e077721a9106494c05f4480314685255e774b10c0adcc79b79c0b3f36c	Mycobacterium phage Jung, complete genome
+train	395	NC_073323.1	15750	24129	45288	dddc061a8b981038591a2af79258af25fe0ebaf719a3ab60cf5c38f68d11b35c	Escherichia phage vB_EcoS-phiEc3, complete genome
+train	396	NC_055901.1	84660	93035	94826	5c0676c6cdcba626acc233a74cec8e20ac87500e8387af7ce26e73bf9372adeb	CrAssphage cr130_1, complete genome
+train	397	NC_070654.1	14686	23017	35936	a273e62b1c45dd7b55e404be27c5e8eaaa1e68b985a70376ed7a5389542bd07b	Streptococcus phage 7A5, complete genome
+train	398	NC_005345.2	6099	14421	49220	7aa5baff960f4ef42da11d33c49150102c30f8a0a0cd4a1fc371a35857cbd247	Streptomyces phage VWB, complete genome
+train	399	NC_047871.1	29046	37350	136589	b758555ad5360138017919706fc56a9d1b63748b011472b27d86c3a1a96d0680	Listeria phage LMTA-57, complete genome
+train	400	NC_051714.1	45337	53620	58930	3f70cb4d6829880c5c72d97951076c23bc41d9717665da51903501b7e5c4fbc0	Mycobacterium phage SwagPigglett, complete genome
+train	401	NC_041853.1	20068	28285	49186	edd0a42b8c0800b3b571590520eb0a6626dd717564ff8db9a4adf9bfdfd3955b	Mycobacterium phage Marcell, complete genome
+train	402	NC_102106.1	48369	56565	114211	a2d46ce970282ecd5938412d415596b42ca171620c62c80116f80d9ba00fd411	Salmonella phage falkor, complete genome
+train	403	NC_055879.1	72545	80720	89781	e2abf936388a2a669e55661a353e8d54cb3d88d1ef707deff2ec98146e286442	CrAssphage cr110_1, complete genome
+train	404	NC_071049.1	90114	98245	160590	e8ea06a2f6df8a3b4104eb9c4ac10f20473642234b9659c025b1e9c89c31ad47	Bacillus phage vB_BcoS-136, complete genome
+train	405	NC_054652.1	36071	44152	46907	faca9457a30194258500cce589edb326b57cb3dd8c363a9addc07d5fc7f35a7f	Klebsiella phage YX3973, complete genome
+train	406	NC_048633.1	23057	31127	44696	eea719e8c48cc2acca7fc517445787c73764d448b98f90930258e91f1618b0ce	Bacillus phage vB_BceS-MY192, partial genome
+train	407	NC_055065.1	1110	9122	10636	8c94418cade330ed16d8f7cfe6c223e0ce2564599702fc5909b55dca38cdac01	Vibrio phage 1.020.O._10N.222.48.A2, partial genome
+train	408	NC_047986.1	16476	24466	56708	bfd7380580f9ea76ff2978f7ab8f73069b366fed737b45a44e35feaef289b109	Microbacterium phage Krampus, complete genome
+train	409	NC_031117.1	7908	15868	44885	60a589d4d139a1bb6cf376d1b7e3c9ac12c4381e6ea76bde28fc82631250eb4f	Acinetobacter phage LZ35, complete genome
+train	410	NC_028872.1	41360	49317	86252	5899bf3179fd43605219f170a23a0030acd81cc2d9e677b8816755eead932833	Escherichia phage HY02, complete genome
+train	411	NC_022756.1	12134	20041	40931	c7429976c1028eff0be4199f5e394ea99e38b356367d887a6cbe167d828d13fe	Lactobacillus phage J-1, complete genome
+train	412	NC_028862.1	14181	22079	44222	eacd97ade54a7e4397bf893fb5a91c208c8699946707fc33e8408945207434cc	Staphylococcus phage vB_SauS_phi2, complete genome
+train	413	NC_062777.1	36242	44077	94533	cf319bc5f20ecd960b8752285af576c6865c43da5cce5895192ba0b53fc99a78	Uncultured phage cr25_1, complete genome
+train	414	NC_105136.1	128006	135778	138240	2319b6aee0b8b0912eaf04e24ff5242b0e19f8d0c61fbac8a3c1bf2aa6d24346	Escherichia phage DrSchubert, complete genome
+train	415	NC_070999.1	156446	164215	235066	3b8061191bfbfa38ba30532155daf96bea1d8bf80297a8b6ec4938935fde9e5e	Aeromonas phage pAEv1810, complete genome
+train	416	NC_047776.2	26353	34104	149268	bfde8df1ec2d06fc5e9b40ab0b493ce0a7279e0dbc822a8aac1ba61b09d08427	Escherichia phage ESCO5, complete genome
+train	417	NC_028890.1	77660	85402	162486	76037cd3a22d41d4a04f1b025afb7690bd06c45d136f7f62279464fbc4342946	Bacillus phage TsarBomba, complete genome
+train	418	NC_031086.1	23651	31384	40570	b5cea7814ef8550ef57d110db76cee5d1fb75d5d823d5de6b50e894265b049ed	Acinetobacter phage phiAB6, complete genome
+train	419	NC_028697.1	9905	17636	33900	5bc4395a91307bd6fc5934e995e59da5aaa1203c1947fb3d2e32f3ad57ba2f6d	Streptococcus phage A25, complete genome
+train	420	NC_004820.1	46401	54122	61395	d6c1a62e3405fc2a63e3163de7ccedc6e5ac4cf683415d657cd19c1c098650ff	Bacillus prophage phBC6A51, complete genome
+train	421	NC_071130.1	8296	16002	47333	08c2e29105ab99fa9a1f9b65d2b008f07d8ae31c379f9a85d00f02e1fd5f6988	Klebsiella phage BUCT_47333, complete genome
+train	422	NC_047703.1	1492	9187	37553	be66783b0f27f688bc45718523ee27a3572a3aa232567be6a6605300fb3344fd	Uncultured phage_MedDCM-OCT-S30-C28 DNA, complete genome, group G8, isolate: uvMED-CGR-U-MedDCM-OCT-S30-C28
+train	423	NC_013650.1	145060	152752	155445	0ce017576c204eb9808a48b966658d82a49143cfb94396230d877be1e01ac27c	Mycobacterium phage ET08, complete genome
+train	424	NC_047861.1	16552	24241	94005	85de81e0724c3ac964ea1a727930db9ef6a4ba2ca7b825d1d50daa1cd9319877	Bordetella phage vB_BbrM_PHB04, complete genome
+train	425	NC_070673.1	3362	11049	38258	2d8cb2e199711dfdf019686d02e365f6023d04e4a6701e80a4e9529f311424f5	Streptococcus phage CHPC873, complete genome
+train	426	NC_004681.1	37269	44951	75931	b392a17a055f4428d2f29fc21a110b044f4917c4386422ab3bb0e23dd37c926a	Mycobacterium phage Cjw1, complete genome
+train	427	NC_055860.1	31374	39055	69258	ddb663193ed84768a5030e303cf338253a354156153ad162fff25bea0d530621	Mycobacterium phage Heath, complete genome
+train	428	NC_054953.1	22329	30005	55145	0a2ac4a064022cb100799b00e92d2b0fc03e94ae3eed38aa62714cf511b04d86	Halobacterium phage ChaoS9, complete genome
+train	429	NC_028792.1	3368	11043	56826	20e8766fd3553daf5be5151c61c6c7718eeb0f2de71e18ab5374c8f937dae367	Mycobacterium phage Kimberlium, complete genome
+train	430	NC_041952.1	31309	38976	58279	f66b46a345cbe94c188b93b617f5a16e7dd49aac9c84c12abee436999b3293d5	Arthrobacter phage Gordon, complete genome
+train	431	NC_022060.1	4283	11940	54314	feb244e84ad0fd0cc54aee5aaff37ae088dd1060d53f1c7295c815aec475dc65	Mycobacterium phage Velveteen, complete genome
+train	432	NC_051687.1	32228	39881	57984	b3c9b99272150ddf7b59e42265b00775e2d193a6373c10cb695f44d55c6ecf50	Mycobacterium phage Moonbeam, complete genome
+train	433	NC_018832.1	37816	45452	58104	2c125072cfa5852fd94f6962f355450dcbb0b6f33ba8cf5c598286e3d3c0e61a	Providencia phage Redjac, complete genome
+train	434	NC_013643.1	4972	12593	36270	6a30ca188acc7b6ae282ba416b9015abdad0431f846c6f37b028db24de4ff491	Enterococcus phage phiFL2A, complete genome
+train	435	NC_024788.1	147546	155145	162816	32e98f6d317d6f8d9f6d1d8e222e72be20316fe5e89641da4763b2644fb150b8	Bacillus phage Riley, complete genome
+train	436	NC_047977.1	11165	18753	97757	6ffe85a7b66c239ed878a422fdeca3f8f32d34a394a455e8e8f052a6b731bea7	Microbacterium phage Hendrix, complete genome
+train	437	NC_041918.2	7763	15336	47718	5c171521779b5319d744453286376cccb5c432cf630a18c2173af687f0c6062e	Geobacillus phage TP-84, complete genome
+train	438	NC_073459.1	27275	34841	47895	ac7edf65cfc70348660cbadb941170d0f73a1a55db2f828b092240b7695f45db	Gordonia phage Finkle, complete genome
+train	439	NC_138486.1	39068	46623	50485	fbfbd85746da6999af6f00f478a93d62fc2d02d439d0fda3f80d2c715d8dc83b	Klebsiella phage cp24 genome assembly, chromosome: 1
+train	440	NC_031077.1	24929	32479	41760	c22a65c72b88518c4942143ab3572d32f81e7499fb8ca902e24d91850b33b74f	Enterobacter phage Tyrion, complete genome
+train	441	NC_055050.1	14508	22050	30189	1cb9af3e450649ae286ca60453166c01fadc0c8e2e3a79fcdb11d794d29963c7	Lactococcus phage PLgW-1, complete genome
+train	442	NC_047915.1	38570	46105	54725	71e169f794945cf6ffdac9bea67f95261e70ae0bbb28d1a3c26ee425c1452e22	Faecalibacterium phage FP_Toutatis, complete genome
+train	443	NC_054774.1	20014	27540	51594	57ed0822c9a5c5e65aa593294c5900084f49e531d69e0c9b8e1e4d753f37e2a9	Mycobacterium phage Naca, complete genome
+train	444	NC_074742.1	20350	27870	38255	96933f55c67729b052eb68ac70f91bb04df92f30bc48f1bb61de898233c09a0a	Pseudomonas phage Fc22, complete genome
+train	445	NC_015280.1	159812	167330	181044	61f6e615afa9a842de0c9393eb3ea453396cdca48c788ac2e35dfa6cd842b03c	Prochlorococcus phage P-HM1, complete genome
+train	446	NC_020875.1	54471	61972	182801	5f947255ad00bd05a38fc0b234188e4b4b8264a81570df4c19b45671c7257cf4	Cyanophage S-SSM4 genomic sequence
+train	447	NC_029120.1	17344	24840	60875	bab87cfde9b569d09e5578591c3d1d75fd28d6e18849bc8d09a303b740190cb0	Shigella phage 75/02 Stx, complete genome
+train	448	NC_019486.1	10293	17754	42606	e1abd6d6b5a3e6727186b931c49e6c2d2bb84ef6353b333ee7fa1021a9c6db6c	Lactobacillus phage LF1, complete genome
+train	449	NC_031945.1	11392	18845	42696	bac2f154a135c2991906e555ebd150357188a5ba57a00737afec763943b004fb	Flavobacterium phage Fpv11, complete genome
+train	450	NC_073364.1	4920	12372	55686	f0336c6c437bc4c930d76f8ecdfc5060f300db957ac382c703f8c120b83efd8c	Microbacterium phage Matzah, complete genome
+train	451	NC_026588.1	176	7628	60285	3aa922f283da57f18bfeda0b59b06a180b97ded229111aa764fa301430b81f09	Mycobacterium phage Squirty, complete genome
+train	452	NC_052980.1	29525	36967	59078	57b7a5bf9ce6420eb4d15609e5a7dffb355fb41feab2ede43aab2af4f192d6ea	Proteus phage ASh-2020a, complete genome
+train	453	NC_109280.1	123185	130626	149624	64d7ae444aa7e928924002baa371a2bbaae82cc66524c019825528890cad770c	Enterococcus phage TJE2, partial genome
+train	454	NC_047866.1	2140	9580	42167	d6f20bcfa55926985e90f9717cb5d9e861dfb1f063c510c0e571e1a870f9a188	Aeromonas phage Ahp1, complete genome
+train	455	NC_031247.1	18882	26318	50636	6ac99e5252f2a50e017fead3835b239ddeeb14e5998ab45e5c29d79252f4ab78	Gordonia phage BetterKatz, complete genome
+train	456	NC_047795.1	29756	37187	40785	730571effd3884472837fe25563cc2125671b6bb898ebbf20fa6467ebb187b82	Streptomyces phage Raleigh, complete genome
+train	457	NC_018087.3	61191	68612	166687	d8c8aea53b6f4c02db0b9caf1a968d9d90c8e8acf103fc07f1f3dec166710916	Acinetobacter phage ZZ1, complete genome
+train	458	NC_042091.1	103263	110681	112225	1e44098a2924531ea36f598deca94a3aeefa0e9be97e624f3c0dd982232ed36e	Pseudomonas phage nickie, complete genome
+train	459	NC_106513.1	86663	94071	112115	85690965a6ed79da3c925ef6565d8f5021eaab4ad41e21ce29c07d5717800f95	Escherichia phage vB_EcoS_ESCO30, complete genome
+train	460	NC_028946.1	27862	35263	59652	468bcbb39e3943b7be0d85880ba3702c016aec0b535891a51bb468029c192e7f	Mycobacterium phage Dante, complete genome
+train	461	NC_022087.1	35689	43080	53253	e9b77f0508c723b7a20716843cee1aa374fe6e1092da956e7ea39a5537e9c0a2	Mycobacterium phage AnnaL29, complete genome
+train	462	NC_031078.1	42444	49825	50082	2a5cf9f5d6259258a64707ab5bc46be7dec946fca72f5202ef6454d3d8f1c89e	Streptomyces phage Nanodon, complete genome
+train	463	NC_024791.1	17409	24781	50440	8ea1419e977b4caa7641660264cc499f05c61ac563b92ca482ff7660d8b228fc	Vibrio phage ICP2_2013_A_Haiti, complete genome
+train	464	NC_024203.1	4680	12029	53513	fb7c5c2688b40fae659fb602d6895e0a1a3fe6b6d898dedf300901f9015705f9	Lactococcus phage P092, complete genome
+train	465	NC_015269.1	21748	29091	118351	589c0da30ad6f464d2335c64e9f57bc3f8ddae7a4252385c96f50ed2d2329734	Salmonella phage Spc35, complete genome
+train	466	NC_048030.1	2438	9779	10313	fc88e9c2320dfea314a83c422e323a16bc463b08ee0352fb00a2a31500fe1442	Uncultured phage MedDCM-OCT-S08-C159 genomic sequence
+train	467	NC_079175.1	18915	26253	53040	d895f96ba58ef619061dafb19e24c07790ecd16cf2419e0acc74ceff2bc5d4dc	Escherichia phage PO103-1, complete genome
+train	468	NC_054972.1	16300	23627	73413	23e7002b0633ab56993534bb70bd3ab8c51f3022d91a8753ba1c72bca86cebcd	Achromobacter phage vB_AxyP_19-32_Axy11, complete genome
+train	469	NC_055887.1	39858	47177	92815	09ab77b7d6459d58161e8dd7ccc779e5bd7b1a10ef3ac83e4b79630d70b0c05d	CrAssphage cr271_1, complete genome
+train	470	NC_051736.1	17842	25123	46732	b5944abb60772fb99ce5ac2a60f8e0621fe5c342dbd404ba2d1e7a4451578403	Mycobacterium phage Arib1, complete genome
+train	471	NC_070822.1	17695	24976	39940	81f2e01baa15bf8d38d1ecbc6a9393b81e802caecc254cd382e7820b62e6cb60	Pseudoalteromonas phage TW1, complete genome
+train	472	NC_070765.1	28689	35965	71419	320ec7d461f2aeeed8457c9c464c4a6c13e193eb08107359bfc4e9cda0f8c8be	Mycobacterium phage Onyinye, complete genome
+train	473	NC_019450.1	78386	85655	93017	8b10f0eb89cf24dcce65258fa73c1968e375670cb95404dbb78b4a77312bed16	Pseudomonas phage JG004, complete genome
+train	474	NC_010326.1	28314	35570	43548	ec3b40102795a09f2b618960c021817fb3bf9da62e994857807f5f513e83c95f	Pseudomonas phage LUZ19, complete genome
+train	475	NC_048174.1	16409	23664	43630	668324a4ebd478aa138adae7dbe9798e8f60a828e37d4187dae589f1544855c2	Shigella phage HRP29, complete genome
+train	476	NC_007501.1	2993	10247	36466	05bfc3ac44f391c44986a7e23669ed75585da7fbe22c0dc5f4a6251ea83e1087	Lactobacillus phage Lc-Nu, complete genome
+train	477	NC_031224.2	44191	51443	59443	3b129c73d682325d70eba2c5b2b432c200ae04680de93b0d254f24da4e2ba288	Arthrobacter phage Mudcat, complete genome
+train	478	NC_102114.1	76956	84206	112590	43b42b9f30cbbbc301beb804e9b66d71d8ecaabb231c3088cd8aaafbae160774	Salmonella phage smaug, complete genome
+train	479	NC_006820.1	176235	183460	196280	b67356c15b68262acb63723f2b2b83f48a5bbf74c39e6a9ef5db79af77168b46	Synechococcus phage S-PM2, complete genome
+train	480	NC_042344.1	37765	44955	56147	0693875458cc58719199de6a85db1a8f7aa5d1220f89dcbcef38624476b649dd	Phage Sano, complete genome
+train	481	NC_010392.1	11482	18630	48491	09668b1ee8620e7e581f904485060ee2ff7b616236bf3eeecc5e59075825acc2	Phage Gifsy-1, complete genome
+train	482	NC_055883.1	68022	74474	98164	e6f56498b280bf760090f485c2da69c70b70444f75b55863aa6cd13dbb92c313	CrAssphage cr85_1, complete genome
+train	483	NC_054982.1	18230	24663	43878	f96a4b6af19d1f5359d98c1ec575474d843735ddb2c4fc05797b367e604c1c2d	Staphylococcus phage Sebago, complete genome
+train	484	NC_028745.1	38361	44656	66102	399054af92e6d77105703a7b88f70b8bb25d1c6280fb58cac509bb623ab41ba1	Pseudomonas phage DL60, complete genome
+train	485	NC_054899.1	128903	134796	168403	e9b3e77d9bfd81430ac9fa13f37be454efedb482203d063f3f5255c97f34ec36	Citrobacter phage vB_CroM_CrRp10, complete genome
+train	486	NC_019723.1	30803	36635	47090	811ee524e45f6cc491778e9d430d773e46dbb05a2c2f4ffd439e7ec7cd7090e2	Enterobacteria phage HK630, complete genome
+train	487	NC_048782.1	26762	32509	43943	4f9a575fc44feb7a4dc9ccbc78b98f5ac440c43e95805e6714686846e420ae4f	Rhodococcus phage Sleepyhead, complete genome
+train	488	NC_048647.1	42082	47269	126504	100db55de0119b9a9b615a0169bee0f639c4e414f0951f382f665cba1e252526	Klebsiella phage KNP2 genomic sequence
+train	489	NC_020879.1	42160	46659	161978	32e65b6d87d6f7b2591cbe13082bde7d4f393db1a4b0f64d4dd2d892c2eecbe8	Aeromonas phage Aes012, complete genome
+train	490	NC_048166.1	53956	57902	88403	993e24804e4082051234589eec8b2c1c1e16d221b69d35bb464451f8e8bb7dd0	Pseudomonas phage Lana, complete genome
+train	491	NC_070679.1	18889	22791	37303	e19f44f3e981d6f67255c9cf93739c1ae67a61cef65786298ceb33565e9b126e	Streptococcus phage CHPC927, complete genome
+train	492	NC_134744.1	13123	17025	30101	646392dc1da7737a79be49ce32f69ae8ad4de0f13e4d70feb54a4729253e6703	MAG: Bacteriophage sp. isolate 0049_62566, complete genome
+train	493	NC_073174.1	2405	6252	40748	daf2d0ab28d26b0f7beac25dd1537c25449f3998af4f4e7c7074cc92c1afc093	Salmonella phage wast, complete genome
+train	494	NC_055043.1	5772	9609	45971	08c30e87e4b4c3ca4a0fe83f5e295cb92e5644db458c374c7a7d885dd4134c14	Staphylococcus phage SA137ruMSSAST121PVL, complete genome
+train	495	NC_048018.1	16542	20356	52195	1848384d860a624d87d5cc7fab666fe4597c6ba4b90af372267694cb872f50e0	Gordonia phage Apricot, complete genome
+train	496	NC_048100.1	7598	11363	38449	ddf908a268c2d292d506ce84b8ea3580aea6cc5e72f2fb88d7c46ae3015f69d0	Arthrobacter phage Kepler, complete genome
+train	497	NC_051664.1	33725	37342	57955	54a9167f7e0fcf86ad78b2daa0ad63642ae6347cec94ffce5b56bf112ad6d20a	Mycobacterium phage Gorge, complete genome
+train	498	NC_001271.1	35560	39130	39600	98db5447ced1d2fb2a42a617516b4a8124d466ab7bc4902370dfcdc39b000853	Yersinia phage phiYeO3-12, complete genome
+train	499	NC_055748.1	108331	111632	166130	84cdf86c318f16e381abb5e9b26bea8182605dbb385e2fff42c3df0ee29f84ae	Klebsiella phage Mineola, complete genome
+train	500	NC_011611.1	12294	15567	36885	ff34647af6f58df3d5d4234b88826ce64d762e623e16f4ce2ec031fcce03e061	Pseudomonas phage MP38, complete genome
+train	501	NC_070916.1	11855	15021	29546	6c9198de268b3603b5d9181e9bb4457a3cd124d27f78647b2e4dc03bff357ff4	Yersinia phage vB_YenM_06.16-2, complete genome
+train	502	NC_074158.1	775	3940	3952	71081fbd468586bfc094628ee00c39bbf8699e72af2ed004ba7597a046dd4b51	TPA: SsRNA phage Gerhypos.3_23 genomic sequence
+train	503	NC_070698.1	20494	23462	35025	919f14956c167e55119e94861009f5035d9dbcb12b1a66c64f283b7d72bce1a1	Streptococcus phage P7151, complete genome
+train	504	NC_054909.1	13530	16330	168805	fdbde13cb24ded2f3d776e7e24bc1da8d8a1672cc4905d85a9b58226946a41ef	Escherichia phage EC121, partial genome
+train	505	NC_028919.1	17502	20194	45673	3c7dd8e5657ebed2a97f93f6b10ba083bf9316a80b582fa81b1f8556eca4aeb6	Pseudomonas phage DL54, complete genome
+train	506	NC_073090.1	8587	11237	37369	7d37f17d61c72f7c9cad57a3910a518c31ce04422a84adb0045e86f0af3e2d3d	Bacillus phage vB_BanS_Athena, complete genome
+train	507	NC_047761.1	28713	31303	41310	0e854f13b9fa6857b6aab6dfdf7c409ce1e62e4d6a764bcc8d25f265bb5dea87	Klebsiella phage vB_KpnP_IME205, complete genome
+train	508	NC_104951.1	3971	6482	9721	f5a4dbbf9b4934e40f25a4e250479faccf06805c5879ff49be721e7520c33afe	Vibrio phage vB_Vipa36, complete genome
+train	509	NC_022059.1	3784	6149	77367	0dc0960a4f8235a62e99d328f1d56170fbc00c911d825f2a48ab6d73e3591105	Mycobacterium phage DrDrey, complete genome
+train	510	NC_074221.1	1247	3608	3969	80b57265af75a7795f1f27f3e929c5d2517559224c2fdd562860c012716c03db	TPA: SsRNA phage SRR6254984_1 genomic sequence
+train	511	NC_031242.1	41518	43844	174307	3917b75e75039e66dba564b03ba5456534c3414568271b4d466d3592f1e17711	Cyanophage S-RIM50 isolate RW_29_0704, complete genome
+train	512	NC_047970.1	36100	38391	40540	af74e9aa31ca10e61fa9c95aa278bd8ed7363e0bfa36e8822745d97e7c299913	Klebsiella phage KP32_isolate 195, complete genome
+train	513	NC_004171.1	1132	3335	4213	6b36176603481df8d84598a17a13381b012f78fd2efb1b010dfaa0eab8ad47a1	Pseudomonas phage phi13 segment M, complete sequence
+train	514	NC_051705.1	6109	8284	57356	4d22a7bdf77822593f3c006e4555a6c68feb19177dc67f6c14cf147dca22a278	Mycobacterium phage Royals2015, complete genome
+train	515	NC_030948.1	29744	31886	167619	283586f1e78fbe5cd4617b50fad5ff09f42d9c8ad9c4ff7b9c51ed17be5f1f0c	Ralstonia phage RSP15 DNA, complete genome
+train	516	NC_055747.1	30794	32897	165795	430061f4c237537dc012c03a3368f275c248fdd4b9bfe006cac217d91edea5c7	Aeromonas phage 60AhydR15PP, complete genome
+train	517	NC_074372.1	631	2706	4652	3154fdd7ccdb082036c9b033fb37dcc1f09bca4e04154a2dff1d2f8adcbf4b46	TPA: SsRNA phage Gerhypos.2_15 genomic sequence
+train	518	NC_070704.1	19128	21195	37201	4c07de1ce6036f203dad37a40d8b9745c7567afe3cddec3fe30879c199c49a45	Streptococcus phage P7602, complete genome
+train	519	NC_070831.1	46230	48157	53867	e80332bdabc1be497c2d433a906d61e3f75bd3b4ed134ba628d65909d93f9801	Arthrobacter phage Richie, complete genome
+train	520	NC_042092.1	54460	56359	67498	aa6239c94fc634497c0fa44bbd9937183db654805905fa17d87ab0e836134bd6	Pseudomonas phage tabernarius, complete genome
+train	521	NC_061438.1	30948	32839	37414	15593e751f9af7e06e19f7ca23eb8465a402664d4b33910335bfcfe037c98a93	Pseudomonas phage F_ET309sp/Pa1651, complete genome
+train	522	NC_031912.1	59872	61743	89937	b7c39ae9b9c551b5cf6d44bee40f09285bd1ed3e6d23ba3fd5c81a3558e64735	Flavobacterium phage Fpv20, complete genome
+train	523	NC_073196.1	9480	11277	41850	0f588c5c3540ff9bf76166b48bcc872f084867a7a7afd362e7b13f1264d1f815	Salmonella phage NBSal006, complete genome
+train	524	NC_049816.1	12492	14105	51111	8ad80f45071c9cf84be8235cbd2d921af5aa554a7282e9d5344cde0075a98898	Escherichia phage tunus, complete genome
+train	525	NC_073980.1	2082	3449	3901	a8f06346388997eaf6b74884e98fc6990de2eb7ee0ccdd9c75f46db90415efb1	TPA: SsRNA phage SRR5467090_4 genomic sequence
+train	526	NC_023576.1	4576	5931	39207	66dddf48e762f55b47a867c5cfa12a25071dbb7191d3d400463505a46dd14ca3	Citrobacter phage CR44b complete genome
+train	527	NC_042122.1	27194	28546	51894	d4213ee01a051fa2c25cd53fa66e021884915cb0e0e83266c30e24ab66714e60	Enterobacter phage Ec_L1, complete genome
+train	528	NC_048677.1	133101	134431	145162	68a4659140fdbc2722284f2bfe91ece8b39030344641b8ac7619d90b8bab0a0a	Lactobacillus phage LpeD, complete genome
+train	529	NC_042033.1	337	1652	71547	26fd3dc4832548b2b7167819e79c9787a7782a78352d18509b7b3a2e2f4277bd	Mycobacterium phage Send513, complete sequence
+train	530	NC_047721.1	78265	79575	137031	93ef0799a421b21f055085f60b3663c957d23b1ea2b353d149433e9a6d7156db	Staphylococcus phage SA5, complete genome
+train	531	NC_073883.1	2006	3312	3667	946487f6942f039a9782fd18b7c81bf91f801f39c436df5828869f4f675b9a78	TPA: SsRNA phage SRR6960797_2 genomic sequence
+train	532	NC_024138.1	29265	30517	65243	47e06e66fc6624b346c13920b2d1b4cd0858b2a7ddbe468a9d785196bdaab1a3	Mycobacterium phage MosMoris, complete genome
+train	533	NC_072500.1	31742	32983	57919	812acd190de70c84bdbb3ef38fd058797bf460d9997930dfa4600a8f3814fa10	Pseudomonas phage vB_PaeS_PAJD-1, complete genome
+train	534	NC_048727.1	21787	23017	58476	85ffcd01f4e1e9b379426c46325d98b7652aa087fcebc2f4ccb889754242c50a	Salmonella phage Siskin, complete genome
+train	535	NC_073211.1	35615	36817	41941	80fce5cf36cfedefac26914a2b06a0d56f3ceb5da4b0621968fdd2fcc5fa9101	Salmonella phage T102, complete genome
+train	536	NC_049472.1	119366	120563	160795	9f47053363e19533f573edfb4d6cca24fe448735b81e74b0c3c8a523c24132f6	Klebsiella phage UPM 2146, complete genome
+train	537	NC_048087.1	49455	50604	152770	e410bb42a9b4af4259c32798e5fd6e6ad0d16e99ba8054c70dbb49df4c789429	Enterococcus phage EfV12-phi1, complete genome
+train	538	NC_105334.1	1957	3061	6658	ca2eaadc44f66572ad512541e2dec49b21c126e25f072f2f5ac1834d7ae7bcde	Vibrio phage V5, complete genome
+train	539	NC_073765.1	1569	2666	3670	5ecfd813415fc01565cecb9de5670c608c02b59ce926d51c96560f58c21f3c90	TPA: SsRNA phage SRR7976299_3 genomic sequence
+train	540	NC_031084.1	28050	29111	29249	0d6277e0e4cbc65b15bb7efbf74e0a8eab2e6e8fad75b3a91fa43f957fbaca3f	Propionibacterium phage BruceLethal, complete genome
+train	541	NC_052660.1	11442	12500	150473	26851ad997001a503bffc587b00aaf896927aafeebf06090444ef2cfc4bfb603	Escherichia phage tuntematon, complete genome
+train	542	NC_048053.1	195220	196245	253323	415bab3d379829693f9da5b3789916b40b0b1f2bed817a589e685ff8d347c93d	Dickeya phage vB_DsoM_JA29, complete genome
+train	543	NC_055869.1	92436	93460	98340	4377e25923e1e50cb606a54964f295ab87a5ca3b511892bc4d1992852ed408c0	CrAssphage cr55_1, complete genome
+heldout	0	NC_062581.1	12493	293674	305260	13b55f83f7f7bb3b6670c4117d593d34d29d5de6dc3397613f8aeb21b0aeb14b	Pseudomonas phage Psa21, complete genome
+heldout	1	NC_049851.1	4985	246544	262653	6e2cf85b82ad7fb3636719a11e6e025c04b9851b040e6e3c513e160b7c9666e1	Burkholderia phage BcepSauron, complete genome
+heldout	2	NC_061440.1	1214	236859	265146	7deae9eaf1b68449cbc6ef042144467e6e5fc578e382ef56b6b29244a434536c	Erwinia phage pEa_SNUABM_22, complete genome
+heldout	3	NC_019538.1	1029	231436	231743	b1026917cf38ed2329e2422a4dd928431352f7145668863d9314e4feb8ddb31b	Aeromonas phage CC2, complete genome
+heldout	4	NC_061442.1	10879	241156	261719	0e4c7d65d4c180eced8afb3b68e1481b32164f6d0036e97f0e2e55d2d5885536	Erwinia phage pEa_SNUABM_35, complete genome
+heldout	5	NC_019401.1	114582	343331	358663	5e1b2f54275cdc8c284dcbad41df61fc15773c756250b5e14ee5a94503e3e212	Cronobacter phage vB_CsaM_GAP32, complete genome
+heldout	6	NC_048046.1	13070	237568	308141	8a356cfe2b69427d901d27d828260fc98b54024e9d6fe1ec0823f2d525585e5e	Caulobacter phage CcrPW, complete genome
+heldout	7	NC_048674.1	3744	226826	229335	e8b9078074a0102550e19393437286300be5c93747019da078c82cad4182b8e5	Aeromonas phage AS-sw, partial genome
+heldout	8	NC_005083.2	23674	243147	244834	d7e44adb39d39908f3a98a6612a57b114ce4b1a631d20181c7e91ae589ddb2c6	Vibrio phage KVP40, complete genome
+heldout	9	NC_028899.1	3359	218057	222888	5cbb5791a704578d2b6830eeb95d805199b8f7dc5019fe656965d144d1bb9796	Ralstonia phage RSF1 DNA, complete genome
+heldout	10	NC_070650.1	42912	256654	265389	592e3737444ec5203b625b3a46eb3c11f16c1e2ca09d69afc5f5c2da66162044	Klebsiella phage vB_KvM-Eowyn genome assembly, chromosome: 1
+heldout	11	NC_028950.1	1226	210996	223932	3571957bb303a361f3dd4abc09011e03d344f33a43e03b03e6d647b85411f456	Ralstonia phage RSL2 DNA, complete sequence
+heldout	12	NC_070963.1	17369	223087	240842	5ad353cc198ec52b1ad8746aaac017c3b2997efe9b66c0a6a970dc62fa7eb32a	Synechococcus phage S-SRM01, complete genome
+heldout	13	NC_048747.1	26050	230104	242446	0293c99e2ec4768e44549deb98404f65b64d361d1c48dd1acbc62b80a7aaa048	Vibrio phage 2 TSL-2019, complete genome
+heldout	14	NC_019408.1	10767	214812	223720	734873a5d2831dc46698cc2b618d13b0948f22eb066811386441083ab0ecb632	Caulobacter phage CcrRogue, complete genome
+heldout	15	NC_061451.1	44195	247143	265635	3a73649e15716f2bf65405a05e25cd04523f6fcf9cd9e21b03b3097d391f3b5e	Erwinia phage pEa_SNUABM_7, complete genome
+heldout	16	NC_048821.1	20753	217443	237509	b5389e46ffcc1d1b3469f77e965faef6547d3173c921403ada2dd0477e2aab75	Photobacterium phage PDCC-1, complete genome
+heldout	17	NC_061444.1	70913	256490	265891	aa9213c0e960b8fc4a60a970bac35e91b1d53a666dc48358371ae872fcc8af80	Erwinia phage pEa_SNUABM_32, complete genome
+heldout	18	NC_007581.1	1122	177809	185683	28f5423d67d0defc1a560689490525e9d95b9d24a92a413d834e7f82bcdf5a66	Clostridium phage c-st, complete genome
+heldout	19	NC_020851.1	18834	192694	208007	371111f911d9474703d81dc7e6bbaba5415afea4f832db33ae30977e41f12683	Synechococcus phage S-SKS1 genomic sequence
+heldout	20	NC_031057.1	6118	178881	180219	d0c6e57744dcb694e8d536f3e20f11e3bc1a1c2f865c947b316bc11cd505dd43	Citrobacter phage vB_CfrM_CfP1, complete genome
+heldout	21	NC_019405.1	28441	200263	215710	9a8a0ef245161225382028b6ad3a1978b6990fd2f9aa53447624016519d55098	Caulobacter phage phiCbK, complete genome
+heldout	22	NC_015287.1	13174	180385	232878	758e4942e84b4fe944634b43be0b0601c9578d36b32bafe4a9aef8c04b9284b0	Synechococcus phage S-SSM7, complete genome
+heldout	23	NC_055780.1	341	165758	167379	903fb3ad54dac88760b5d9c2bb1c0fc4a670a8ef5ea6749695ff747b53a9643f	Escherichia phage MLF4, partial genome
+heldout	24	NC_042138.1	475	163479	175206	3234468a874baabf4b228e7b702fc47e3982ad830259134141f740ac78807e0a	Klebsiella phage PMBT1 genome assembly, complete genome: monopartite
+heldout	25	NC_014660.1	2658	164771	167713	e1566782c197e7b21ce61f9d5d105312a00f6ca2b44d771de8c3f4b8579c6284	Acinetobacter phage Ac42, complete genome
+heldout	26	NC_014792.1	4807	165164	169285	8e7b71d76ad84184638cd01298321a9c37f3a7385ecdbee378c00928966b8557	Enterobacteria phage vB_EcoM-VR7, complete genome
+heldout	27	NC_047713.1	24566	183725	223270	537a9ae4198a9300d46515bf28ee750d72c95da9172ccb99e92e30682e9144fd	Synechococcus phage ACG-2014f_Syn7803C8, complete genome
+heldout	28	NC_048102.1	299	157040	158485	a03d07075aca44944accb0f66b74c9f72131b67a2fb163748a7330ea92a70ce7	Synechoccus phage S-P4, partial genome
+heldout	29	NC_027340.1	8703	161860	162160	c4c34dcbaba3f8714930a548de165b2c8c1b47047d46c0f121c496a3ef5e9226	Erwinia phage phiEa2809, complete genome
+heldout	30	NC_041997.1	2319	155398	156281	1650c8362d85356976c7913e0a5cb6bec9eb4affa1d9010dde05fcbed3764481	Acidovorax phage ACP17, complete genome
+heldout	31	NC_055715.1	12985	165206	167034	25631ffac08e664003556e56323b74c0c9586703dc7fcf43610427f3f2f3f36d	Klebsiella phage KPV15, complete genome
+heldout	32	NC_022769.1	2786	152481	165238	696b689e000f40bad6547fec102b6cd3816e0175b19fd2bc09f9984cd1a5179d	Bacillus phage BigBertha, complete genome
+heldout	33	NC_022343.1	1294	150892	159991	7a135a33daaf76e616564d546f8bc8716c7f2a42a1ec740c2ba8b902d010ae93	Klebsiella phage 0507-KN2-1 DNA, complete genome
+heldout	34	NC_054715.1	3134	152592	156514	ce7e4b10873a7985888e17b344988a985e129ba56bd8a1a584c34adfd1348535	Mycobacterium phage Bigswole, complete genome
+heldout	35	NC_049511.1	7892	155681	166487	4bebd65dabd21caec66dfa40cb950b10ef18d57df087a6571e1de8b0e39d17ce	Acinetobacter phage AM101, complete genome
+heldout	36	NC_047724.1	2389	147286	148564	113636b5dfee5e7cc08d4b09e185b040f5386f7dc83909d0a88ee5395574a316	Staphylococcus phage 676Z, complete genome
+heldout	37	NC_019516.2	7609	149467	172474	e3e8b3d03ca11ee52d3b0d049a9fba47bddc2247e523bcce9fdfe6b0d7520c46	Cyanophage S-TIM5, complete genome
+heldout	38	NC_070959.1	20903	161021	167069	69455635c667751f3b3bcf71675c20a890ce40f411a0cea7ab548930edcb0030	Synechococcus phage S-N03, complete genome
+heldout	39	NC_047715.1	30119	170090	174670	ca5e957f481c62cecfa0e691cab2798d56d5d6fe3832b22b5c82613a9b2b1e49	Cyanophage S-RIM12 isolate RW_01_0310, complete genome
+heldout	40	NC_042130.1	21852	160241	167298	b804cf382d8f65a19c28077970158736beb4d05ebd94fb80f170974976767bd3	Escherichia phage slur04, complete genome
+heldout	41	NC_008207.1	14728	152696	153766	6b294f7a412236a877dda3ad1ddeb50ebcead0abedbe57019809bd3f2298f049	Mycobacterium phage Catera, complete genome
+heldout	42	NC_070839.1	18851	155940	177834	65f7159ed78e2fad6f587a276f74ad58df481e0d247abf291e412316d56ff880	Synechococcus phage S-SZBM1, complete genome
+heldout	43	NC_027351.1	1211	137626	147745	a3dce3c096f6861d010c0712bb607f1a9db1f0bbeb230ef97fdce8e94064635a	Salmonella phage SSE-121, complete genome
+heldout	44	NC_054943.1	22647	157542	169059	e2d53a7e52be9cf05cd1e8a1cda3914429dc089aff00373dd79dff25509e7e33	Yersinia phage fPS-2 genome assembly, chromosome: I
+heldout	45	NC_047853.1	5235	139665	142072	b32d136ab714807b0729b845d5f71ed9d47a1b2a34bc017aa3fa0ffc6c81359d	Enterococcus phage phiEF24C-P2 DNA, complete genome
+heldout	46	NC_054920.1	16391	150389	168670	bbef9a9b0f02f42229569594d570584859b6e539bf22681097bcf4bbe6be7b87	Escherichia phage vB_EcoM_G9062, complete genome
+heldout	47	NC_055716.1	19800	153291	167773	273821b4922b687e0f9bf451d5672665ccd87541782740361319126b317c0f10	Yersinia phage fHe-Yen9-01, complete genome
+heldout	48	NC_028869.1	12606	143850	153714	a13e5b60f60d57230f63a7b638e60343a5e61dff8066eeb7fd72a1c7dd7ee84b	Mycobacterium phage HyRo, complete genome
+heldout	49	NC_055737.1	6990	138206	167849	1ae6a9df05d4538e075c99114d4ca607f0bf5d3d1017820851bbd7e431cd4f15	Proteus phage phiP4-3, complete genome
+heldout	50	NC_031039.1	49987	180594	251042	7f1eacfad0e09f8fb563e9a84fc3901cbe15cd584c8535431ed2eb5db3ac5c1f	Bacillus phage AR9, complete genome
+heldout	51	NC_104811.1	5882	135373	140216	c2003dfad8702f4c9762072fe281f2d031b8aa4d1fb3f9c28a9cc690e39fc373	Enterococcus phage MDA2, complete genome
+heldout	52	NC_102781.1	9696	138062	149431	b57364a5150b7c05a6e772c27ebf81a31b89f0b5cfe019fa690ebe61f17b567f	Enterococcus phage vB_EfaM_A2, complete genome
+heldout	53	NC_042067.1	1438	129378	171911	d84f1592931da6fb68ffc962a568e8aea5bc224c5f064558c877fc2ceacea87c	Citrobacter phage CF1 ERZ-2017, complete genome
+heldout	54	NC_049437.1	8995	136873	157013	f7e5b47171d9958605ba39f0a4ef0c340e100e532fa2f35ec589991cb314f339	Salmonella phage S118, complete genome
+heldout	55	NC_006883.2	74178	201401	252401	1b0f36e565274d7f293ca5aa35f2556034abbba7b73fa6dd4f400255d67732e0	Prochlorococcus phage P-SSM2, complete genome
+heldout	56	NC_015282.1	39742	159192	174079	408deb1330308172fcb15384dd077f7de45ccadb96b0b717f13930d149c914d1	Synechococcus phage S-SM1, complete genome
+heldout	57	NC_054958.1	4690	50102	58603	173d93b98a2ed58a4327f5af8f23be6477bf02dd46c64877d0c64a3debef821d	Ralstonia phage Gamede, complete genome
+heldout	58	NC_028997.1	9947	53632	59802	39910f566d4354f12c7ae7001cf69d37a881915094d40ffd25cca0e47901071f	Enterobacteria phage JenP2, complete genome
+heldout	59	NC_047769.1	449	43388	44558	5dbcb79a3477f430214dd3182552e54d0b8ac018045bdef2355c3b85fae2ceb2	Escherichia phage AAPEc6, complete genome
+heldout	60	NC_031251.1	10173	46883	47880	c82984d461e2bd70cfdde1e1f9cda362d25e1528175ab99299fdf4d7927fb84b	Gordonia phage SoilAssassin, complete genome
+heldout	61	NC_047931.1	8964	45482	78646	60ade488079cefb7e86b3623d9e06a58bcb12dc663e806156d866f77d93dc742	Lactobacillus phage Maenad, complete genome
+heldout	62	NC_022772.1	118411	154411	156338	870d99dbf7e7639bbf49ed8b4a65588ed3dcb1657d0da07c64d120ccdd74be1a	Salmonella phage Marshall, complete genome
+heldout	63	NC_012027.1	20247	56240	69378	9563eddf5a2a86a66d6fb5731a6c5c52dfdda33ed0e46a5a8f44078358693cfa	Mycobacterium phage Phlyer, complete genome
+heldout	64	NC_071044.1	8747	44431	166879	186098d11202daafd06c3ce021d51aa920a69d6656ebcf471dbb6b776d1124ce	Bacillus phage vB_BanS_Nate, complete genome
+heldout	65	NC_054815.1	4307	39830	53598	7287d5f5231ddc67182125afad424ba94c05b25ceab57962954a1332b1f477ca	Mycobacterium phage Phaded, complete genome
+heldout	66	NC_021790.1	1209	36722	39189	248071ce119721bb287a9e148c08e6f07c6f33a12828104cfd256ee10fe8285f	Cellulophaga phage phi18:1, complete genome
+heldout	67	NC_051610.1	13616	49114	59646	8c2852c45037df2cf1c3ec84a21552b0cc83bfca0ca1b65dc949a7184f3637a1	Mycobacterium phage Adephagia, complete sequence
+heldout	68	NC_029099.1	3290	38632	49797	428c0b38a0f8b5d2d23a2c0d7e1e8fcb5fb7e4067a4c03182d49f61bdf274955	Klebsiella phage KP36, complete genome
+heldout	69	NC_026596.1	17676	52878	57052	aa43fbc19d5821419836023ae7c1100d7d88adfe32b84544eb79ca8f226b2b23	Mycobacterium phage Inventum, complete genome
+heldout	70	NC_054900.1	69580	104738	165795	fa7b4ef24112bfb0e867f6bd3ca102bd0c2a5e4749defb2950fa87edbfd86f4a	Citrobacter phage PhiZZ6, complete genome
+heldout	71	NC_106597.1	35721	70803	110099	299c53693a7970e511f9b97b8607538ad68e87101b2dd1924c8b45f1b66c683b	Escherichia phage BB1, complete genome
+heldout	72	NC_028933.1	4211	39130	45626	163f622b04e49c03e31546595f7569f8f524a74474ff59bad7c695ba22417d7f	Pseudomonas phage PhiCHU, complete genome
+heldout	73	NC_074748.1	2418	37211	39676	0135ffb953835d44919e2b5303146762a9a2c4143786a2a34b745e59e66308dc	Pseudomonas phage Ps60, complete genome
+heldout	74	NC_051734.1	1887	36680	46484	9a68630361fb2de1aab452129ba0fe22e6ffa626cb625cbfb9636ba213d851e5	Mycobacterium phage Bartholomew, complete genome
+heldout	75	NC_073321.1	1234	35683	43372	a9999edf3f6895980642188ead605d3a67214884d535b7096cda23fdacb3402b	Escherichia phage ZCEC5, complete genome
+heldout	76	NC_027387.1	1849	36294	38810	f8dea2e0ec849f5f96b08253c34fb83c7e022ea27296f4bd9ba9d6ae716efa86	Escherichia phage CICC 80001, complete genome
+heldout	77	NC_055886.1	36525	70826	83412	0d2ea2d11eb4cd62c4d392497944ee9485dfc87feff5e550b978dee67fca6969	CrAssphage cr127_1, complete genome
+heldout	78	NC_054802.1	2960	37205	51300	afc34e169ad42e8ee37faedcf3b087247d0fb19c48d114b2717cd1a1c657daad	Mycobacterium phage Miramae, complete genome
+heldout	79	NC_055858.1	457	34670	53702	391427f7708b6adbd4b5bf335fdf7ae84d204b6ced593f594d8baba911202e40	Mycobacterium phage Gail, complete genome
+heldout	80	NC_048014.1	4396	38580	39906	640c7a164a9bb11b69b2e12d52f3e99c8993a59cb9b5652b3653befb35538ef8	Klebsiella phage vB_KpnP_IME321, complete genome
+heldout	81	NC_024362.1	3726	37850	40472	4ca8ff28e83ee9bad75e47ff2833b660d499e8b43700679afb89f308911774b8	Pseudomonas phage phiPSA2, complete genome
+heldout	82	NC_054902.1	68725	102818	168496	7840077514f514764870b073b45a7ab11bdf10c99bc2196bc001b46f106d08ec	Enterobacteria phage Aplg8, complete genome
+heldout	83	NC_055719.1	97380	131473	174231	e96a0afc7d00ebca24090e674a0ed3c06994dc728c6cd39ec93956fa447ee3c4	Synechococcus phage S-H35, complete genome
+heldout	84	NC_023581.1	15324	49387	77792	065782b6f332f04d8031fd4d88ad425891120cb2f4e7f6b505c3bb8b371038a8	Acinetobacter phage Presley, complete genome
+heldout	85	NC_073317.1	411	33972	44391	9bb9a3a4d26e6c8083a523a1f74159675c38b6f2106e79f39328744f9a1c377d	Escherichia phage vB_EcoS_fPoEco01, complete genome
+heldout	86	NC_049951.1	3627	36716	41969	1df07b87aaa8391c276825eb3d215eeeffeeaad86472dd4d9fc487c254f3301f	Enterobacteria phage O276, complete genome
+heldout	87	NC_018860.1	83284	116317	156176	1ba80fcb0fe532aa43f3d336ef6ba83ff115da3554c8ee72cc0190cee1df17d8	Bacillus phage BCP78, complete genome
+heldout	88	NC_073062.1	4952	37916	43627	1daf611ead6f25a9f5e54a7a326b721f4266b6313cb0b548c23ef08262133e51	Escherichia phage TheodorHerzl, complete genome
+heldout	89	NC_062754.1	956	33894	39649	8bead85fc34d532514fca5996c93418ee08e48723fcb38d36a7e5bfcf8dee2c5	Winogradskyella phage Peternella_1, complete genome
+heldout	90	NC_027341.1	5944	38633	130008	b6470b22a2af5b2fea981a5091f826eb5121c4033daf462b756bfb72cfb40350	Lactococcus phage WRP3, complete genome
+heldout	91	NC_011165.1	9974	42634	64427	1003aeb9e6e8eef1aa339eb408bf23a99d25e8b79d2c19aa291622b6d64503b5	Pseudomonas phage LBL3, complete genome
+heldout	92	NC_079142.1	952	33572	39295	44f4091eeb6b2c89b7e15c14ca202b5751c44f31594f7f249199cf27d8098d06	Gordonia phage Santhid, complete genome
+heldout	93	NC_022061.1	15388	47354	70838	be7ef31e98f5cd2862c56b4cc95b9c3cd1ac6c920411855354adbf56770db13f	Mycobacterium phage KayaCho, complete genome
+heldout	94	NC_026017.1	6368	38110	41880	2466dbca93a81eaa0154dec5ec77722ed66a26b52fd48826111597f3fb51e36f	Salmonella phage LSPA1, complete genome
+heldout	95	NC_071009.1	3040	34565	38505	05c94770fa4f1d9cae83a2c3d0bc6f9c60f82775d786cbd33da9567511a9de12	Salmonella phage vB_SAg-RPN15, complete genome
+heldout	96	NC_069741.1	9623	40979	43067	f385e8004a01e6628c4b69508adcf85cc8645c3843d18c2962bb4321e0022cba	Pseudomonas phage Kaya, complete genome
+heldout	97	NC_028759.1	13595	44929	58065	6408ef3744733423e2341e1f69594793235edbfe4407ddbde4788ddc351bce3d	Mycobacterium phage Mufasa, complete genome
+heldout	98	NC_022088.2	128280	159602	163019	86cfae6ec32120fa41707c06f20abc171dd35d2ef47867bd5f2293f13f5284b2	Bacillus phage Troll, complete genome
+heldout	99	NC_055897.1	36667	67967	98308	2a9f0e68e9dd49c4d529d0e8f6b29b2641d808b98730c24114429b880629825f	CrAssphage cr114_1, complete genome
+heldout	100	NC_010147.1	11310	42337	43011	f9e6fa5b3bfa556c35538c60ec7c46f9eb1aa99bbc7c340d41761f60c2829b0e	Staphylococcus phage phiMR11 DNA, complete genome
+heldout	101	NC_054661.1	7120	38063	50547	61f20f68f5a3f0a74165a0dfc590add3335c52648c38632d5b12e6ccd528c599	Streptomyces phage Hank144, complete genome
+heldout	102	NC_070869.1	29144	60087	72896	86017f8ac2bbd6b337eb612dfb044f9fdc66a9ccf6b798116ffcaedeaeae059d	Escherichia phage vB_EcoP_SP5M, complete genome
+heldout	103	NC_042125.1	5943	36683	40934	e17f072d2bc36f85c1e81360aa0ff2c2ff6a7408b32e292fdcfe33aefe30e2f1	Enterococcus phage LY0322, complete genome
+heldout	104	NC_022064.1	24074	54691	70120	eee05a9a3968d42e53997d609a05168cdce71b59c291255dcbbf7b63402eb84a	Mycobacterium phage Reprobate, complete genome
+heldout	105	NC_052983.1	1985	32554	58536	6b25d5da7c0f6b3a512905d47183775c534b15447392c463ff0cae7c200fd52b	Escherichia phage E21, complete genome
+heldout	106	NC_055751.1	9041	39576	58695	548acf6a3bc2ff0e42d3ac57f26019c4e30f938531db51fe2cb50b12055f3ca9	Gordonia phage Danyall, complete genome
+heldout	107	NC_030950.1	4003	34163	47020	d4812cbc21a40167991d0697d35f066ad5e3aee23e92e4e8f367911584857712	Clostridium phage phiCT19406A, complete genome
+heldout	108	NC_070943.1	3004	33027	58208	d80a7b82a711d4fa4e13956d0818a78d24370efc4022c40160386024765001ab	Arthrobacter phage Heisenberger, complete genome
+heldout	109	NC_041860.1	19568	49493	50773	62c488e1e447f678533c1ea829c656c23bea7a68261d255c0cd772dcaf26c4d8	Streptomyces phage Danzina, complete genome
+heldout	110	NC_007458.1	415	30317	37253	c6748a16f6d7536533f5b861dd58437283427f1e8b1afa4569b8946901abc6cc	Bacillus phage Gamma, complete genome
+heldout	111	NC_049422.1	499	29611	30339	d6110c13435b48555cb303c897a48d71a5b3d4faa566188e78add1431742af9f	Lactococcus phage LP0209, complete genome
+heldout	112	NC_023744.1	25788	54727	60588	727560ffaabd4b6a9fa775c6cead651f1cc1d79091dffba177920b09dcc19d5f	Mycobacterium phage DS6A, complete genome
+heldout	113	NC_031080.1	17986	46758	160985	40ebbf6cffabfd782124e398f9b90c10be336b684a892f4d2dd7f89455099b74	Mycobacterium phage Tonenili, complete genome
+heldout	114	NC_031101.1	4804	33340	33697	12eeaa06ee03024b1452002265b7144fcf4e581f74951449dd0c9cfd50949e96	Weissella phage WCP30, complete genome
+heldout	115	NC_031918.1	7635	36128	45342	9394a39274b6a2df6c4337eaa50b85e4fbab84eb39370206a73dfc3ccfce40c1	Salmonella phage 64795_sal3, complete genome
+heldout	116	NC_049350.1	9671	37703	68964	844efca235974966dc2d77b403a097300c04f6b7c5d8a0f9e22357abd9155f26	Vibrio phage VCO139, complete genome
+heldout	117	NC_002371.2	4543	32477	41724	f229b073a3d386aef726a888071f0797a25f4ddbcfa2fe1396085663c5f57c69	TPA: Salmonella phage P22, complete genome
+heldout	118	NC_026923.1	34077	61732	179107	9f4e87199a6722e85fc1332a1b8c5d148d079acf8dcdc0f95e6ab7689e1b2ae9	Synechococcus phage ACG-2014d isolate Syn7803C102, complete genome
+heldout	119	NC_109362.1	2054	29661	32212	3c0a68dd02e9a1ef5e0e9a9adf69cbcce2c27f089964ae5d0162a30bebb7b534	Aeromonas phage A051, complete genome
+heldout	120	NC_028860.1	3603	31155	52392	09f0b344affe5b76ec048a7ddc66121d9ab86d82a6c22a0943c1bb39984c2e10	Mycobacterium phage Smeadley, complete genome
+heldout	121	NC_008376.2	1080	28396	34683	2b40511d1cff2b618f11cd06382a5e6614a21c7d9431d6c4a99d8fe6dd72f26b	Geobacillus phage GBSV1, complete genome
+heldout	122	NC_005841.1	5870	33034	41391	44669e15e392fa0973d967ffab170b9d013ffcc447efd977c9d13fc6cd30416a	Enterobacteria phage ST104 DNA, complete genome
+heldout	123	NC_042016.1	19296	45579	56076	c808d11b7f1109b4126ae86a95e61505e57545eab1647aa38f223870b195c5da	Streptomyces phage DrGrey, complete genome
+heldout	124	NC_048835.1	259	26521	38268	13de3041d274f47b42301777e3f6568f124817e2f3d9db60936050cd73ec0cc1	Flavobacterium phage vB_FspS_lillamy9-1, complete genome
+heldout	125	NC_028851.1	4348	30570	37995	b9b2fb3c6e6508771dc40b33320faa102a4edf1d184af853abdc2c1a2ead058f	Paenibacillus phage Fern, complete genome
+heldout	126	NC_015266.1	2077	28239	40555	1ed5eaaad6f4fce7bf5cf902297b56ddfb2b03875553b9694c1e2c889e771e29	Burkholderia phage KL3, complete genome
+heldout	127	NC_055816.1	7449	33489	58924	a7d33bc9f5697624ec62b46608b6409eeaa91b5f8371bf4ac995224e4c54db80	Gordonia phage Fireball, complete genome
+heldout	128	NC_018273.1	488	25910	26201	d8107c93bfad2b7e4e4ad1d19e938544e6967332adc56b3f31d0bb4d12be0ecf	Leuconostoc phage Lmd1, complete genome
+heldout	129	NC_069746.1	11864	31075	42820	af4bc0e18bec243733e08e1aa7fb81cf94b674ce2aa2623106f0ade0513119ef	Pseudomonas phage Kopi, complete genome
+heldout	130	NC_073427.1	19454	38407	40567	659a2e5a905ee912153e9c20c5ee1acc59d1a558eb66f9491888b5b28f09d499	Microbacterium phage Franklin22, complete genome
+heldout	131	NC_022762.1	7406	26345	33996	1a89748f101641d3652ef43df136c8ecca860909ab5625261b344a7cbb6fd503	Lactobacillus phage phiLdb, complete genome
+heldout	132	NC_073089.1	7260	26150	44882	44f8bf37be14bcd5867c6bfc72755abf50f15ef20323351785a38cfaf0087981	Escherichia phage Oekolampad, complete genome
+heldout	133	NC_011645.1	17087	35961	37456	d22b6ff544a176f91e7ad22c16de33efdf89bbc7ba1c3b7efd5a484399617472	Bacillus phage TP21-L, complete genome
+heldout	134	NC_048171.1	15010	33309	45424	d0e50dbdebc20c83bb103e59b71c01e43f6a91f614663b0c07bb95e294421523	Synechococcus phage S-B28, complete genome
+heldout	135	NC_009604.1	1994	20227	47382	690e9ec639bc3e25f81ed68a343e4c33a7d9a0e7604f5663a5caadb6ddc5ffd3	Burkholderia phage BcepNY3, complete genome
+heldout	136	NC_070924.1	13161	31322	37847	6a2d958eda1ffbe75bb69194ed4d0c3f3202e619f0c77bb4221884977c3ca18f	Streptococcus phage IPP55, complete genome
+heldout	137	NC_055727.1	28302	45713	163469	670e3d534a760118d81148bd115787b20f334e6a4962c1674e1248747700f738	Proteus phage PM2, partial genome
+heldout	138	NC_071005.1	58139	75400	91072	91c0dd5efaa6e58d97ba6c7c7ee0cb9e06883bd4929f4aa92987f051c5468625	Gordonia phage Chidiebere, complete genome
+heldout	139	NC_019452.1	21179	38230	156628	70f236e9cb6cfc19fc7c9563cad7e302b610d8915eddad4cbea38a809df4ee1d	Escherichia phage PhaxI, complete genome
+heldout	140	NC_048759.1	39866	56855	68621	ec11663a3eb2d52395505a58903f43c3c5673c00db1bfda955ae79803b390968	Serratia phage MTx, partial genome
+heldout	141	NC_026611.1	2153	19066	43129	cbcacf5337e40e79dd8dabe5771bc25d04107c03716a7b6cd3fa654d39f16b97	Edwardsiella phage GF-2 DNA, complete sequence
+heldout	142	NC_023711.1	18024	34325	68720	c14eefedfaec3527508eb59e527db9947097c7d14d4ffc2b72cc479dd02fd7a1	Mycobacterium phage Oline, complete genome
+heldout	143	NC_104631.1	21312	37547	49684	372e0404eed44f51002475c41564543bebc5722a4edd24162d56dc6764c3fa9a	Klebsiella phage vB_KpnS-VAC7, complete genome
+heldout	144	NC_051731.1	19576	35754	48424	04e81ad3749b8de65c7a98b2b825cc8ec92f2d6494cff0b13f442a845c404096	Mycobacterium phage GreaseLightnin, complete genome
+heldout	145	NC_073615.1	38653	54798	92114	c1eaa5203cfc26666f8805bf9913bf8cf02bb829f3c6022971ad4175ebeadce8	Pseudomonas phage HJ01, complete genome
+heldout	146	NC_067212.1	66264	82217	100255	3a94cf02466bb1feeb3a862e5545390ec6f54d201dcdcde4f6b5806723a71c8f	Uncultured phage cr19_1, complete genome
+heldout	147	NC_055764.1	6500	22447	67359	f20f43f18d91e0806dd6d333237a252405f8a336a0d54af28e411aefb8114366	Gordonia phage Skysand, complete genome
+heldout	148	NC_022981.1	55889	71578	76323	fe007972ee376352af1255d1eb16a4ebe544f488137251f3275201d981562884	Mycobacterium phage HufflyPuff, complete genome
+heldout	149	NC_105154.1	14092	29737	49568	aabe416e798cdd0c53f709e2a7822b62a299db4288270f53e98e3bf78e49bf0f	Klebsiella phage vB_KpnS-VAC113, complete genome
+heldout	150	NC_055763.1	29594	45193	64370	f796926edc16c42ced299388cb2fc977142eaf2ec3019d1ea3203e18ce197b6c	Gordonia phage Marietta, complete genome
+heldout	151	NC_041872.1	54240	69755	88308	0cee5aa1753958b4466fb355a35591d57d9f5613b06b69bc85db60b766a6147c	Flavobacterium phage FpV4, complete genome
+heldout	152	NC_049370.1	13557	29036	30116	0652ee5a63d90698b69036d9961d1631520201a17a8db6f7f051a80fbd6cf862	Lactococcus phage 936 group phage PhiS0139, complete genome
+heldout	153	NC_067215.1	52263	67724	104085	506c65a91ba59cbee3d46bede9f54fbfa65e101c48c29e489ebdb5f243bfea57	Uncultured phage cr29_1, complete genome
+heldout	154	NC_054969.1	47816	63277	74744	a591127171a2f844d7e9c18988c7889e8453fc344ea63fa8ebd84c870d06b4a5	Achromobacter phage vB_AxyP_19-32_Axy24, complete genome
+heldout	155	NC_021308.1	20484	35945	52617	d3517baf4e3242d444e94a7e62259d14d5b0e47c8d1b68cdd10b7cddd4e0bd1c	Mycobacterium phage HINdeR, complete genome
+heldout	156	NC_055725.1	10241	25696	36306	5d288aec3aa0eb527b09e00079017979edf92b58c2646372d073ab5a023b4924	uncultured Caudovirales phage genome assembly
+heldout	157	NC_042349.1	24531	39986	53812	68f416b07aeadf348dd8f6bcdc1f7c2ddc12550ba8f0e8835078aac88fed5b30	Salinibacter phage M8CC-19, complete genome
+heldout	158	NC_027355.1	124327	139776	159071	bce0619837acf490241f53a5f1ef71c7e6a6b59ebc288e828bdc52717fa1d8fe	Bacillus phage BCP8-2, complete genome
+heldout	159	NC_018280.1	2990	18433	38889	2157dfcc289a59715c9f68060337d33df821c8260cb4461298ee13b6e0c35d04	Celeribacter phage P12053L, complete genome
+heldout	160	NC_020083.1	24440	39877	157834	d4ed6186d51cfab4fe3aefa12906d1b5820126ffac54377a5d4ae351bb9ff239	Serratia phage phiMAM1, complete genome
+heldout	161	NC_055790.1	6329	21736	73210	3f74bc1351cea9e8f83e6adf163bd6d30c6854a27f94e6cb7f9abc750c36d507	Mycobacterium phage Silverleaf, complete genome
+heldout	162	NC_051634.1	8528	23923	57737	615bd1a1b13307f6e103f03386f1fb64fa86af0ed26242696235f8ed127701e9	Mycobacterium phage Batiatus, complete genome
+heldout	163	NC_107940.1	3931	19314	49322	71043aef90892766ead2db59b51e9186cc540422eb13b6982ce9de23eeede2d8	Klebsiella phage VLCpiD7c, complete genome
+heldout	164	NC_121511.1	18406	33783	35155	f90e7730f0b100602283428cf1fac837d7206321f5cde04fa1ab53ee51dbef99	Salmonella phage SopEPhi, complete sequence
+heldout	165	NC_048830.1	4006	19347	34711	d2586f165e0495b7e287430e95ae6bc1fc6adc94a8d624c04d5efc187c835835	Flavobacterium phage vB_FspM_pippi8-1, complete genome
+heldout	166	NC_054924.1	92694	108005	170054	ea0272b23587cece8d8e68df3455bcfbed1853ef7fa708aaabc4180d7a9b0d34	Escherichia phage vB_EcoM_Lutter, complete genome
+heldout	167	NC_055040.1	28446	43625	46435	73af816c80e944ee942195e69b404623da2cdd348a89bb5bd85d86dbc85dbaba	Staphylococcus phage vB_SauS_JS02 DNA, complete genome
+heldout	168	NC_014459.2	18851	34030	59798	73bd1b342577cc3cc49b92c7f01eb5850683e7bb2cd29a1407f9147ed1fd4d4f	Mycobacterium phage CrimD, complete genome
+heldout	169	NC_048678.1	23046	38099	48288	89696e3292ae510f42180d8d20313456ce5e766cddd024ff1ae2f7c6cf499e98	Leptospira phage LE3, complete genome
+heldout	170	NC_021857.1	18938	33985	41475	fff5bd9b2f0340787b389a2a03446cba0428b359ae16645f3d90e094a32e7e08	Shigella phage SfII, complete genome
+heldout	171	NC_073070.1	6972	21988	44213	aaf9b3a1ee4bb25e505bc17103e986b96eeed7661dba6ea93dc214560f04f2a2	Escherichia phage CEC_Kaz_2018, complete genome
+heldout	172	NC_027378.1	31601	46531	56776	365af4911dfc08c4ddd6218544c7a5dad58b5307a2780b3d106c3353d4b7897f	Escherichia phage Seurat, complete genome
+heldout	173	NC_031941.1	3547	18472	34563	93e81d15e5636b8a36e6e85025acccb8f85c4f8d037a823e8c9bf3e15aac2e00	Streptococcus phage phiARI0131-2, complete genome
+heldout	174	NC_049488.1	9114	24017	25327	61fd4445015899ab15c3104a5ea1b7d846e960ea77f5c2da0731aa91c8e7d4a2	Lactococcus phage CHPC965, complete genome
+heldout	175	NC_051592.1	7530	22065	54611	a7cd4c27adb5b1961a2f06840c1040576acc44d5e4f4b2cef34075f30ac98682	Mycobacterium phage Patt, complete genome
+heldout	176	NC_047920.1	18813	33324	44349	a05e1843d57d136d8f86989bad1a27490d7eaab231acbf5b2836fdf215cc319b	Citrobacter phage vB_CroP_CrRp3, complete genome
+heldout	177	NC_041847.1	28123	42208	57701	f3ac0a10fc34726cdd109220c4094cdfed676712832cb147b247a76654d78241	Mycobacterium phage Mutaforma13, complete genome
+heldout	178	NC_111672.1	25148	39096	41209	0d44e1dfca865c7e18b8c81377c9b195809a6651c62565b2f368c8aa7a0f9933	Klebsiella phage Amrap, complete genome
+heldout	179	NC_107939.1	1721	15440	49577	4b359fe6c57c45fb0935378d40274af30081539227c0e9217b9b003b817a0afa	Klebsiella phage VLCpiD7b, complete genome
+heldout	180	NC_047813.1	238	13838	18546	0eb7bb649b5bd8d7361a69b0bf254ae7183a093ac2bc8a943a2629ce2b804030	Staphylococcus phage Andhra, complete genome
+heldout	181	NC_028885.1	17910	31498	72378	08201f7b0b1933e1163414a31fabe5a72e09d0a6f9bdf110d6bedc3dc2bd57ff	Pseudomonas phage DL64, complete genome
+heldout	182	NC_048641.1	11136	24681	43223	eee3de7e01074b155fcdd75cb206fda12a420138f05874e66c8e64f36412f395	Bacillus phage PfEFR-4, complete genome
+heldout	183	NC_049493.1	1601	14992	165151	88d530e68504f58bdd053a236b86b3a8a7b9ceac17bd3da1328a4b36245edaef	Acinetobacter phage vB_AbaP_Lazarus, complete genome
+heldout	184	NC_028900.1	14252	27640	28144	31ad7934120d1559f7deab726532b6547c1a64c86fe7b0c4ffc6b7205ada6f42	Lactococcus phage SL4, complete genome
+heldout	185	NC_025450.1	18558	31745	44366	dfcf88f6cf8f6cbc7be6c6e5532412f8cb5228432725e9a57c26a061894d210c	Lelliottia phage phD2B, complete genome
+heldout	186	NC_054678.1	4561	17671	51631	8fd1d85cf20900d8393d9ab6196d067f2358c577c115679eed9d8bbf9c012097	Streptomyces phage Yasdnil, complete genome
+heldout	187	NC_025436.1	97121	110085	133824	178736076da1481414b56601773333ad107bd883e1bc180fce471803639b8e06	Shewanella sp. phage 1/4, complete genome
+heldout	188	NC_009382.1	3007	15963	38760	5735c100ae65a7c9b0e04c2740cd0b8d663c9a55f976c50e55a4d8e23d83bb2a	Ralstonia phage phiRSA1, complete genome
+heldout	189	NC_073682.1	28198	40853	94020	a5ba9f33d2c6ac0c006aecff4b158852fefdb00e5919455da79e21ecb2e1ccc3	Pseudomonas phage psageK4e, complete genome
+heldout	190	NC_051695.1	27515	40168	56515	17d349413051fb293225e5be4511808afb9a4b748b2ca457224416ad7de9c01c	Mycobacterium phage OwlsT2W, complete genome
+heldout	191	NC_069751.1	11171	23743	42887	3579a12ae6c1ce2ff79cdefd40b06c6de7be9dfa44801223e5a579a6f7cf665e	Stenotrophomonas phage vB_SmaS-DLP_1, complete genome
+heldout	192	NC_027404.1	97008	109433	167785	3f72f3b284ff624c7744a2d626dc96795979cdd52807c6fda61091a4d18fa84c	Yersinia phage PST, complete genome
+heldout	193	NC_048671.1	23646	35976	40907	375755b72c64e5c03ba262ba81e5d1454ece30874ccd7399e4a7846e50e8fe31	Lentibacter phage vB_LenP_ICBM2, complete genome
+heldout	194	NC_048790.1	5568	17851	45644	c5dce3876ba637397fe5c5e6b6a50c5353dfbacd565dc20548c2a9bd843e17e6	Corynebacterium phage Lederberg, complete genome
+heldout	195	NC_014661.1	40785	52971	164093	73533f14bbbf14b49a8681077d9a844982624057420143849725609a0c82f1a7	Acinetobacter phage Acj61, complete genome
+heldout	196	NC_027620.1	1631	13711	29726	2f8ca4ad4a2274d147d56da9a734955846579ab80fc0bd3a1398f5592c57b560	Propionibacterium phage MrAK, complete genome
+heldout	197	NC_019767.1	8917	20951	40155	45c56dd98f093a087f6259d5707aadf24ca260ab59dafe1f0d85fc73e2eacb9d	Enterobacteria phage HK544, complete genome
+heldout	198	NC_055916.1	3474	15475	17056	4b4268c15f6aabc0969766cb218128ec1a1cd56799fba9d30cfff5d2bdbe5818	Staphylococcus phage LSA2366, complete genome
+heldout	199	NC_070982.1	39786	51704	75747	b517c2590c84381333b159100dbdc906d86f03498058b4b804c1fa3b6b3e19cf	Escherichia phage vB_EcoP-101114UKE3, complete genome
+heldout	200	NC_055907.1	54288	66167	86301	cedcb09e1ac65380062065bb49d69a569985a4c7a37eb8af621669cb2dfd22a9	Enterococcus phage 9183, complete genome
+heldout	201	NC_047874.1	7064	18940	39195	5cd8c9f8bb30c9ea716f24b53915cdfc9886adf7b1d93ba5d77b06e8c93c356f	Pseudomonas phage Pf1 ERZ-2017, complete genome
+heldout	202	NC_073208.1	3730	15527	40781	2a3ba41a7145ca486dba2a8b62c6945102cfd796e1e0ea38f68405f790d94ad9	Salmonella phage SLMP1, complete genome
+heldout	203	NC_049449.1	3522	15249	18281	50e9d580c1c406dae24218329fafe3c8751493cbcd7488e2b6ec7587fd30a331	Klebsiella phage ST437-OXA245phi4.2, complete genome
+heldout	204	NC_022763.1	74252	85875	164297	efccb6714e43b26d219336f2960a6fc6e5bf8ea3f15af526d36448f855bf35b9	Bacillus phage Spock, complete genome
+heldout	205	NC_070994.1	4317	15935	16223	298d684faf9c14a46eb55a325b1ffae751d6803185dbe73267bde7f62a5d71e5	Gordonia phage Coeur, complete genome
+heldout	206	NC_048643.1	2977	14351	50605	606618c5932718ce8abb8c1af3d81ef1f3bd68437269a5ea38578a928a809afe	Clostridium phage CDKM15, complete genome
+heldout	207	NC_031908.1	12952	24294	42685	f9db2e19ea6fb81fd5b007ba0451a2662b54421c48db08f23327b8c520490a7a	Pseudoalteromonas phage PH1, complete genome
+heldout	208	NC_015264.1	252	11445	40973	a60e3871c4f9c89749e06d5493fb9feda5d0629205b712f69daf14dff46635b8	Pseudomonas phage phiIBB-PF7A, complete genome
+heldout	209	NC_031015.2	4939	16079	26502	6f9ec144fbfdc60eacec57d6541342d95a21efcd6c8c5e4826b72f1825c593a4	Bacillus phage Claudi, complete genome
+heldout	210	NC_031085.1	35976	47068	166634	838396fe511deef008e4decab1113e6c31251fb3b21dd76a621e885f6213762e	Shigella phage SHBML-50-1, complete genome
+heldout	211	NC_047708.1	9485	20556	41987	1991850453cdb280bf6db1c2bf8c8e6a8b9cfa54793c93621be7c29df2e278cf	Uncultured phage_MedDCM-OCT-S39-C11 DNA, complete genome, group G9, isolate: uvMED-CGR-U-MedDCM-OCT-S39-C11
+heldout	212	NC_048831.1	3932	14995	38028	bff2c76655d61417e1fb77436a647f1dbf0994ed716bfcfa9e57be1015152e93	Flavobacterium phage vB_FspS_filifjonk9-1, complete genome
+heldout	213	NC_003524.1	16299	27301	33507	a5f1a6e2747eb78689460a7e712d1569bc9f3e7e02f92e414c1687e4b6b7ebb4	Clostridium phage phi3626, complete genome
+heldout	214	NC_055808.1	11515	22502	59022	e851e09e91ecbda29d9ab34253fac1bf2ed755b7832c6375fe83ef13ab1e0e62	Gordonia terrae phage McKinley, complete genome
+heldout	215	NC_023740.1	24918	35886	68311	395982b213006bd0d4b568a9803398d6c2aaa3b8a81b2dabbe1856c9b2651127	Mycobacterium phage JacAttac, complete genome
+heldout	216	NC_079176.1	15081	26023	51940	220fc6f70813fdfd1a87fd7ba223a8de4c0de13413174a8ef2da553c6e0e62c0	Escherichia phage MLP1, complete genome
+heldout	217	NC_073033.1	36617	47509	63783	398c29e6266e6bea82bf6c4b17bd8b4aeb2de38cef8f7d4481d45a8af8373c3a	Xanthomonas phage Xp12, complete genome
+heldout	218	NC_049835.1	4724	15614	54438	9256bdbcdeb4ccc7e416a0f91125cd96a8f48de43ae69152d22603001f07ea81	Klebsiella phage vB_KpnS_Domnhall, complete genome
+heldout	219	NC_054663.1	2773	13656	50483	35bd437fc33f5cad7e652fec4b88cdbea7b6898e725e7263d23eeae4abea0bf0	Streptomyces phage Diane, complete genome
+heldout	220	NC_055862.1	615	11485	36616	38ae0f9575be852bc6cb0f029282118f486e2c0d2635b86b2839522b1bef39c1	Vibrio phage ValB1MD-2, complete genome
+heldout	221	NC_070723.1	2552	13417	35443	ff14a81a81bad645bfe3990fddd50d5b40416263e2122130c514d6d18dca4604	Streptococcus phage SWK3, complete genome
+heldout	222	NC_048697.1	37733	48594	74895	3b2a670978b29e4707d0494f086188acf27e41e9528adf8a2377f5a9762d5b6a	Pseudomonas phage Littlefix, complete genome
+heldout	223	NC_055800.1	75157	85971	120106	2e4c4f12a467aea3370f8bbdfc9b6d1d126a2c171c2d80cc8cf0c4a8cb1439cd	Vibrio phage Brizo, complete genome
+heldout	224	NC_054809.1	27374	38177	52618	70f33eab23f8bafa85620dde5377db41ca68d0bcc539a4a6d881cc1a43fd25ba	Mycobacterium phage Fameo, complete genome
+heldout	225	NC_048040.1	7549	18342	53085	03249757bf4c7ec900ddaabd4f204de8758972da1b5eb5bc0f808264355a9dd6	Gordonia phage Phistory, complete genome
+heldout	226	NC_054890.1	684	11476	41608	f10785057b939f3189c20d7c8576b69c3cfa220e0dffe0d7c961a64d2368e5c0	Pseudomonas phage vB_PsyP_3MF5, complete genome
+heldout	227	NC_048805.1	11264	22050	57805	f1ac48617ad9b102272686d2fe401f0ac388af4b56f9b05a4d583dc9e9b5ecfe	Klebsiella phage Soft, complete genome
+heldout	228	NC_070763.1	90389	101161	114174	56ab2832b6b7d60f4cd42ebc99b8f835bdd9ab913a6004b76d90668aca37a9a1	Gordonia phage Forza, complete genome
+heldout	229	NC_049972.1	722	11476	18932	7cf3ea4a8f92dd0dc7a60db784ddcd26ba97c199dfa4a66ce000a90a743975a2	Bacillus phage vB_Bpu_PumA2, complete genome
+heldout	230	NC_055876.1	13876	24610	93559	31b1788a1be6d9bcfbbc53a60ef754265b26fe14c4e52bbe2c2d1470b0205d36	CrAssphage cr11_1, complete genome
+heldout	231	NC_042037.1	28553	39275	47624	80e697a2be87232f8ccb94483fb58659aa7de75a0ebc50dfd0c9f304a96dfe49	Aeromonas phage pIS4-A genomic sequence
+heldout	232	NC_054773.1	34339	45045	50006	294e3ee91444657c5765c9d8bed3a618f0b5ba512ff24156162b4449661fd9d3	Mycobacterium phage Pistachio, complete genome
+heldout	233	NC_019542.1	25937	36626	44400	295e246d624c86330cac18a4525485a4e5db26f458e914bfa67eb40d1d7127ef	Pectobacterium phage PP1, complete genome
+heldout	234	NC_048673.1	195509	206190	229920	ed1ca0df93dd77212b88b40c0b9e836a59085572073317b2e540196a50adfe24	Aeromonas phage AS-zj, complete genome
+heldout	235	NC_049411.1	7261	17909	31123	d55e5f751ed60b57a973b97517ab28e06f87077a09f3121118ebd83abf3cb84e	Lactococcus phage 79201, complete genome
+heldout	236	NC_049347.1	5510	16109	30674	e2d78c89232b4b3e77017d0361ea87dd9ab5f1f65d6debf290bb83acd49a8262	Lactococcus phage fd13, complete genome
+heldout	237	NC_019508.1	16728	27086	38309	767e13daf0ab181512e56d27d18086cfa924a1a3adc6ec2ceb03928d3edece4a	Clostridium phage phiCP34O, complete genome
+heldout	238	NC_022977.1	34774	44980	52344	88a7bb50ed5cf84395415a0bf804acf1d4c530f319108e0ac70d33fa793420b4	Mycobacterium phage Artemis2UCLA, complete genome
+heldout	239	NC_073217.1	12708	22836	43203	37258805c40a5a4d79bc27638a16c0f2ed033659642111cd2f8b48f61fa6bccb	Salmonella phage pink, complete genome
+heldout	240	NC_049508.1	92039	101661	159128	93069d4db145f847473678706ffb3b06c57f6c1ade380b8fcbb4660f44f1def1	Salmonella phage maane, complete genome
+heldout	241	NC_026609.1	15485	25093	74805	9a5e53cb0a66007625e9525138f8852812a0ddf03ebe06214a66456d88b56659	Lactobacillus phage Ldl1, complete genome
+heldout	242	NC_021801.1	9598	19115	42902	14762119aa3fcd95983e6b329962dd8b94a995e1ba1141175a677a2f200f139b	Staphylococcus phage SA12, complete genome
+heldout	243	NC_047720.1	25857	35328	138339	533e9f0dd24f882b88366ef1e1458368ada8767c14edac04d6464e8df8bbdbdd	Staphylococcus phage ISP complete genome
+heldout	244	NC_028820.1	40074	49275	162101	eab51fd06c83777d86b17e0b4064e01eeaf619542e43498b2c0ebd327d25e644	Yersinia phage vB_YenM_TG1, complete genome
+heldout	245	NC_019488.1	5805	14991	34117	a45487f9050b19be3a7c3feaca53c6b27ea116754c09b6067af6e1f8e83424de	Salmonella phage RE-2010, complete genome
+heldout	246	NC_071142.1	30406	39586	46281	f903cfc3e4fd06878759bfe0836477c833015efda21b47cb519007d7f4c09477	Klebsiella phage VLCpiS13d, complete genome
+heldout	247	NC_139124.1	37977	46892	49131	40846015e22804a72658a73924b0d1813b525386275978ffc6d97a83ceed38be	Klebsiella phage vB_KpnS_2811 genome assembly, chromosome: 1
+heldout	248	NC_069742.1	21182	30094	42439	b2c7f109b2ef0f8c2f438f924d2a60fa2dbe4e675caa40b1b2c2b9867e150e5d	Pseudomonas phage vB_PaeS-Yazdi-M DNA, complete genome
+heldout	249	NC_048732.1	9894	18776	58197	b47b9f577d582779e44990687ed551e97768711f3cadc5266b361994060439e4	Klebsiella phage Seifer, complete genome
+heldout	250	NC_055915.1	17901	26780	160410	058fe8054212676f9c60441e26b0a481e982113bfc8b28b64b91685397dd4e73	Flavobacterium phage vB_FspM_immuto_2-6A, complete genome
+heldout	251	NC_070856.1	57962	66815	77178	bff4ce7f01d40507f5f8ed2d6b64e431dcd39942203e1ad4db55a5b3c42b06dc	Rhizobium phage RHEph16, complete genome
+heldout	252	NC_048185.1	18002	26792	50187	ac2734941fbd6b3062b44feca5e8d7d662495a35e8c16b6c5093e079cc63d1f0	Gordonia phage Fairfaxidum, complete genome
+heldout	253	NC_015284.1	92260	100941	183806	448de13fb883f04599c4f3f68df99e84393ff2fc6b776dac55a431b7ba333bbe	Prochlorococcus phage P-HM2, complete genome
+heldout	254	NC_073199.1	4863	13419	42439	2c79396facac4239e84f081f031451ec6452eb15ef53c6d72a87509cec4ec19b	Salmonella phage S102, complete genome
+heldout	255	NC_048676.1	30261	38773	65847	4cc330835ba9d057264c61a85022b78eecb3eac953cdd14c9af93bf05f95ba96	Pseudomonas phage SL1, complete genome
+heldout	256	NC_070665.1	1233	9739	34355	7da3946d9c68fc36161b3da43145302d2567b126d15fae133e4e9011cd8a3183	Streptococcus phage CHPC1067, complete genome
+heldout	257	NC_015293.1	12083	20571	30651	d8e967a7a88ca47065f7f285dca321d2176aafb4a287b9fb74025a6f2f0b1359	Pseudoalteromonas phage H105/1, complete genome
+heldout	258	NC_048016.1	20115	28541	244950	21d45757e88e175d2a477738c1374e6d70a1571d8098ab7e833dccdf58fe33f2	Erwinia phage Wellington, complete genome
+heldout	259	NC_020853.1	40306	48724	56958	e997c59aa1f318753c0f83f8759f351de4e733dd83e162bfe767278f90ebcee5	Loktanella phage pCB2051-A genomic sequence
+heldout	260	NC_073198.1	25198	33556	42503	b7b2fc16fa0e4ebf4f01bad62090c53aa8a97992e1296d7e627c838f095ffd1e	Salmonella phage vB_SenS_ER21, complete genome
+heldout	261	NC_070798.1	2689	10988	44079	53ef298577cfeb360cf57430b834aafc37abdb7bccf5df0fe6853d4cd13b204a	Gordonia phage Matteo, complete genome
+heldout	262	NC_069755.1	12337	20631	43315	beeef54123ba64b2dbdcf9221532d1d349c4f7ad8b3e280a4ba2e6fc07fd57e6	Pseudomonas phage PSV3 clone NODE_2 genomic sequence
+heldout	263	NC_048779.1	158599	166847	238099	c17833d4b834276caa07cc36d9c25d8d18b26f15e0d8f6798c2970f46e0a7666	Vibrio phage USC-1, complete genome
+heldout	264	NC_070926.1	16429	24653	37761	d88197d544ed3d35a975013e19ec068665fcb1bc0fd573c8b485e6fe5d6c9bce	Streptococcus phage IPP39, complete genome
+heldout	265	NC_027335.2	16220	24374	145519	a434064e7f5fa44f4733759befbe6b4d6e07cf94c8e3ef22e5b550ccc86e9ad0	Enterococcus phage ECP3, complete genome
+heldout	266	NC_070653.1	3392	11526	36733	6d3b8b4853b83f2907ae98e061bdf1d3a55ed649f6b78d400547e37e63f52633	Streptococcus phage 73, complete genome
+heldout	267	NC_049454.1	23407	31532	33839	567512731953fb918f05f5c3873c384ed47a03b8d4ee8ae334394150ae55b1f9	Klebsiella phage ST15-OXA48phi14.1, complete genome
+heldout	268	NC_019925.1	132265	140390	152427	2858ca6235a8e4b0eea0e60459c917ae45fc454cbc388024a54d6a537ee040e5	Dickeya phage vB_DsoM_LIMEstone1 complete genome
+heldout	269	NC_028807.1	2566	10660	43150	101f0030b304250c82c7f6d8fb668432e4db93e318bea181ced35971be230065	Streptomyces phage SF1, complete genome
+heldout	270	NC_042094.1	92750	100821	128241	68d97fe2af77c44fc22f57dd63dfb63b9e5aacce95914d12f364265e3f0e1528	Vibrio phage Ceto, complete genome
+heldout	271	NC_055902.1	57596	65646	96717	c1a81e7d3a03eaa8df3978ec333c0e899a716c8be51680eecec8fd378481ecaf	CrAssphage cr131_1, complete genome
+heldout	272	NC_073689.1	68518	76534	99455	57bd56ab8a6f2b523d52c721e79b06c02fd903d4f980fddbf8a0bbd4a70c6763	Pseudomonas phage PE09, complete genome
+heldout	273	NC_027981.1	23849	31844	42612	d114d221c1e682b52ec9393b897fa10cf49db4e818ac2c7cb02cdad9f6b934c3	Vibrio phage VP58.5, complete genome
+heldout	274	NC_051703.1	18540	26474	57526	2ee598ff461d8ee2e3af4a35d0582043351fac08939844631343cf999aa40396	Mycobacterium phage QuickMath, complete genome
+heldout	275	NC_054420.1	26790	34720	44251	7365e1cb2b0af4cf3599e585bdbc9ec6850f9293d863cc8c4617b43f8aa0a5be	Arthrobacter phage GreenHearts, complete genome
+heldout	276	NC_049407.1	22247	30158	30852	ab946e835d7bc2821ab37d8400e3d3353f78c673986b3183a238e4bef6e0c8d0	Lactococcus phage 62601, complete genome
+heldout	277	NC_013698.1	41346	49254	58652	04a1b7355eaa9050215b2153379e661b5ab76a2da36a9d4dc4943b4a008d102d	Clavibacter phage CMP1, complete genome
+heldout	278	NC_049369.1	2160	10065	28983	9731dec2af50f3a094e2067088b8148613ba97f881e4b14746a2e608706aedd3	Lactococcus phage 936 group phage PhiLj, complete genome
+heldout	279	NC_048862.1	388	8263	11569	79a2be975ef52ed4ba7b3777abef36ab4eb30401a794efb2b5f496390a0cb78e	Salmonella phage astrithr, complete genome
+heldout	280	NC_135191.1	101336	109204	147049	4444dd6269df08a01d6f04463ebc34dd5826b2c35fd0eed737f39da9a5f505e6	Enterococcus phage vB_OCPT_Bill, complete genome
+heldout	281	NC_047992.1	16515	24310	47921	642b73af1f8c6f1d6721c7a8859bcbbfec3241bfbad60f074078836172f3cb45	Microbacterium phage Zeta1847, complete genome
+heldout	282	NC_027330.1	21848	29551	45403	f3044671e96f4d628867d42ba47fa7f73aa1822b1bee5d936c00dd2752da467c	Escherichia phage ECBP5, complete genome
+heldout	283	NC_019719.1	9269	16944	41528	50fc9c80f798acfea3ea6fa756c33118e342ec6980d12da940d3133a37db3b7f	Enterobacteria phage HK633, complete genome
+heldout	284	NC_049819.1	20332	27991	50732	854e1eacc4cdebadb3e00f302c1f219f92effc839faaf6c70698df1699f7b35b	Escherichia phage atuna, complete genome
+heldout	285	NC_054638.1	8451	16032	45125	c551d455b7010e2b0f227f35af8f3c0557746ffce8566fbfd2ecabcd77d33db9	Salmonella phage vB_SenS_SB28, complete genome
+heldout	286	NC_019930.1	20289	27853	49219	3b94d3ed6094a4f1b3ec6861b901af6a4fd6b01208c23a2e9baf80c749131d71	Tetrasphaera phage TJE1, complete genome
+heldout	287	NC_135731.1	98745	106275	138673	410c0507d531827d5da701532a06d0a37b494b3aa1a8cbccf83932c433ea17dd	Escherichia phage phiWec193 DNA, complete genome
+heldout	288	NC_048852.1	106586	114106	118452	76bf6fbd4379521f79d10dd8e453fb3d90a6a6742143615d1a28a39dd3a945d2	Salmonella phage L6jm, complete genome
+heldout	289	NC_023724.1	43917	51405	62991	b23e52c99cd237aa1f7b48b87786ea618561f4fc671b1470fc7d43ef7e0f1d8c	Mycobacterium phage Larva, complete genome
+heldout	290	NC_074758.1	6125	13608	42792	1f7b5a5d5a35cb4b377e2812f4b22311d6df8d0daefba9b7ec46f83b22305382	Serratia phage vB_SmaS_Opt-155, complete genome
+heldout	291	NC_055770.1	33325	40804	68626	fae084806c8f099d7a2d6041b8e69a85875c27c57f681bf7eb38f88fcda8d05b	Gordonia phage Buggaboo, complete genome
+heldout	292	NC_051585.1	1195	8652	72217	0590cf2606728c71e23a50ad2218b6251680c4afeed36a807af81f27fde5303e	Mycobacterium phage CRB2, complete genome
+heldout	293	NC_051594.1	20242	27674	61808	0d603610fc2642a0aa79f23867b4bac90cfc7bd3c2c1168636d2d3c49a23c8f3	Mycobacterium phage Leston, complete genome
+heldout	294	NC_028901.1	14038	21466	43900	bcc1898b9a0a739a369f40838675daff9757db20cdc8132361c4e3f5b43e8fdb	Escherichia phage slur05, complete genome
+heldout	295	NC_049447.1	15935	23358	31373	de2a42bcc835dd0ed41a614c58f481d14d686746c86f710070257ffe721ec2c4	Lactococcus phage MV10L, complete genome
+heldout	296	NC_029045.1	14847	22254	60216	3984f590676d49cc61ce192c4b9195b8be4b601afa00ec190f0e4b937dd8cc40	Salmonella phage 37, complete genome
+heldout	297	NC_024386.1	5078	12477	28427	12c62e314443d929d65fcf51ad2d46fa3ba6554adabb380c71c972daa18c4eb5	Leuconostoc phage phiLN25, complete genome
+heldout	298	NC_019509.1	19386	26757	49116	29b575ff3b8c6fa57e86deb0ff7d6cb00a92ad06df418995233efc3ff54edf5f	Cronobacter phage ESP2949-1, complete genome
+heldout	299	NC_021780.1	33272	40600	59454	866a977d88e1593be74f0b2ca62c102476c8ec3fe2308080922e25f8bf6f4454	Salmonella phage FSL SP-088, complete genome
+heldout	300	NC_105106.1	34507	41830	50192	5d552b2292b38d0f835921aec1320d4004757705eb7479bce104722f0092c57f	Escherichia phage LeonhardEuler, complete genome
+heldout	301	NC_010325.1	22071	29390	45625	c274ee9616170b665a7c5371c4d0f3785daedc3ce3ea175a7b192bf528c32c0b	Pseudomonas phage LUZ24, complete genome
+heldout	302	NC_024136.1	39142	46455	51781	4e8be948520589ccafc2da1078a1bebfad7a8e1d31fa16353cf5177b12ebe296	Mycobacterium phage Seabiscuit, complete genome
+heldout	303	NC_052964.1	10110	17418	64096	3b3c3e80820fb0602389134c27f07dcfc0e0a23fbb959de0ef3fd246b5a14778	Pseudomonas phage Epa5, complete genome
+heldout	304	NC_028668.1	23704	31007	77779	6ac50262128840fbd68339b013f835c3aa7f78a7025269707ded45eeb7bd3942	Gordonia phage GMA3, complete genome
+heldout	305	NC_028698.1	28684	35975	41868	8069d62db34c27b963037267503cec4bc57dc3fdb33ab264fd309af5b0f84468	Salmonella phage f18SE, complete genome
+heldout	306	NC_011285.1	26927	34217	64618	a111b9e46412a48763eee9f7211eeadeea5915cf79849b66fb9172dfbf38faff	Mycobacterium phage Troll4, complete genome
+heldout	307	NC_051619.1	44327	51612	62558	034e4ebaa9092f91f3796e758c7bbfa74fcd2073336bc531afb0f7214eded65a	Mycobacterium phage KiSi, complete genome
+heldout	308	NC_041989.1	29112	36379	59315	7775f7fb5e0acfd40b492459f024067c1ebf97b2a9cb0e59e8dde061cfe72d93	Mycobacterium phage Shauna1, complete genome
+heldout	309	NC_048009.1	98618	105876	110091	37cc66cadee9b6bc78a3df13f09191a74d1b7c6e06ed8bab65f7bcc8eb09edbd	Salmonella phage S131, complete genome
+heldout	310	NC_070671.1	7668	14905	35715	6b3764e94f1182d9f865722bb5faebc75accbee0836f8023062b7a11c68772b4	Streptococcus phage CHPC642, complete genome
+heldout	311	NC_103219.1	31349	38581	106178	9b345dc4be38093d89e9200381f86270f05925ae5fe19588adc76111c84dd82b	Salmonella phage vB_SalS_ABTNLsp4, complete genome
+heldout	312	NC_048685.1	30738	37964	45177	b14ff2df34b1aa120a1112a30c44375e66fb8acdf3bccb49ed135c6973a1946b	Streptomyces phage Manuel, complete genome
+heldout	313	NC_029091.1	96428	103652	168771	9911bd28aa5b398d39e89d6f20ac87b2b96a46d9ac83aebcc12dae5b9178843b	Escherichia phage APCEc01, complete genome
+heldout	314	NC_062750.1	15129	22347	37547	aa2d311e04b73fac34374ecab041e02eacc14eff0c3b180801b8ef670b16bb98	Polaribacter phage Leef_1, complete genome
+heldout	315	NC_047981.1	25027	32228	40184	a8222e68fc9ae3577daab998588ca1dad6ca8d58cd0763b6b53d512dadc69c29	Pseudomonas phage PspYZU08, complete genome
+heldout	316	NC_073202.1	34568	41764	43193	ec6ecfac7e344ff33abb3359a78d3645be0826189749f09408342994c535627f	Salmonella phage celemicas, complete genome
+heldout	317	NC_055730.1	10621	17802	55765	39fa0ff559dee83ca9f0cab3804389aa3314aed34d222c2720962243dcc2ee93	Mycobacterium phage Geralt, complete genome
+heldout	318	NC_030932.1	9071	16219	43505	42facece48fa1216008bb6177380977200cb4cbfc9d375108aedfeeabcf4918c	Gordonia phage Gsput1, complete genome
+heldout	319	NC_042132.1	3420	10562	61670	fb54c477162be1ec6dc1aea78dbe83e0aa0ebc6f4c146fa29c60700d9dc3a7e2	Gordonia phage Sour, complete genome
+heldout	320	NC_071019.1	24328	31464	62354	08da6e0c3fb8484fe097053399b5053ab8ebdd5e56df114eb1c5598c113fecc7	Stenotrophomonas phage vB_SmaS_BUCT548, complete genome
+heldout	321	NC_135189.1	26894	34019	143638	96c05af896fe3bf55cf395b5a925f051f34a397779afc86127bc01221f6f1fec	Enterococcus phage phiEF17H DNA, complete sequence
+heldout	322	NC_073598.1	2043	9167	16302	9763ae6114f39c8208500db5deda05f04e184faa96e4d312e19ae23a5b690a70	Arthrobacter phage BlueFeather, complete genome
+heldout	323	NC_048008.1	10994	17989	111999	0192d0789426fd451915e7a9825b8757749554d17f813061030b5b009f6de8b8	Salmonella phage S126, complete genome
+heldout	324	NC_027379.1	17878	22665	43642	43196e0c7800739819f6529c7c80093b3493aa725f23419541ed2bc8fe135c21	Proteus phage PM 85, complete genome
+heldout	325	NC_062766.1	67287	71588	92241	0fcde89d59fd7286b2f24a6515909934afb988d8e3c261c36a5c5e6e5964ed3c	Uncultured phage cr123_1, complete genome
+heldout	326	NC_025421.1	14336	18347	29612	9c8e49ee224ce3aa2c2e31493d3fa1495ccb619961a3a3248efd38bc320f8c8b	Lactobacillus phage Ld3, complete genome
+heldout	327	NC_019932.1	7276	11233	29564	d550bf215fe963429cc18eff353e21689cac1e8f867498a34af5ddd4716eec13	Erwinia phage ENT90, complete genome
+heldout	328	NC_062779.1	45821	49768	95815	018e74e0d9b13b4d7af13db1ce8a0ff3495b6a9abc5414e7245ca5ec905bbfee	Uncultured phage cr2_1, complete genome
+heldout	329	NC_007055.1	27191	31097	43681	0d8b59d055ee10790f386fc1f6bf7037aeee8d1c2ec211b5955e9154cffc6ec7	Staphylococcus phage 37, complete genome
+heldout	330	NC_012419.1	12992	16888	21115	54d946d33a64e4df2cdca2ece0bb6d7f334540d3ac63701433f9535cd8503b1c	Enterococcus phage EFAP-1, complete genome
+heldout	331	NC_073040.1	24508	28336	39549	7aa88a0028a907d7a0f05b7cf54650f17f3871796d5e102f4c601d675a90c7fa	Bacillus phage AP631, complete genome
+heldout	332	NC_041900.1	25308	29125	47405	8069603362a313554d164c12955044e531af7812cb1cc60fffe71306316eb34c	Klebsiella phage vB_KpnM_KpV52, complete genome
+heldout	333	NC_019447.1	24571	28381	38253	61eed974464af538897f0fcdb79a45a75d0365e5bd66b0fefdb131e1e22b2fab	Brucella phage Pr, complete genome
+heldout	334	NC_031267.1	1848	5627	42979	9b971db66ac985be5357629da65e7c979e18be5884d8d98ed18182b898fe45fd	Gordonia phage Lucky10, complete genome
+heldout	335	NC_048699.1	61003	64731	66095	c0a09fb0bd02b8a4150706d645b4955239e06c74d0af769c228f6e15bae39252	Pseudomonas phage vB_PaeM_LS1, complete genome
+heldout	336	NC_020880.1	21298	24947	26769	ecf4dffee0f7f8bb93c79c88a57dd71c70389ffe11674cd8dbfb88a02f0e312a	Leuconostoc phage P793, complete genome
+heldout	337	NC_048849.1	38286	41677	174924	0347ccefa20b8fc03576180f4a34e18d3b7ac36d56eaa209a3e48f6e7a52fd27	Enterobacter phage vB_EclM_CIP9, complete genome
+heldout	338	NC_023748.1	2511	5835	53137	c08e33e9b9ff4a32446da53688f2684dc54c916e601249e1986e9e82c8a5f392	Mycobacterium phage SkiPole, complete genome
+heldout	339	NC_047938.1	30963	33756	51811	0a29f189a88c6e73878bce0a854040aa22912127cc9d8f238cbca5d56ac47519	Escherichia phage SECphi27 genome assembly, complete genome: monopartite
+heldout	340	NC_024125.2	122975	125604	168470	a46a00cfd65f5ac38ec29825038390a2738db7d36d2ad4151c14eab70d8b7410	Escherichia phage e11/2, complete genome
+heldout	341	NC_062735.1	161310	163872	192117	c5228c2d1036cb6980e247dd2bd5ab1b96aded7ce22e7f2430bc70c9d7df1403	Synechococcus phage ACG-2014j isolate Syn7803US23, complete genome
+heldout	342	NC_001954.1	650	2932	8454	a96f0ff558ef6e0eae3576d12a3cc971279c17efdd7fbbcbb40539580df00173	Enterobacteria phage If1, complete genome
+heldout	343	NC_004913.3	16773	19010	59866	476491295a0e4ff768226053fd1982078fd9fe0600cc67a4839788176aa082b9	Stx1 converting phage DNA, complete genome
+heldout	344	NC_031054.1	39196	41353	162415	b5c98ebf866469ab7d1c8bc63249f6253aa06c94fda06ee10d5eb5779c73d2f5	Bacillus phage DirtyBetty, complete genome
+heldout	345	NC_073908.1	1926	3956	3976	fc92a066962d202f58b63b838494494e99bff2b7d1da41032d38e894172ed167	TPA: SsRNA phage Gerhypos.3_9 genomic sequence
+heldout	346	NC_074405.1	1081	3076	3924	e6e407c88dca25e8b2ae1e035e722e28b1f7e53893e02ce58c13b7d7761f6aab	TPA: SsRNA phage SRR5466337_3 genomic sequence
+heldout	347	NC_055039.1	7287	9282	45108	d0c251dde05ca88512ccd551ae0d8b75e119db1bcc52c59e4ce5a05230bcf40d	Staphylococcus phage vB_SauS_fPfSau02, complete genome
+heldout	348	NC_047953.1	15574	17530	44205	903b115e34875a708747b3335a5e9235f960f119fa479b5e358c1c306e4f68c4	Pseudomonas phage vB_PaeP_130_113, complete genome
+heldout	349	NC_048090.1	7986	9922	39928	e2041445448636c242b0931e87b37bdf254e90ad803f4e8a22d4d834ddc4478f	Microbacterium phage Armstrong, complete genome
+heldout	350	NC_011055.1	31253	33188	76312	4b1a944cef941dd1512e14564a8e601ef1163d935e029b8e9f00a6b0585fb870	Mycobacterium phage Porky, complete genome
+heldout	351	NC_055012.1	14979	16914	21746	3516495fee5e3c14544887b0c1f1c943f90036a34063e599d21ff34fd62dc673	Lactococcus phage CHPC1170, complete genome
+heldout	352	NC_015265.1	7266	9026	37236	e98889172dbb13fc7b162255baa898634a61c3230a631f70a7cf4ceb55cbab7c	Burkholderia phage KS5, complete genome
+heldout	353	NC_072811.1	39108	40838	42858	53fc06df9c658ddad072a1d5504ef17ca8dd3c93c2a445efe1387468ba0734ac	Escherichia phage Halfdan, complete genome
+heldout	354	NC_073810.1	68	1789	3902	0f6755ea843ed0d8fe41a7b7e1a8fda6927d28c9cb680095a647adc25a153a7d	TPA: SsRNA phage Gephyllon.2_11 genomic sequence
+heldout	355	NC_074604.1	2111	3776	3882	a395a6517b8e9749496c4513548cf00f81f422927ba8bbb6678b0399af80aab3	TPA: SsRNA phage Gephyllon.3_8 genomic sequence
+heldout	356	NC_074133.1	496	2140	3678	43409adec73b09502fafffcc99b6ae58ff67786135dc658fd6bdbf7850e629c9	TPA: SsRNA phage SRR5466727_1 genomic sequence
+heldout	357	NC_024369.2	19089	20412	41569	7ce3d11f736184ad98c2d709440f9f8d3c518cf55c2b0575eaac1de5a909c0e6	Vibrio phage X29, complete genome
+heldout	358	NC_055762.1	103	1307	59215	0ef906d7a99210b38b78d37d97eb928dcc9d38abae83ff4e820e5252fb11c043	Gordonia phage Angelicage, complete genome
+heldout	359	NC_074465.1	1446	2650	3661	009ed1a490d5d074560e08504c4b379cfb8c229c50f7b0ef467caf41069c510b	TPA: SsRNA phage Gerhypos.1_27 genomic sequence
+heldout	360	NC_041944.1	37400	38601	43374	7fc8e8dca8ccdbf65a2a023a5323f15fe50e5a66344bd4d07d1c3240886da543	Arthrobacter phage Preamble, complete genome
+heldout	361	NC_054986.1	6138	7329	26559	eb9bc8de22fe236766a7aadb1834166759adc1ab3c1eb89e57c86e10033b5dc3	Leuconostoc phage LDG, complete genome
+heldout	362	NC_111749.1	21897	23077	31582	eaf41757085bd0f798cf6fa2c9eb9e24a075c93f79e760efab0b4ff7f506c68f	Salmonella phage MET_P1_103_31, complete genome
+heldout	363	NC_019524.2	34308	35448	60496	99e52103c300096fdcb1342c26088c350cac83b7e9945b80261f5bb7d79d8131	Enterobacter phage Enc34, complete genome
+heldout	364	NC_049900.1	4436	5556	40298	79d11c9e8fb7c2414469ff90dace55e438d7bdcba95dc81a204ddcadec61e9bc	Listeria phage LP-HM00113468, complete genome
+heldout	365	NC_073672.1	35657	36712	63654	8a96d9fb2b8c4143a0a0ecc9b1a7263d7a2dadd7c606df443655232ff09469ed	Pseudomonas phage PA8, complete genome

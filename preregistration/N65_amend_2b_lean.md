@@ -1,4 +1,4 @@
-<!-- Verbatim copy of AUDIT N.65 (paper/ is local-only per .gitignore). Committed before any 2B endpoint (E12 row or probe) existed. -->
+<!-- Verbatim copy of audit-log entry N.65. Committed before any 2B endpoint (E12 row or probe) existed. -->
 ### N.65 AMENDMENT to N.61 / N.62 before any 2B endpoint exists: lean 2B measurement; 2C and 4.1 shelved (2026-11-06 16:05)
 
 **Decision.** The user, acting for the PI, approved this on 2026-11-06 ("yes", to the proposal below).

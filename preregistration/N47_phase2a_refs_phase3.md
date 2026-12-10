@@ -1,4 +1,4 @@
-<!-- Verbatim copy of AUDIT N.47 (paper/ is local-only per .gitignore). Committed before any run it registers. -->
+<!-- Verbatim copy of audit-log entry N.47. Committed before any run it registers. -->
 
 ### N.47 PRE-REGISTRATION: Phase-2A unlocked references and Phase 3 training items on Evo-1 (2026-11-05 10:14)
 

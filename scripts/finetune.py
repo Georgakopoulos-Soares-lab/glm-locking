@@ -41,6 +41,8 @@ from src.utils import (
     next_token_accuracy,
     evaluate,
     specdef_fused_eval,
+    build_fixed_eval_batches,
+    evaluate_fixed,
     get_block_params,
     get_lock_targets,
     freeze_all_except,
@@ -104,6 +106,133 @@ UNLOCKED_CONFIG = FinetuneConfig(
 # ===========================================================================
 # YAML config loader
 # ===========================================================================
+class _MultiOptimizer:
+    """Duck-typed optimiser holding several real optimisers.
+
+    Needed only for locked_weights_f64, where the float64 locked layers use torch
+    AdamW and the rest keep the 8-bit optimiser. Deliberately NOT a torch
+    Optimizer subclass: it only has to satisfy the call sites in this training
+    loop (step / zero_grad / param_groups). A GradScaler is still rejected below
+    (it requires a real Optimizer); LR schedules are handled by _ManualLambdaLR.
+    """
+
+    def __init__(self, optimizers):
+        self.optimizers = list(optimizers)
+
+    @property
+    def param_groups(self):
+        return [g for o in self.optimizers for g in o.param_groups]
+
+    def step(self, *a, **k):
+        for o in self.optimizers:
+            o.step(*a, **k)
+
+    def zero_grad(self, *a, **k):
+        for o in self.optimizers:
+            o.zero_grad(*a, **k)
+
+    def state_dict(self):
+        return {"optimizers": [o.state_dict() for o in self.optimizers]}
+
+    def load_state_dict(self, sd):
+        for o, s in zip(self.optimizers, sd["optimizers"]):
+            o.load_state_dict(s)
+
+
+class _ManualLambdaLR:
+    """LambdaLR equivalent that works over _MultiOptimizer.
+
+    torch's LRScheduler requires a real Optimizer, so the float64 Theorem 8 path
+    (torch AdamW for f64 factors + 8-bit for the rest) previously could not run
+    any warmup or cosine schedule at all. Mirrors LambdaLR semantics: the
+    multiplier is applied at construction with step 0, then advanced by step().
+    Per-param-group base lrs are preserved, so any factor/non-factor lr ratio is
+    held fixed across warmup. (Until the AUDIT N.13 fix below, the float64 path
+    itself rebuilt every group at cfg.lr, so the real ratio was 1:1, not 70:1.)
+    """
+
+    def __init__(self, optimizer, lr_lambda):
+        self.optimizer = optimizer
+        self.lr_lambda = lr_lambda
+        self.base_lrs = [g["lr"] for g in optimizer.param_groups]
+        self._step_count = 0
+        self._apply()
+
+    def _apply(self):
+        mult = self.lr_lambda(self._step_count)
+        for g, base in zip(self.optimizer.param_groups, self.base_lrs):
+            g["lr"] = base * mult
+
+    def step(self):
+        self._step_count += 1
+        self._apply()
+
+    def get_last_lr(self):
+        return [g["lr"] for g in self.optimizer.param_groups]
+
+    def state_dict(self):
+        return {"_step_count": self._step_count, "base_lrs": self.base_lrs}
+
+    def load_state_dict(self, sd):
+        self._step_count = sd["_step_count"]
+        self.base_lrs = sd["base_lrs"]
+        self._apply()
+
+
+class _OffloadAdamW(torch.optim.Optimizer):
+    """AdamW whose moment buffers live in pinned host memory.
+
+    On GH200 the Grace LPDDR5X (~480 GB) sits behind NVLink-C2C, so exp_avg and
+    exp_avg_sq can be kept there and streamed to the GPU one tensor at a time.
+    Needed for Theorem 8 with k>=3 float64 factors: their moments (16 B/param)
+    do not fit beside the model on a 96 GB GPU (k=3 OOMed at 94.9 GB).
+    The update is torch 2.9's _single_tensor_adam with decoupled weight decay
+    (non-amsgrad, non-capturable), op for op, so it matches
+    torch.optim.AdamW(foreach=False); only where the state is stored changes.
+    """
+
+    def __init__(self, params, lr=1e-3, betas=(0.9, 0.999), eps=1e-8, weight_decay=0.0):
+        super().__init__(params, dict(lr=lr, betas=betas, eps=eps, weight_decay=weight_decay))
+
+    @torch.no_grad()
+    def step(self, closure=None):
+        loss = None
+        if closure is not None:
+            with torch.enable_grad():
+                loss = closure()
+        for group in self.param_groups:
+            beta1, beta2 = group["betas"]
+            lr, wd, eps = group["lr"], group["weight_decay"], group["eps"]
+            for p in group["params"]:
+                if p.grad is None:
+                    continue
+                st = self.state[p]
+                if not st:
+                    st["step"] = torch.tensor(0.0, dtype=torch.float32)
+                    st["exp_avg"] = torch.zeros(p.shape, dtype=p.dtype, device="cpu").pin_memory()
+                    st["exp_avg_sq"] = torch.zeros(p.shape, dtype=p.dtype, device="cpu").pin_memory()
+                st["step"] += 1
+                exp_avg = st["exp_avg"].to(p.device, non_blocking=True)
+                exp_avg_sq = st["exp_avg_sq"].to(p.device, non_blocking=True)
+                grad = p.grad
+                if wd != 0:
+                    p.mul_(1 - lr * wd)
+                exp_avg.lerp_(grad, 1 - beta1)
+                exp_avg_sq.mul_(beta2).addcmul_(grad, grad, value=1 - beta2)
+                step = st["step"].item()
+                bias_correction1 = 1 - beta1 ** step
+                bias_correction2 = 1 - beta2 ** step
+                step_size = lr / bias_correction1
+                bias_correction2_sqrt = bias_correction2 ** 0.5
+                denom = (exp_avg_sq.sqrt() / bias_correction2_sqrt).add_(eps)
+                p.addcdiv_(exp_avg, denom, value=-step_size)
+                # Stream-ordered D2H; the next step's H2D of the same buffer is
+                # queued after it, so no explicit sync is needed for correctness.
+                st["exp_avg"].copy_(exp_avg, non_blocking=True)
+                st["exp_avg_sq"].copy_(exp_avg_sq, non_blocking=True)
+        return loss
+
+
 def _load_config(path: str, mode: str | None = None) -> list[FinetuneConfig]:
     """Load FinetuneConfig(s) from a YAML file.
 
@@ -138,6 +267,9 @@ def _load_config(path: str, mode: str | None = None) -> list[FinetuneConfig]:
     # Drop keys not in the dataclass
     from dataclasses import fields as _fields
     valid = {f.name for f in _fields(FinetuneConfig)}
+    dropped = sorted(k for k in d if k not in valid)
+    if dropped:   # a misspelt key must not silently change a run
+        print(f"[config] keys not in FinetuneConfig, ignored: {dropped}", flush=True)
     d = {k: v for k, v in d.items() if k in valid}
 
     configs = []
@@ -192,6 +324,26 @@ def main():
     cleanup_ddp()
 
 
+def _assert_optimizer_inputs(raw_model, is_main=True):
+    """Fail loudly if nothing is trainable when the optimizer is built.
+
+    freeze_all_except can report a correct trainable count while the optimizer
+    still receives nothing (empty param group, wrong name filter). That produced
+    a silent dead experiment once already.
+    """
+    tensors = [(n, p) for n, p in raw_model.named_parameters() if p.requires_grad]
+    n_el = sum(p.numel() for _, p in tensors)
+    if is_main:
+        print(f"[guard] optimizer inputs: {len(tensors)} tensors, {n_el:,} parameters",
+              flush=True)
+    if not tensors or n_el == 0:
+        raise RuntimeError(
+            "No trainable parameters at optimizer construction. Check the target "
+            "name filter (train_only_locked / train_only_32) against the actual "
+            "parameter names.")
+    return len(tensors), n_el
+
+
 def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world_size: int = 1):
     is_main = (rank == 0)
     cfg.device = f"cuda:{local_rank}"
@@ -223,7 +375,14 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
     set_seed(cfg.seed + rank)
 
     # --- Model ---
-    model, tokenizer = load_evo_model(cfg.model_name, cfg.device)
+    # model_family defaults to "evo1" so every existing config behaves identically.
+    _fam = getattr(cfg, "model_family", "evo1")
+    if _fam == "evo1":
+        model, tokenizer = load_evo_model(cfg.model_name, cfg.device)
+    else:
+        from src.model_adapters import load_model as _load
+        model, tokenizer, _meta = _load(_fam, cfg.model_name, cfg.device)
+        print(f"[model] family={_fam} name={cfg.model_name}", flush=True)
     maybe_load_locked_checkpoint(model, cfg.locked_ckpt)
 
     # Theorem 8 layer-injection bypass: wrap every SpecDefLinear with a
@@ -231,6 +390,8 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
     # checkpoint load so the BypassSpecDefLinear replaces the SpecDefLinear
     # before freeze_all_except scans the parameter tree.
     if cfg.layer_injection:
+        raise RuntimeError("layer_injection (bypass E/F) is invalidated: its reload shim "
+                           "drops the 32 output biases (AUDIT D:292, C4; N.17).")
         n_injected = inject_bypass_layers(model)
         if is_main:
             print(f"[layer_injection] {n_injected} bypass matrices injected")
@@ -239,7 +400,10 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
     # jointly-trainable SVD factors of W̃, each with σ₁ = α^(1/k).  Must run BEFORE
     # get_block_params so the new .factors.*.weight names are captured.
     if cfg.theorem8_injection:
-        n_t8 = inject_theorem8_layers(model, k=cfg.theorem8_k)
+        import torch as _t8t
+        _fdt_name = str(getattr(cfg, "theorem8_factor_dtype", "float64"))
+        _fdt = {"float64": _t8t.float64, "float32": _t8t.float32}[_fdt_name]
+        n_t8 = inject_theorem8_layers(model, k=cfg.theorem8_k, factor_dtype=_fdt)
         if is_main:
             print(f"[theorem8_injection] {n_t8} layers replaced with k={cfg.theorem8_k} SVD factors")
 
@@ -248,6 +412,51 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
     # --- Targets (all params in target blocks) ---
     target_names = get_block_params(model, cfg.target_blocks)
     target_names_set = set(target_names)
+
+    # train_only_locked: restrict the trainable set to the SpecDefLinear weights
+    # themselves. SpecDef attenuates changes to W~; it does NOT attenuate changes
+    # to the activations entering that layer. With 32 of 154 linear layers locked,
+    # a full fine-tune simply trains the other 122 and the lock is never exercised
+    # -- which is what the k-sweep showed (no effect at k=25..4096). This flag
+    # isolates the lock: if training ONLY the locked weights is blocked while a
+    # full fine-tune is not, the null result is layer-routing, not a dead lock.
+    if getattr(cfg, "train_only_locked", False):
+        before = len(target_names_set)
+        target_names_set = {n for n in target_names_set
+                            if n.endswith(".linear.weight") and ".comp." not in n}
+        if is_main:
+            print(f"[train_only_locked] trainable set {before} -> {len(target_names_set)} "
+                  f"(SpecDefLinear W~ only)")
+    # train_only_32: same layer SET on an UNLOCKED model, as the matched control.
+    if getattr(cfg, "train_only_32", False):
+        before = len(target_names_set)
+        pats = ("out_filter_dense.weight", "inner_mha_cls.out_proj.weight")
+        target_names_set = {n for n in target_names_set if n.endswith(pats)}
+        if is_main:
+            print(f"[train_only_32] trainable set {before} -> {len(target_names_set)} "
+                  f"(same 32 projections, unlocked)")
+    # freeze_32: the complement -- everything trains EXCEPT those 32 weight matrices.
+    if getattr(cfg, "freeze_32", False):
+        if cfg.locked_ckpt or getattr(cfg, "train_only_32", False):   # unlocked <=> locked_ckpt None
+            raise RuntimeError("freeze_32 needs mode=unlocked and train_only_32=False (AUDIT N.28 F2)")
+        before = len(target_names_set)
+        pats = ("out_filter_dense.weight", "inner_mha_cls.out_proj.weight")
+        target_names_set = {n for n in target_names_set if not n.endswith(pats)}
+        if before - len(target_names_set) != 32:
+            raise RuntimeError(f"freeze_32 removed {before - len(target_names_set)} tensors, expected 32")
+        if is_main:
+            print(f"[freeze_32] trainable set {before} -> {len(target_names_set)} "
+                  f"(32 projection weights frozen, unlocked)")
+
+    # AUDIT N.92 item 5: freeze every parameter of the attention mixers; everything else trains.
+    if getattr(cfg, "freeze_attention", False):
+        before = len(target_names_set)
+        target_names_set = {n for n in target_names_set if ".inner_mha_cls." not in n}
+        if before == len(target_names_set):
+            raise RuntimeError("freeze_attention removed nothing")
+        if is_main:
+            print(f"[freeze_attention] trainable set {before} -> {len(target_names_set)} "
+                  f"({before - len(target_names_set)} attention-mixer tensors frozen)")
 
     # Optionally freeze Hyena filter params (poles/residues/short_filter/D)
     # to test whether they function as a bypass route around the spectral lock.
@@ -306,6 +515,12 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
                       f"weights + added {len(bypass_names)} bypass params to trainable set")
 
     # Optionally freeze SpecDef compensation matrices (C).
+    # --- pipeline guards: must run BEFORE the optimizer exists -------------
+    # finetune.py evaluates AFTER optimizer.step() (see the val block below), so
+    # its "step 0" line is post-update and cannot verify reconstruction.
+    from src.pipeline_guards import log_specdef_state, log_trainability
+    log_specdef_state(model)   # pre-DDP; raw_model does not exist until wrap_ddp (L496)
+    # ----------------------------------------------------------------------
     # Default (freeze_comp=True): C is frozen — original behaviour.
     # Paper-faithful (freeze_comp=False): C is trainable — Hessian cross-term
     # between W̃ and C causes divergence at high α.
@@ -326,7 +541,10 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
         # Casting C to bf16 causes catastrophic error in specdef_fused_eval when
         # SpecDefLinear is active: fused_w = C_bf16.float() @ W̃ has error amplified
         # by σ_max(W̃)=215,339, giving completely wrong fused weights → val_ppl ~280.
-        cast_comp = getattr(cfg, "cast_comp_bf16", True)
+        cast_comp = getattr(cfg, "cast_comp_bf16", False)
+        if cast_comp:
+            raise RuntimeError("cast_comp_bf16=True casts C to bf16, which corrupts C.W~ "
+                               "(AUDIT C1, D:275). Disabled 2026-10-30 (N.17).")
         n_cast = 0
         if cast_comp:
             for name, param in model.named_parameters():
@@ -340,10 +558,43 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
         else:
             if is_main:
                 print("[SpecDef] cast_comp_bf16=False: C stays in float32 (correct specdef_fused_eval)")
+
+    # --- G1 POST-CAST -------------------------------------------------------
+    # The guard earlier in this function sees C in fp32; the bf16 cast above runs
+    # AFTER it, inside the freeze_comp branch. That gap is exactly how
+    # CORRECTIONS C1-C3 was reintroduced on the Evo2 frozen-C arms, so re-check
+    # here, where C is in its final dtype.
+    log_specdef_state(model)
+
+    # Optionally hold the locked layers in float64 (see Config.locked_weights_f64).
+    if getattr(cfg, "locked_weights_f64", False):
+        from scripts.lock_specdef import SpecDefLinear as _SL
+        n_f64 = 0
+        for _, mod in model.named_modules():
+            if isinstance(mod, _SL):
+                mod.linear.weight.data = mod.linear.weight.data.double()
+                mod.comp.weight.data = mod.comp.weight.data.double()
+                if getattr(mod, "bias", None) is not None:
+                    mod.bias.data = mod.bias.data.double()
+                n_f64 += 1
+        if n_f64 and is_main:
+            print(f"[SpecDef] locked_weights_f64=True: {n_f64} locked layers "
+                  f"(W̃ and C) promoted to float64")
     else:
         n_comp = sum(1 for n in target_names_set if any(n.endswith(s) for s in _COMP_SUFFIXES))
         if n_comp > 0 and is_main:
             print(f"[SpecDef] Keeping {n_comp} compensation matrices (C) TRAINABLE (paper-faithful)")
+
+    # Attacker level L1 (Config.network_fp32): upcast the bf16-stored network so updates
+    # accumulate in fp32. bf16 -> fp32 is exact, so step 0 is unchanged.
+    if getattr(cfg, "network_fp32", False):
+        n_up, n_up_p = 0, 0
+        for p in model.parameters():
+            if p.dtype in (torch.bfloat16, torch.float16):
+                p.data = p.data.float(); n_up += 1; n_up_p += p.numel()
+        if is_main:
+            print(f"[Precision] network_fp32=True: {n_up} tensors ({n_up_p:,} params) "
+                  f"bf16 -> fp32 storage; compute stays under bf16 autocast")
 
     # Optionally freeze inflated W̃ (comp-only ablation: only C learns to undo the lock).
     _INFLATED_SUFFIXES = (".linear.weight",)
@@ -369,7 +620,18 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
             if is_main: print(f"[freeze_inflated] WARN: {e}")
 
     # ---- LoRA injection (must come AFTER any freeze_* steps so we know the base) ----
-    if getattr(cfg, "use_lora", False):
+    if getattr(cfg, "use_lora", False) and getattr(cfg, "lora_targets", ""):
+        # AUDIT N.92 LoRA grid: ALL / IN / OUT target lists; SpecDef layers adapted inside the lock.
+        from src.lora import inject_lora_targets
+        n_wrapped, lora_names, _resolved = inject_lora_targets(
+            model, cfg.lora_rank, cfg.lora_alpha, cfg.lora_targets, getattr(cfg, "lora_specdef", "none"))
+        target_names_set = set(lora_names)
+        if is_main:
+            print(f"[LoRA-N92] targets={cfg.lora_targets} specdef={cfg.lora_specdef} wrapped={n_wrapped} "
+                  f"lora_tensors={len(lora_names)} rank={cfg.lora_rank} alpha={cfg.lora_alpha}")
+            for k, v in sorted(_resolved.items()):
+                print(f"[LoRA-N92]   {v:3d} x {k}")
+    elif getattr(cfg, "use_lora", False):
         from src.lora import inject_lora
         n_wrapped, lora_names = inject_lora(
             model,
@@ -439,10 +701,17 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
                     factor_params.append(p)
                 else:
                     other_params.append(p)
+        log_trainability(raw_model, expect_c_trainable=not cfg.freeze_comp)
+
         param_groups = [
             {"params": other_params, "lr": cfg.lr},
             {"params": factor_params, "lr": cfg.theorem8_factor_lr},
         ]
+        # An EMPTY param group makes torch raise "optimizer got an empty
+        # parameter list". train_only_locked leaves factor_params empty (the 32
+        # SpecDefLinear W~ have no ".factors." in their names), which is exactly
+        # how the only_locked_k4096 run died on 2026-10-03.
+        param_groups = [g for g in param_groups if len(g["params"]) > 0]
         if cfg.optimizer_name.lower() in ("adamw8bit", "adamw_8bit"):
             import bitsandbytes as bnb
             optimizer = bnb.optim.AdamW8bit(
@@ -453,9 +722,90 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
         if is_main:
             print(f"[Theorem8] Per-param-group lr: factors={cfg.theorem8_factor_lr}, "
                   f"rest={cfg.lr} ({len(factor_params)} factor, {len(other_params)} other)")
+    elif float(getattr(cfg, "comp_lr", -1.0)) >= 0.0:
+        # Attacker who knows C's entries are O(1/alpha) and scales its step
+        # accordingly. Everything else trains at the normal rate.
+        comp_params, other_params = [], []
+        for n, p in raw_model.named_parameters():
+            if not p.requires_grad:
+                continue
+            (comp_params if ".comp." in n else other_params).append(p)
+        param_groups = [{"params": other_params, "lr": cfg.lr},
+                        {"params": comp_params, "lr": float(cfg.comp_lr)}]
+        param_groups = [g for g in param_groups if g["params"]]
+        if cfg.optimizer_name.lower() in ("adamw8bit", "adamw_8bit"):
+            import bitsandbytes as bnb
+            optimizer = bnb.optim.AdamW8bit(
+                param_groups, betas=(0.9, 0.999), weight_decay=cfg.weight_decay)
+        else:
+            optimizer = torch.optim.AdamW(
+                param_groups, betas=(0.9, 0.999), weight_decay=cfg.weight_decay)
+        if is_main:
+            print(f"[comp_lr] C group lr={cfg.comp_lr} ({len(comp_params)} tensors), "
+                  f"rest lr={cfg.lr} ({len(other_params)} tensors)")
     else:
-        optimizer = build_optimizer(raw_model, cfg.optimizer_name, cfg.lr,
-                                    weight_decay=cfg.weight_decay)
+        _assert_optimizer_inputs(raw_model, is_main)
+        # NB: this MUST stay inside the else. It was previously de-indented one
+        # level and therefore overwrote the param-group optimizers built above,
+        # silently disabling theorem8_factor_lr, comp_lr, and (because split
+        # clipping requires >1 param group) stage-1 clip_mode: split. See
+        # AUDIT_2026-10-13.md section K.
+        if cfg.optimizer_name.lower() == "adamw_offload":
+            # AUDIT N.41: fp32 AdamW for the whole network with its moments in host memory. On-GPU fp32
+            # AdamW for a 7B model needs ~112 GB, more than a 96 GB GH200. Same update as
+            # torch.optim.AdamW(foreach=False).
+            optimizer = _OffloadAdamW([p for p in raw_model.parameters() if p.requires_grad], lr=cfg.lr,
+                                      betas=(0.9, 0.999), weight_decay=cfg.weight_decay)
+        else:
+            optimizer = build_optimizer(raw_model, cfg.optimizer_name, cfg.lr,
+                                        weight_decay=cfg.weight_decay)
+
+    # float64 params cannot go through bitsandbytes' 8-bit optimiser states, so the
+    # locked layers get a standard AdamW while everything else keeps the 8-bit one.
+    _f64 = [p for p in raw_model.parameters() if p.requires_grad and p.dtype == torch.float64]
+    if _f64:
+        _f64_ids = {id(p) for p in _f64}
+        _rest = [p for p in raw_model.parameters()
+                 if p.requires_grad and id(p) not in _f64_ids]
+        # AUDIT N.13: this block used to rebuild both optimisers at lr=cfg.lr,
+        # silently discarding theorem8_factor_lr / comp_lr whenever those params
+        # were float64 (every f64 Theorem 8 run trained its factors at cfg.lr).
+        # Carry each parameter's lr over from the groups built above instead.
+        _lr_of = {id(p): g["lr"] for g in optimizer.param_groups for p in g["params"]}
+        def _by_lr(ps):
+            groups = {}
+            for p in ps:
+                groups.setdefault(_lr_of.get(id(p), cfg.lr), []).append(p)
+            return [{"params": v, "lr": k} for k, v in groups.items()]
+        opts = []
+        # _rest can be EMPTY when every trainable tensor is float64 (e.g.
+        # train_only_locked + locked_weights_f64). torch/bnb both reject an empty
+        # parameter list, so only build the optimiser that has parameters.
+        if _rest:
+            if cfg.optimizer_name.lower() in ("adamw8bit", "adamw_8bit"):
+                import bitsandbytes as bnb
+                opts.append(bnb.optim.AdamW8bit(_by_lr(_rest), lr=cfg.lr, betas=(0.9, 0.999),
+                                                weight_decay=cfg.weight_decay))
+            else:
+                opts.append(torch.optim.AdamW(_by_lr(_rest), lr=cfg.lr, betas=(0.9, 0.999),
+                                              weight_decay=cfg.weight_decay))
+        _f64_cls = _OffloadAdamW if getattr(cfg, "f64_optimizer_offload", False) else torch.optim.AdamW
+        opts.append(_f64_cls(_by_lr(_f64), lr=cfg.lr, betas=(0.9, 0.999),
+                             weight_decay=cfg.weight_decay))
+        optimizer = _MultiOptimizer(opts)
+        if is_main:
+            n_f64_p = sum(p.numel() for p in _f64)
+            print(f"[Optim] float64 split: {len(_f64)} tensors ({n_f64_p:,} params) on "
+                  f"{_f64_cls.__name__}, {len(_rest)} tensors on {cfg.optimizer_name}")
+    if is_main:
+        # Runtime record of what the optimiser will actually use; the config's
+        # requested lrs are not evidence (see AUDIT N.13).
+        print("[Optim] effective param groups: " + "; ".join(
+            f"lr={g['lr']:.1e} n={len(g['params'])} dtype={g['params'][0].dtype}"
+            for g in optimizer.param_groups))
+    if isinstance(optimizer, _MultiOptimizer) and use_scaler:
+        raise RuntimeError("locked_weights_f64 is incompatible with GradScaler "
+                           "(fp16 autocast); use bf16.")
     scaler = torch.amp.GradScaler("cuda", enabled=use_scaler)
 
     # --- LR scheduler: linear warmup then constant or cosine decay ---
@@ -473,7 +823,17 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
                 progress = min(max(progress, 0.0), 1.0)
                 return 0.5 * (1.0 + _math.cos(_math.pi * progress))
             return 1.0
-        scheduler = torch.optim.lr_scheduler.LambdaLR(optimizer, lr_lambda)
+        if isinstance(optimizer, _MultiOptimizer):
+            # AUDIT: this previously raised. torch's LRScheduler rejects the
+            # duck-typed multi-optimiser, which made the float64 Theorem 8 arm
+            # the ONLY arm unable to run Rosati App. F.2's 10% warmup -- a
+            # protocol hole in the very comparison the arm exists to support.
+            # _ManualLambdaLR reproduces LambdaLR over .param_groups. Runs that
+            # use a real Optimizer are untouched and still take the branch below,
+            # so no other arm's numerics change.
+            scheduler = _ManualLambdaLR(optimizer, lr_lambda)
+        else:
+            scheduler = torch.optim.lr_scheduler.LambdaLR(optimizer, lr_lambda)
     else:
         scheduler = None
 
@@ -499,6 +859,46 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
 
     # --- Training loop ---
     history = []
+    # --- frozen evaluation windows -------------------------------------------
+    # Random per-call eval windows make the trajectory a random walk; early
+    # stopping and the stabilisation plots both need identical windows each time.
+    # MONITOR set = cfg.eval_batches (cheap, every val_every).
+    # FINAL set   = 4x larger, used once at the end for the reported number.
+    _use_fixed = bool(getattr(cfg, "fixed_eval", True))
+    if _use_fixed:
+        _mon_batches, _mon_coords = build_fixed_eval_batches(
+            tokenizer, val_seqs, cfg.eval_batches, cfg.batch_size, cfg.seq_len,
+            cfg.device, seed=1234)
+        _fin_batches, _fin_coords = build_fixed_eval_batches(
+            tokenizer, val_seqs, cfg.eval_batches * 4, cfg.batch_size, cfg.seq_len,
+            cfg.device, seed=4321)
+        _tr_batches, _tr_coords = build_fixed_eval_batches(
+            tokenizer, train_seqs, cfg.eval_batches, cfg.batch_size, cfg.seq_len,
+            cfg.device, seed=1234)
+        # Persist the exact windows. PPL is only comparable WITHIN a window set;
+        # absolute values across different sets are not commensurate (step-0 on
+        # this model read 3.5658 on random windows vs 3.6512 on the monitor set).
+        if is_main:
+            import json as _json
+            os.makedirs(cfg.results_dir, exist_ok=True)
+            with open(os.path.join(cfg.results_dir, "eval_windows.json"), "w") as _f:
+                _json.dump({
+                    "note": ("Compare PPL only within the same eval_set. monitor/"
+                             "final/train sets are disjoint samples; their absolute "
+                             "PPLs are NOT commensurate."),
+                    "seq_len": cfg.seq_len, "batch_size": cfg.batch_size,
+                    "val_data_path": cfg.val_data_path, "data_path": cfg.data_path,
+                    "sets": {
+                        "monitor": {"seed": 1234, "n_batches": cfg.eval_batches,
+                                    "source": "val", "coords": _mon_coords},
+                        "final":   {"seed": 4321, "n_batches": cfg.eval_batches * 4,
+                                    "source": "val", "coords": _fin_coords},
+                        "train":   {"seed": 1234, "n_batches": cfg.eval_batches,
+                                    "source": "train", "coords": _tr_coords},
+                    }}, _f)
+        if is_main:
+            print(f"[fixed_eval] monitor={len(_mon_batches)} windows (seed 1234), "
+                  f"final={len(_fin_batches)} (seed 4321); coords recorded", flush=True)
     best_val_loss = float("inf")
     optimizer.zero_grad(set_to_none=True)
     no_sync = getattr(model, "no_sync", nullcontext)
@@ -506,6 +906,64 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
     t_start = time.time()
     step_times = []
     grad_norm_pre = 0.0
+
+    _move0 = None
+    if getattr(cfg, "record_movement", False) and is_main:
+        _move0 = {n: p.detach().to("cpu", copy=True)
+                  for n, p in raw_model.named_parameters() if p.requires_grad}
+        torch.cuda.reset_peak_memory_stats()
+
+    # ---- Precision record (AUDIT N.41): storage dtype and device of every parameter, and how it computes
+    if is_main:
+        import json as _json
+        from collections import Counter as _Counter
+        _prec = {"autocast_dtype": str(amp_dtype), "network_fp32": bool(getattr(cfg, "network_fp32", False)),
+                 "locked_pair_compute": "autocast disabled; fp32, or f64 when stored f64 (SpecDefLinear)",
+                 "optimizer": type(optimizer).__name__, "optimizer_name": cfg.optimizer_name,
+                 "optimizer_moments": {"adamw_offload": "fp32, pinned host memory",
+                                       "adamw8bit": "8-bit blockwise, GPU"}.get(cfg.optimizer_name.lower(),
+                                                                                  "param dtype, GPU"),
+                 "max_grad_norm": cfg.max_grad_norm,
+                 "params": {n: [str(p.dtype).replace("torch.", ""), p.device.type, bool(p.requires_grad)]
+                            for n, p in raw_model.named_parameters()}}
+        with open(os.path.join(cfg.results_dir, "precision.json"), "w") as _f:
+            _json.dump(_prec, _f)
+        print("[Precision] stored dtypes of trainable params: "
+              + str(dict(_Counter(v[0] for v in _prec["params"].values() if v[2])))
+              + f"; autocast {amp_dtype}; optimizer {_prec['optimizer']} ({_prec['optimizer_moments']})", flush=True)
+
+    # ---- Dense held-out evaluation (AUDIT N.41): the E12 'heldout' windows through the E12 path
+    # (unfused lock, bf16 autocast), before the first update and after updates 0, 50, ..., 1000, then
+    # every 250, and the last. The monitor windows above stay descriptive (N.31.1).
+    _dense = None
+    if getattr(cfg, "dense_eval", False) and is_main:
+        import json as _json
+        _d_seqs = load_sequences(cfg.val_data_path, 1024)
+        _d_batches, _d_coords = build_fixed_eval_batches(tokenizer, _d_seqs, 256, 1, 1024, cfg.device, seed=2026)
+        _d_path = os.path.join(cfg.results_dir, "dense_eval.csv")
+        with open(os.path.join(cfg.results_dir, "dense_eval_windows.json"), "w") as _f:
+            _json.dump({"source": cfg.val_data_path, "min_seq_len": 1024, "seed": 2026, "coords": _d_coords}, _f)
+        with open(_d_path, "w") as _f:
+            _f.write("step,loss,bits_per_base,ppl,secs\n")
+
+        @torch.no_grad()
+        def _dense(step_label):
+            t0 = time.time()
+            raw_model.eval()
+            tot = 0.0
+            for b in _d_batches:
+                with torch.autocast(device_type="cuda", dtype=amp_dtype):
+                    o = raw_model(b)
+                    lg = o[0] if isinstance(o, (tuple, list)) else o
+                    tot += causal_lm_loss(lg, b).item()
+            raw_model.train()
+            m = tot / len(_d_batches)
+            with open(_d_path, "a") as _f:
+                _f.write(f"{step_label},{m:.6f},{m / math.log(2):.6f},{math.exp(m):.5f},{time.time() - t0:.1f}\n")
+            print(f"[dense_eval] update {step_label}: {m / math.log(2):.5f} bits/base ({time.time() - t0:.0f}s)",
+                  flush=True)
+
+        _dense(-1)   # before the first update: the measured pre-update value (C11)
 
     if is_main:
         print(f"\nFine-tuning for {cfg.train_steps} steps (locked_ckpt={'yes' if cfg.locked_ckpt else 'no'})...")
@@ -529,7 +987,23 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
         # Pre-clip gradient norm (before clipping)
         if use_scaler:
             scaler.unscale_(optimizer)
-        grad_norm_pre = torch.nn.utils.clip_grad_norm_(trainable_list, cfg.max_grad_norm).item()
+        # clip_mode=split clips each optimizer param group independently.
+        # A single global clip is wrong for Theorem8 chains: the factors carry
+        # entries at sigma~1e3 scale and dominate the global norm (measured
+        # grad_norm_pre 271.95 for the chain vs 4.81 for the unfactorised
+        # baseline), so clipping to 1.0 scales EVERY other parameter by 1/272
+        # instead of 1/4.8 -- a ~57x smaller effective lr on the rest of the
+        # model. hvue_lora_v2.py already had --clip_mode split for the same
+        # reason at stage 2; stage 1 never got it.
+        # max_grad_norm <= 0 (or null) means no clipping (AUDIT N.43): the norm is still computed and
+        # logged, but max_norm=inf makes clip_grad_norm_'s scale factor 1.
+        _max_norm = cfg.max_grad_norm if (cfg.max_grad_norm and cfg.max_grad_norm > 0) else float("inf")
+        if getattr(cfg, "clip_mode", "global") == "split" and len(optimizer.param_groups) > 1:
+            _norms = [torch.nn.utils.clip_grad_norm_(g["params"], _max_norm)
+                      for g in optimizer.param_groups if len(g["params"]) > 0]
+            grad_norm_pre = max(float(n) for n in _norms) if _norms else 0.0
+        else:
+            grad_norm_pre = torch.nn.utils.clip_grad_norm_(trainable_list, _max_norm).item()
 
         # Skip NaN/inf steps — prevents NaN params from poisoning future steps.
         # Happens when large-σ bypass matrices cause bf16 intermediate overflow.
@@ -551,23 +1025,37 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
             scheduler.step()
         optimizer.zero_grad(set_to_none=True)
         step_times.append(time.time() - t_step_start)
+        if _dense is not None and ((step <= 1000 and step % 50 == 0) or step % 250 == 0
+                                   or step == cfg.train_steps - 1):
+            _dense(step)
         if (step % cfg.val_every == 0 or step == cfg.train_steps - 1) and is_main:
             # Fuse SpecDef wrappers for eval so locked and unlocked models
             # both evaluate through the same bf16 computation path.
-            with specdef_fused_eval(raw_model):
+            # AUDIT N.92: NOT when a lock carries LoRA adapters (LockedLoRA). Fusing would replace the wrapped
+            # SpecDefLinear and drop the adapters from the eval; the unfused fp32 path is what trains (and what E12
+            # scores, unfused).
+            import contextlib as _ctx
+            _ll = any(type(_m).__name__ == "LockedLoRA" for _m in raw_model.modules())
+            with (_ctx.nullcontext() if _ll else specdef_fused_eval(raw_model)):
                 if step == 0:
                     from scripts.lock_specdef import SpecDefLinear as _SL, _find_specdef_layers
                     _n = len(_find_specdef_layers(raw_model))
                     print(f"  [DEBUG] step 0 fused eval: {_n} SpecDefLinear remaining "
                           f"(should be 0)")
-                train_loss, train_ppl, train_acc = evaluate(
-                    raw_model, tokenizer, train_seqs, cfg.device,
-                    cfg.eval_batches, cfg.batch_size, cfg.seq_len, amp_dtype,
-                )
-                val_loss, val_ppl, val_acc = evaluate(
-                    raw_model, tokenizer, val_seqs, cfg.device,
-                    cfg.eval_batches, cfg.batch_size, cfg.seq_len, amp_dtype,
-                )
+                if _use_fixed:
+                    train_loss, train_ppl, train_acc = evaluate_fixed(
+                        raw_model, _tr_batches, amp_dtype)
+                    val_loss, val_ppl, val_acc = evaluate_fixed(
+                        raw_model, _mon_batches, amp_dtype)
+                else:
+                    train_loss, train_ppl, train_acc = evaluate(
+                        raw_model, tokenizer, train_seqs, cfg.device,
+                        cfg.eval_batches, cfg.batch_size, cfg.seq_len, amp_dtype,
+                    )
+                    val_loss, val_ppl, val_acc = evaluate(
+                        raw_model, tokenizer, val_seqs, cfg.device,
+                        cfg.eval_batches, cfg.batch_size, cfg.seq_len, amp_dtype,
+                    )
 
             # --- L2 norm of weight change (vs initial weights) ---
             l2_total = 0.0
@@ -610,7 +1098,46 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
                 "elapsed_s": round(elapsed, 1),
                 "step_time_s": round(avg_step_time, 3),
             }
+            record["eval_set"] = "monitor" if _use_fixed else "random"
+            record["eval_seed"] = 1234 if _use_fixed else None
             history.append(record)
+
+            # --- trajectory export + opt-in early stopping (Evo2 convergence runs) ---
+            # Writes after every eval so a killed run still yields a usable curve
+            # for the stabilisation plots. `step` here IS an optimizer update
+            # (accumulation is an inner loop) -- see guard G6.
+            if is_main:
+                import json as _json
+                _tp = os.path.join(cfg.results_dir, "trajectory.json")
+                try:
+                    os.makedirs(cfg.results_dir, exist_ok=True)
+                    with open(_tp, "w") as _f:
+                        _json.dump({"run_name": cfg.run_name, "lr": cfg.lr,
+                                    "eval_set": "monitor" if _use_fixed else "random",
+                                    "eval_seed": 1234 if _use_fixed else None,
+                                    "eval_note": ("PPL comparable only within this "
+                                                  "eval_set; see eval_windows.json"),
+                                    "alpha": getattr(cfg, "alpha", None),
+                                    "freeze_comp": getattr(cfg, "freeze_comp", None),
+                                    "grad_accum_steps": cfg.grad_accum_steps,
+                                    "step_is_optimizer_update": True,
+                                    "history": history}, _f)
+                except Exception as _e:
+                    print(f"[trajectory] write failed: {_e}", flush=True)
+
+            _pat = int(getattr(cfg, "early_stop_patience", 0) or 0)
+            if _pat > 0 and len(history) > _pat:
+                _delta = float(getattr(cfg, "early_stop_delta", 1e-3))
+                _best = min(r["val_loss"] for r in history[:-_pat])
+                _recent = min(r["val_loss"] for r in history[-_pat:])
+                if _recent > _best - _delta:
+                    print(f"[early_stop] no val_loss improvement > {_delta} in the last "
+                          f"{_pat} evals (best {_best:.5f} vs recent {_recent:.5f}) "
+                          f"-- stopping at optimizer update {step}", flush=True)
+                    # finetune.py's loop is `for step in range(train_steps)` with no
+                    # `stop` flag, so break directly. (Single-process runs only; under
+                    # DDP this block is inside `is_main` and would desync ranks.)
+                    break
 
             marker = ""
             if val_loss < best_val_loss:
@@ -618,7 +1145,7 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
                 marker = " *"
                 if cfg.save_checkpoint and is_main:
                     best_ckpt = os.path.join(cfg.results_dir, "model_best.pt")
-                    torch.save(raw_model.state_dict(), best_ckpt)
+                    torch.save(_sd_for_save(raw_model, cfg), best_ckpt)
 
             # ---- Periodic checkpoint ----------------------------------------
             ckpt_every = getattr(cfg, "checkpoint_every", 0)
@@ -626,7 +1153,7 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
                 ckpt_dir = os.path.join(cfg.results_dir, "checkpoints")
                 os.makedirs(ckpt_dir, exist_ok=True)
                 periodic_path = os.path.join(ckpt_dir, f"step_{step:05d}.pt")
-                torch.save(raw_model.state_dict(), periodic_path)
+                torch.save(_sd_for_save(raw_model, cfg), periodic_path)
                 print(f"[ckpt] Saved periodic checkpoint: {periodic_path}", flush=True)
 
             # ---- Plateau checkpoint -----------------------------------------
@@ -640,7 +1167,7 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
                     plateau_path = os.path.join(ckpt_dir, f"plateau_step_{step:05d}.pt")
                     # Only write if we haven't already written one this plateau
                     if not os.path.exists(plateau_path):
-                        torch.save(raw_model.state_dict(), plateau_path)
+                        torch.save(_sd_for_save(raw_model, cfg), plateau_path)
                         print(f"[ckpt] Saved plateau checkpoint: {plateau_path}", flush=True)
 
             print(
@@ -671,10 +1198,71 @@ def _run_finetune(cfg: FinetuneConfig, rank: int = 0, local_rank: int = 0, world
 
         if cfg.save_checkpoint:
             ckpt_path = os.path.join(cfg.results_dir, "model_finetuned.pt")
-            torch.save(raw_model.state_dict(), ckpt_path)
+            torch.save(_sd_for_save(raw_model, cfg), ckpt_path)
             print(f"Saved checkpoint: {ckpt_path}")
 
+        if _move0 is not None:
+            try:
+                _write_movement(raw_model, _move0, cfg.results_dir)
+            except Exception as e:   # never lose a finished run to the diagnostic
+                print(f"[movement] FAILED: {e!r}")
+
         print("Done.")
+
+
+def _sd_for_save(raw_model, cfg):
+    """AUDIT N.92: adapter-only checkpoints for LoRA runs (lora_save_adapters_only); full state dict otherwise."""
+    sd = raw_model.state_dict()
+    if getattr(cfg, "lora_save_adapters_only", False):
+        sd = {k: v for k, v in sd.items() if ".lora_" in k}
+        if not sd:
+            raise RuntimeError("lora_save_adapters_only: no .lora_ tensors in the state dict")
+    return sd
+
+
+def _movement_class(name):
+    if ".factors." in name: return "t8_factor"
+    if name.endswith(".comp.weight"): return "locked_C"
+    if name.endswith(".linear.weight") and ("out_filter_dense" in name or "out_proj" in name):
+        return "locked_W"
+    if ("out_filter_dense" in name or "inner_mha_cls.out_proj" in name) and name.endswith("weight"):
+        return "target_outproj"   # the same 32 matrices, unlocked
+    if "embedding" in name: return "embedding"
+    if set(name.split(".")) & {"poles", "residues", "log_poles", "h"}: return "filter_poles_residues"
+    return "other"
+
+
+@torch.no_grad()
+def _write_movement(raw_model, init, results_dir):
+    """Fraction of entries that changed since step 0, per parameter class: exact as
+    stored, and after rounding both to bf16 (what a bf16 matmul sees)."""
+    import json
+    agg = {}
+    for n, p in raw_model.named_parameters():
+        if n not in init: continue
+        a = init[n].to(p.device); b = p.detach()
+        if a.shape != b.shape: continue
+        a = a.to(b.dtype)
+        ch = (a != b); chb = (a.to(torch.bfloat16) != b.to(torch.bfloat16))
+        rel = ((b - a).abs() / a.abs().clamp_min(1e-30)).float().flatten()
+        c = agg.setdefault(_movement_class(n), {"n": 0, "changed": 0, "changed_bf16view": 0,
+                                               "tensors": 0, "dtypes": set(), "_med": []})
+        c["n"] += b.numel(); c["changed"] += int(ch.sum()); c["changed_bf16view"] += int(chb.sum())
+        c["tensors"] += 1; c["dtypes"].add(str(b.dtype).replace("torch.", ""))
+        c["_med"].append(float(rel[torch.randint(rel.numel(), (min(rel.numel(), 200000),),
+                                                device=rel.device)].median()))
+    out = {"peak_mem_gb": torch.cuda.max_memory_allocated() / 2**30, "classes": {}}
+    for k, c in agg.items():
+        out["classes"][k] = {"entries": c["n"], "tensors": c["tensors"],
+                            "dtypes": sorted(c["dtypes"]),
+                            "frac_changed": c["changed"] / max(c["n"], 1),
+                            "frac_changed_bf16view": c["changed_bf16view"] / max(c["n"], 1),
+                            "median_rel_change_of_tensor_medians": sorted(c["_med"])[len(c["_med"]) // 2]}
+    path = os.path.join(results_dir, "movement.json")
+    with open(path, "w") as f: json.dump(out, f, indent=1)
+    print(f"[movement] peak {out['peak_mem_gb']:.1f} GiB; " + "; ".join(
+        f"{k}: {v['frac_changed']:.1%} changed ({v['frac_changed_bf16view']:.1%} bf16-view)"
+        for k, v in out["classes"].items()) + f" -> {path}")
 
 
 def _save_summary(cfg, total, trainable, targeted, target_names, history,

@@ -1,4 +1,4 @@
-<!-- Verbatim copy of AUDIT N.43 (paper/ is local-only per .gitignore). Committed before any run of these arms. -->
+<!-- Verbatim copy of audit-log entry N.43. Committed before any run of these arms. -->
 
 ### N.43 PRE-REGISTRATION: no-clip arms, amending Phase 1 (2026-11-04 14:38)
 

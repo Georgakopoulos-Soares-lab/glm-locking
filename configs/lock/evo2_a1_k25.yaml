@@ -1,0 +1,15 @@
+# Lock configuration "evo2_a1_k25" (scripts/lock_specdef.py; see README, "Locks").
+run_name: lock_evo2_a1_k25
+model_family: evo2
+model_name: evo2_7b_base
+alpha: 1.0
+top_k: 25
+target_blocks: 32
+num_target_layers: 32
+comp_side: auto
+store_dtype: float32
+seed: 42
+target_layer_patterns:
+  - out_filter_dense
+  - inner_mha_cls.out_proj
+results_dir: results/lock_evo2_a1_k25

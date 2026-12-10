@@ -1,58 +1,22 @@
-# Data & large files
-*.fasta
-*.fna
-*.fa
-*.fa.gz
-*.fna.gz
-.env
-
-# Results, checkpoints, embeddings
-results
+# Generated data (rebuilt by scripts/data/*; manifests are tracked)
+data/*
+!data/manifests/
+!data/README.md
+# Run outputs, checkpoints and logs (never tracked)
 results/
 checkpoints/
-*.pt
-*.pth
-*.npz
-*.parquet
-
-# Experiment logs
 logs/
-*.log
-slurm-*.out
-
-# Paper draft (keep locally, not in remote)
-paper/
-
-# Archive (legacy scripts preserved locally)
-archive/
-
-# Figures (generated outputs)
-figures/
-
-# HVUE parquet data (downloaded separately)
-data/hvue/
-
-# Collapse-diag scratch configs
-configs/collapse_diag/
-
-# Python
+*.pt
+*.safetensors
+*.npz
+# Python / editor
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 *.egg-info/
-.eggs/
-dist/
-build/
-
-# Jupyter
+.venv*/
+venvs/
 .ipynb_checkpoints/
-
-# OS
 .DS_Store
-Thumbs.db
 
-# IDE
-.vscode/
-.idea/
-
-experiments/
+# written by the Evo-2 loader (vortex) into the working directory
+activations_debug.log

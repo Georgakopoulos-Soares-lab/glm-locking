@@ -1,0 +1,911 @@
+split	order	accession	length	sha256	description
+train	0	NC_077028.1	120899	aadb28c19a751686fb60ebb7106ca1895145652b8792168bafb8559b9c64445d	Psittacid herpesvirus 5 isolate 16-4047, complete genome
+train	1	NC_076966.1	141537	3a4023026682630ae42aae9689ec43499fd6e55295e587a5337b1e0d9cefb6b6	Cacatuid alphaherpesvirus 2 isolate CaHV2/Melbourne/2015, complete genome
+train	2	NC_076965.1	144008	cfa06fd871de391f6b9211bc110571ba6c24b0e227ee11230b31796b52ed13c5	Pteropus lylei-associated alphaherpesvirus DNA, complete genome
+train	3	NC_076964.1	147609	ae5560adfcfe714dbac0955586eeff86ad1058741f2f6646a3f50e03a934bbbc	Equid herpesvirus 6 strain AsHV/Bari/2011/740, complete genome
+train	4	NC_076509.1	134617	28d9a9fd88c30b5e32325d5e36ea49711d7609498c458fe5510fbb8f233c8fd8	Caprine alphaherpesvirus 1 strain JSHA1405, complete genome
+train	5	NC_076165.1	157321	156ebb5001363e2f0b959d948ff286b18eed99586fb9087ff40abba862af0af3	Macacine alphaherpesvirus 1 isolate KQ, complete genome
+train	6	NC_076164.1	157447	a1f04549be723bd7ece0baf5b16c5eae79c1e1146c0f4bc45cf6170e413ceb07	Macacine alphaherpesvirus 1 isolate 8100812, complete genome
+train	7	NC_076129.1	222870	e3695517959f562fe334ec50e9c3bed96d462b3186f3630858aff3ec6ad094ad	Bat betaherpesvirus B7D8, complete genome
+train	8	NC_075702.1	165994	6cca8164a4752f19eb4dd0024b16151cdf2d408fdb92f8f5cb66f0f180ca93a9	Gallid herpesvirus 3 strain SB-1, complete genome
+train	9	NC_075689.1	140377	be6252b58bcdbb7e10af8c8a2c930955d056381c6bb49ff3bd4d27053e1460e3	Suid herpesvirus 1 strain Kaplan, complete genome
+train	10	NC_075687.1	160649	2da0f96eb76b5c5d08995029d8b075280a9f69f1dcaf9093b85b3fd1cd370705	Anatid herpesvirus 1 strain 2085, complete genome
+train	11	NC_075683.1	152975	29e69dacf5d87c1d37daa4e8a84cc3ed1ece66353257d7ed8ff94523b6a5781a	Gallid herpesvirus 1 strain SA2, complete genome
+train	12	NC_075566.1	149600	80e47ff2472ec525a45866a0016b54f64fd5c896b9be7a2bb037f32fe5d70eb4	Equid alphaherpesvirus 8 strain EHV-8/IR/2003/19, complete genome
+train	13	NC_075564.1	138199	4eacba83c352c71a2dcfde0efdf3e4714d0e33d0d24a3ff91f10342ef93963bd	Cervid alphaherpesvirus 1 strain Anlier, complete genome
+train	14	NC_075563.1	142633	0f36fe7cd4f3564f324975e5c75f4b2e3a4faff6d2fce92e3a2735adfb5b86f1	Cervid alphaherpesvirus 2 strain Norway, complete genome
+train	15	NC_055235.1	170275	05ed207dc8e0ebe74a67e9a2eba475756d34362c69d32d0297db814396f8caa4	Papiine betaherpesvirus 3, complete genome, *** SEQUENCING IN PROGRESS ***, 22 unordered pieces
+train	16	NC_055233.1	120108	39d771508a11c0e98f5660855abbb76c111720d08c6130e2d339c9b6ba5574f9	Wood mouse herpesvirus strain WM8, complete genome
+train	17	NC_055166.1	144144	9dfaf8f6e77d3f9a5387d10f93703cf10c0f4916d1a1295ba23740129d99ef3f	Beluga whale alphaherpesvirus 1 strain LN3131-1, complete genome
+train	18	NC_055142.1	154158	2f91081cbea3d81b656fa91cf488ae6f7d8b7658482af72cc4b816f8eeee49a6	Lymphocryptovirus Macaca/pfe-lcl-E3, complete genome
+train	19	NC_055135.1	127320	7225633146d98471f252bd0d69d820053f61eb3f24fdb4e11894f78e1d326f91	Retroperitoneal fibromatosis-associated herpesvirus isolate RFHVMnM78114, complete genome
+train	20	NC_016154.1	218041	50f022908312ee6bb9a2202b50d0e6fde2ecdffd322c00b721e8091b9f398269	Cynomolgus macaque cytomegalovirus strain Ottawa, complete genome
+train	21	NC_028379.1	205896	61fdaf9f60ffc849aa8b2d4e203689ab64e4ca14d3a5b5ce091dff375861eb19	Elephant endotheliotropic herpesvirus 4 isolate North American NAP69, complete genome
+train	22	NC_040615.1	166748	3d660a3ef2536efced09f6f7948aa702dfd2f74f9eeb847cd3223ed9cad26ae8	Eptesicus fuscus gammaherpesvirus, complete genome
+train	23	NC_043054.1	137452	51a48f1ef7168e5bd9af7a811707f5af03aa620767b22104790780a282370993	Bubaline alphaherpesvirus 1 strain b6, complete genome
+train	24	NC_013590.2	135797	12797f95c73bac6eec24cced982bbe5afb8399f3a31b769ce496fd630bce7cf7	Felid herpesvirus 1 strain C-27, complete genome
+train	25	NC_034446.1	147346	8b7af90d2de143a93d5178b30a3c30eb9ba205e31ae3163b78339d778ffffc47	Ateline alphaherpesvirus 1 isolate Lennette, complete genome
+train	26	NC_034266.1	204237	597e5617d7e7f7e588e35bb72f0bbaa57e189067857a9e0038fb771ce45affbc	Columbid alphaherpesvirus 1 strain HLJ, complete genome
+train	27	NC_033464.1	164540	6796d822ebfc67f3b27e1a6197c764b2e47592df2d8bd16510869df03ab902c7	Sphenicid alphaherpesvirus 1 isolate lib01004 genome assembly, complete genome: monopartite
+train	28	NC_033176.1	224064	ae5341141d2337296e8a380a64e5e9635b6ec654a8602c31d2a7d5f0f48915b3	Cynomolgus cytomegalovirus isolate 31908, complete genome
+train	29	NC_030117.1	125171	34bce6351d97ca02de77e4ce7693b47cdf74edab60f4607161da863a915a12c9	Canid herpesvirus 1 strain 0194, complete genome
+train	30	NC_029311.1	124049	b443d31159a36de6f8588ebf31e364dc14ccc8cda8e7692e13475d223e0fb158	Leporid herpesvirus 4 isolate LHV4012612, complete genome
+train	31	NC_028099.1	122522	c60e7650d7d0219851f3e1e4fad4b04edc100834566d28ac98b4fb58bf6ecb61	Felis catus gammaherpesvirus 1 isolate 31286, complete genome
+train	32	NC_027016.1	226084	a6f096173c26ca04e4c5c5eb4ad0025e124f37fbf28e3ce4966bbd298307f01b	Papio ursinus cytomegalovirus isolate OCOM4-52, complete genome
+train	33	NC_001650.2	184439	963f3bd6d2e8205a79e1e5382b86913bf44e4228bff3e3f800de8d8ca7accaaa	Equid herpesvirus 2 strain 86/67, complete genome
+train	34	NC_026421.1	182380	9625fdc325b59db557750158385071427e9e06650242763e7a6b242b24fdeb30	Equid herpesvirus 5 strain 2-141/67, complete genome
+train	35	NC_024771.1	151601	42d3e755292528ca2d0650c144ce9eae9b106f35358fe998626da7f3fb2253ba	Equid herpesvirus 3 strain AR/2007/C3A, complete genome
+train	36	NC_024696.1	180800	753839bfb3d44ddeed3292b3183d4fc71108a0cf5299a23f4ff57bd3b797a052	Elephant endotheliotropic herpesvirus 5 strain Vijay, complete genome
+train	37	NC_020474.2	180421	9a3f1370f96fc769a4bebb97f18208e2b054a15c06637e23048c7c79573969f1	Elephantid herpesvirus 1, complete genome
+train	38	NC_020231.1	233501	2368090daf9a3f2a6ee0a476711797e7e8378d324b3a4696441e5e523a8115b6	Caviid herpesvirus 2 strain 21222, complete genome
+train	39	NC_017826.1	149332	7f03cbc1cb3b3dbd3ee1b377ce0ca1597fb46b4f5ec7d39e823a359d5c92df14	Equid herpesvirus 8, complete genome
+train	40	NC_012783.2	226205	6a2a33aabe74e23291744f2c7b8205d342deed79d7b3efd75f1143bb5f1cf6e3	Cercopithecine herpesvirus 5 strain 2715, complete genome
+train	41	NC_015049.1	124335	b463418779df05a76ec3b9b7c98cb6fdae619d85277fb40202dceba805ebc014	Rodent herpesvirus Peru, complete genome
+train	42	NC_013036.1	158091	b0bf71ebdd2fc106359793867ba154c02ad1eb82545c24146b338597de6ee797	Anatid herpesvirus 1, complete genome
+train	43	NC_011644.1	148371	70896cdbe1e54324aee07f023627b12352efe33418c389764b7722de73b7f78e	Equid herpesvirus 9, complete genome
+train	44	NC_002686.2	124784	13977fc50c8619a5c271a29913bfd0e377c5a17c23cd0ff5e5ed61ff329536c8	Cercopithecine herpesvirus 9, complete genome
+train	45	NC_002229.3	177874	1a4a902e06771b35c054e22a808db92fe626e0af34ecced4fb51b00a475c41bb	Gallid herpesvirus 2, complete genome
+train	46	NC_007653.1	156487	4f49ca99c5521e352ef62ed1cb12dfc93546d05016e1babd72dfbec887cf9da2	Papiine herpesvirus 2, complete genome
+train	47	NC_007646.1	135135	6353d6645e34dae389146d73e84ac649f98859aa458797250fe509a27ba82618	Ovine herpesvirus 2 strain BJ1035, complete genome
+train	48	NC_006623.1	148687	6490919cccbe1d8351d9ae2b212eafbcbef7a6e6a2731ec5620f6167ec6f5444	Gallid herpesvirus 1, complete genome
+train	49	NC_006560.1	150715	73d76b2df83378bbb9df56d4be103942bfd85492df8b224651308334d283b38a	Cercopithecine herpesvirus 2, complete genome
+train	50	NC_006151.1	143461	5213493f0c2b7915304cb2428bfb660d04133a511085f5bf0de8db31126e4da5	Suid herpesvirus 1, complete genome
+train	51	NC_006150.1	221454	cc580d6abdda7f58b453c1769fa75dcd32070a362fdbb85c185d38eeef20bb96	Macacine herpesvirus 3, complete genome
+train	52	NC_006146.1	171096	ba31effa5244cdd425e95b487297d67cdef07d93660e64de38aad0ed3c11ec74	Macacine herpesvirus 4, complete genome
+train	53	NC_001491.2	150224	02fde2ab92c807430798f71659ec33c4ed69b0a81dda1f00180e0b035454d575	Equid herpesvirus 1, complete genome
+train	54	NC_005264.1	163025	b74a5c10c61095439bc871584cbd524cda9b53cfa42b3f32d84b4969400e35ed	Psittacid herpesvirus 1, complete genome
+train	55	NC_004812.1	156789	430a31433e8bd80d875168ab56d1a3bb11e11d6f22873cefb9c0ef52522c47bd	Macacine herpesvirus 1, complete genome
+train	56	NC_002512.2	230138	38de565ae6f63f5acb7e304a6b9b70a5c0edebc30b5d16910634b983f6f84890	Rat cytomegalovirus Maastricht, complete genome
+train	57	NC_003521.1	241087	7a1db317601bd84874bc6495353e2ec18776c2716f9832b9a730e1f849ce9acc	Panine herpesvirus 2 strain Heberling, complete genome
+train	58	NC_002794.1	195859	dd2fa05dd194e412d42a8bcae4b7ed66a1ca0cef6b14bfb94284577f8ac2d8e1	Tupaiid herpesvirus 1, complete genome
+train	59	NC_002577.1	164270	b2de4d6804d2828058a469b082a603d42512710fbd71dfb4611170db4bbe344f	Gallid herpesvirus 3, complete genome
+train	60	NC_001987.1	108409	b12c2fe623e323531775b7da86f945c4948453364a773b54e96e8a333ebb837e	Ateline herpesvirus 3 complete genome
+train	61	NC_076102.1	252940	ee8042e2d0f1f838e019979cfe9d9efd7dc72b657061c4c4a1b279c94ec1bcb3	Diachasmimorpha longicaudata entomopoxvirus, complete genome
+train	62	NC_003310.1	196858	7b580d5d303276a2f5a378b8e8d6baccf860b6e3841213df4978baa23a1640c6	Monkeypox virus, complete genome
+train	63	NC_055230.1	221923	99f1bfbb21db2e3f0266a7294033544f7828abefa498fe226f2ab820d3042f2d	Akhmeta virus isolate Akhmeta_2013-88, complete genome
+train	64	NC_055229.1	167359	2a72f62f2a823cbb2a671b346a775f13cb1653db05937d4ab6d776b6ff5ea91e	Eastern grey kangaroopox virus strain Sunshine Coast, complete genome
+train	65	NC_036582.1	293123	eef96e19d7879f338a5557ae95dd8af1b56f53d254fa13504070af29fe94707e	Flamingopox virus FGPVKD09, complete genome
+train	66	NC_035469.1	200223	1259ab8520ca6b4d7c9e51dde7c7558387900d9d451d493c7c7c78ae51e55c22	NY_014 poxvirus strain 2013, complete genome
+train	67	NC_066642.1	212633	913e799488a898bffca9431a8a9ee6c35cf362f873cdf07addac85f23e68d3f2	Horsepox virus, complete genome
+train	68	NC_055228.1	170141	424ebd7cc95f725958afc5797efebb0011c22175c70c31730d05d36f36270032	Western grey kangaroopox virus strain Western Australia, complete genome
+train	69	NC_031038.1	222832	033c700cfcee8a39ffbe291b31acc8209b3bbc1a9d3165b915875c19a373bc23	Skunkpox virus strain WA, complete genome
+train	70	NC_024446.1	306862	0e889e4981cdfaf4efbb5ab45619a8b77bfdfda31533202fa89c5b2789d38785	Penguinpox virus isolate PSan92, complete genome
+train	71	NC_021249.1	282895	0bef209dc8456bf6fb33dd7a942e92c14020abed34ec87786df574ad639bbfbb	Choristoneura rosaceana entomopoxvirus 'L', complete genome
+train	72	NC_016924.1	185139	24ce69a2d0a5c8308e7133300198a12ade569a63727c74e6af01dfacf100c23d	Cotia virus SPAn232, complete genome
+train	73	NC_015960.1	175699	d32e8bb3a96391406bc5fce4db7b55552da1c0242b7bfa093690e11cd1d8492c	Yoka poxvirus, complete genome
+train	74	NC_008030.1	190054	fcf88a21f0fcef4a25f04d720f029ef06efe929e53992c9e087a7d5e4291b70a	Nile crocodilepox virus, complete genome
+train	75	NC_006966.1	166259	022f00e5a7f04b29dd020b92e18d61d2da93033bf4384a8f0826f337e5aafaad	Deerpox virus W-848-83, complete genome
+train	76	NC_003027.1	150773	bf17d335395650dd76812a707d918f84f25d830a675d162b61115c1f20e4407d	Lumpy skin disease virus NI-2490, complete genome
+train	77	NC_002642.1	144575	8509f15ca07708b6356d8cf792998679a7762fadc73b79ca4aaa3a6897c0b4ed	Yaba-like disease virus, complete genome
+train	78	NC_031033.1	217124	fc89cae9240880131fa0eb89cac37e66fe03deadc759fccee3579044e0d706ed	Volepox virus strain CA, complete genome
+train	79	NC_024447.1	282356	3dae8ff3316e87fe51a3764efdd1c291a1e62f50c8f83e15ba3d68c1dfde4fde	Pigeonpox virus isolate FeP2, complete genome
+train	80	NC_023426.1	245717	f8d7cf9116ad7aee6b756a0f1928cba6491ffab5309ebee0b65c8c6724e0c304	Anomala cuprea entomopoxvirus DNA, complete genome, strain: CV6M
+train	81	NC_021248.1	307691	35bddab6f32ee8238a77afb49beb0d960f58a8ad32770d0bcf64966538e5d310	Choristoneura biennis entomopoxvirus 'L', complete genome
+train	82	NC_008291.1	198050	004c9570a34a9e1e89142aad1233d2af6ad6ad66320a5e605e1676ef55cd3e23	Taterapox virus, complete genome
+train	83	NC_005336.1	139962	8db9b93c07dc39826604d9dbc30af6b6409b53a7d5fa831226161a30108137dc	Orf virus, complete genome
+train	84	NC_005309.1	359853	f535b8bf9f5e7457d19ede5a12b2f093f04da26695c0cd90707931feeade7011	Canarypox virus, complete genome
+train	85	NC_005179.1	134721	15354734f72a0b8c70c71d3339b0647865c2ab24de11a3bb431912a60e5cb6e9	Yaba monkey tumor virus, complete genome
+train	86	NC_004002.1	149955	84228f7ab27a621b7998260e67833200038ff07fd0c4f1b758cb6826ae3657b4	Sheeppox virus 17077-99, complete genome
+train	87	NC_003389.1	146454	d4911ecca9f8429a460dbdca4d460aa63b93cf39fecaf59f45f40a6777249fd0	Swinepox virus, complete genome
+train	88	NC_001132.2	161773	bbea5fce6b1b5a8f9e000509fc8a130c263e9e735c0113e84fa2d0a0d8f741b7	Myxoma virus, complete genome
+train	89	NC_002520.1	232392	ed1720f464dbc7b37d2767b3653ac1e030a0bac4ac5ed3e12ebd3d5d3e9bdb7e	Amsacta moorei entomopoxvirus 'L', complete genome
+train	90	NC_002188.1	288539	33b8f60f555f55fedc1f98a71b3cd9f68d10dffd1916982d7826f72785d6cb5d	Fowlpox virus, complete genome
+train	91	NC_001266.1	159857	e2a732ff16c0e8bf2763ef146e402bc498ed4253b9ca1e5371e7fbee2ec4abc2	Rabbit fibroma virus, complete genome
+train	92	NC_001993.1	236120	d8fbc4c38c7ee7c11be5db19def885a9ed3c24c06a1fb3bc5cf9acf81ec8b93a	Melanoplus sanguinipes entomopoxvirus, complete genome
+train	93	NC_001731.1	190289	7be0be1f1c8a0beb674e159c6f94652e2b9b7542004e75fff9dcd560dd27367e	Molluscum contagiosum virus subtype 1, complete genome
+train	94	NC_035797.1	142974	b2fa25d1f2217ec9b09b60de8a12bd02aa9ca7cc01370174bf48268fd83ac40c	Squirrelpox virus Berlin_2015, complete genome
+train	95	NC_063383.1	197209	922be474229c7de4e16983a337ec8e80e45e50efa102463eacf04d16f04cec03	Monkeypox virus, complete genome
+train	96	NC_028238.1	188534	de86d67ef45362a14ec2a5c3f16d039c9d57ff20c17f35ad30b0dcce646a655a	Turkeypox virus strain TKPV-HU1124/2011, complete genome
+train	97	NC_022563.1	148803	9e7af84740a7bf9216654e1168e499125ebb779af8b90d78f851a86102543712	Squirrel poxvirus strain Red squirrel UK complete genome
+train	98	NC_013804.1	145289	2874fad16a802e2776dae2b125133c4cb7dec46028ce8be1e34e7330889e2a18	Pseudocowpox virus, complete genome
+train	99	NC_006998.1	194711	a5f5a1b86b58b6aa75c0b2424f4871cea060e6b6c46ee8846eccbd2d65ce369a	Vaccinia virus, complete genome
+train	100	NC_076486.1	35275	2666e10ae54a81784f6186fbc183dbca0ebaa520a1c3f16dcae29ee11e4b792c	Bearded dragon adenovirus 1 strain BD5H2, complete genome
+train	101	NC_076398.1	27163	7a268e8c0d58e68f539b35c6ebc5287dde1d9013e4ee4593ead2e50a6df6897f	Siadenovirus IDL19-3602, complete genome
+train	102	NC_076340.1	27209	2f653317f5d158c3579acb07732b0e65462caf0d0def0c745b5e9eb6d5d0d0f7	MAG: Corella adenovirus 1 isolate CorAdV1/Melbourne/2015, complete genome
+train	103	NC_075973.1	37031	745a1aa6b697974a97d96c278eef0e2402430a6cb5b897bd16505c0dbcc88204	Guinea pig adenovirus strain AUS96, complete genome
+train	104	NC_075488.1	45810	0e754430cee9ec370cf727a6a4fcacdd405596a62dd5f58c905526a1d971cbf5	Fowl adenovirus C complete genome, isolate KR5
+train	105	NC_075454.1	29342	54dddb8a0543ea71afda83e1b65a3517fa1d6f2dc27a7dd6af270beb8bc013ab	UNVERIFIED: Rousettus aegyptiacus adenovirus isolate 3085, complete genome
+train	106	NC_075453.1	30134	7e5b018c1a5e136f70017963f5c5df613f87362ea51abe3b8e089a63b9c33496	Eidolon helvum adenovirus DNA, complete genome, isolate: 06-106
+train	107	NC_075452.1	38694	0fc1933b680a00d7dc3a4bbc3b977557156b04cdafba7f7f6c78c7ce9aeb95c9	Psittacine adenovirus 1 isolate 18VIR149_ITA_2018, complete genome
+train	108	NC_075450.1	31218	d9c7dc8838a53b7849f9d3784e71220879621bc4f786cffaa43c772f63d4fb44	Bat mastadenovirus Vs9 DNA, complete genome
+train	109	NC_075448.1	48395	1bc7603299e5ed8f5fe6d8a018ea38e23348a8ff0c1dfedd4cbcbfc75e1ce2e3	White sturgeon adenovirus 1 isolate WSAdV1/1996, complete genome
+train	110	NC_035072.1	29812	e4b013cf3d8ab43557f27462c27cd67037798be681018fe12e645527472f6eb2	Bat mastadenovirus WIV18, complete genome
+train	111	NC_034626.1	29923	3c8c171fcf31d6a5a23781b93da938476dd4dc2e3e720ad9ed611fd8f66dc4cf	Bat mastadenovirus WIV17, complete genome
+train	112	NC_038332.1	43810	4079f0efb81a3e9604ff457819319a6e3291b4dbf328b0ac14591f6c8092e847	Fowl adenovirus 6 strain CR119, complete genome
+train	113	NC_024486.1	43734	8179d75f3f0bbd1660435be5d2143cabbcbb82ca945b8f1e0989313fb66e9182	Duck adenovirus 2 strain GR, complete genome
+train	114	NC_021221.1	45781	18d0ffbc19cf360e6e1c29ab5270a561963d05fd348b3947eace6c5af9e57087	Fowl adenovirus 5 strain 340, complete genome
+train	115	NC_017979.1	43376	902ffe84e7fb985cda5c5a8e6fdb9fdebbb40b15d03d878f37cb5c9f55b9268c	Goose adenovirus 4, complete genome
+train	116	NC_015323.1	45667	e56e474fdded9c32053bd655d354d503ed4fd86105121ebee0ce271ff46c5235	Fowl adenovirus C, complete genome
+train	117	NC_014969.1	44055	b6bef18829a3cf918ca3e700f4dd66c4608cc2fbccec2ac8368278e343d4e156	Fowl adenovirus E, complete genome
+train	118	NC_004037.2	29576	532d86024805951cafc7863329aff4b84e16070632fb0e832ed820467c5b6c5b	Ovine adenovirus 7, complete genome
+train	119	NC_000899.1	45063	0d600bb97d628c29edbe14ab3c40b8726943bd33d8955d3571530504e934abf4	Fowl adenovirus D, complete genome
+train	120	NC_001720.1	43804	f2f9f3f1381383f1057671ea98ed23e0528037f43b4bf1708355598cf38a86e6	Fowl adenovirus A, complete genome
+train	121	NC_016895.2	31806	a297cd545ec7732b95768e5bd576582c9f5f2e294d9b058c514da3b6394c9c76	Bat adenovirus 3 strain TJM, complete genome
+train	122	NC_021168.1	34391	1930d8bd8026812825bf38657be03e8acba47b063105214099054d0fc993ade6	Baboon adenovirus 3 isolate BaAdV-2, complete genome
+train	123	NC_030116.1	24662	cadcb01456b386efe7b42e25acf95077ca2e8517f8c4f9aff544b06d048b4cf5	Chinstrap penguin adenovirus 2 isolate CSPAdV_2, complete genome
+train	124	NC_055526.1	36206	43578f6f5627eb7c10e8ba0dd78e80cbd16376303f116e3d38206e85a720439a	Ovine adenovirus 8 strain 7508, complete genome
+train	125	NC_044936.1	33501	5cf8046181f1338df0141b70656b7ed3dbcb2166c9cd6a35e586344cda4361e6	Tree shrew adenovirus 1, complete genome
+train	126	NC_040811.1	27952	79ccdf4aebb49c9f0cc1a04488a9e6e5bd09c2e22250158bb63473268810a5f4	Polar bear mastadenovirus 1 isolate BK35, complete genome
+train	127	NC_039032.1	40930	7ad89b4fe7787814dffa008008ecac31b11fab12a67e083347db8c9617d2a216	Psittacine aviadenovirus B isolate CS15-4016, complete genome
+train	128	NC_034834.1	33945	9606c365b1330e692200f52bd50fdb9fa74ef28bea127c2da7cfd2011b208aed	Deer mastadenovirus B isolate 1319, complete genome
+train	129	NC_034382.1	35555	cc1a4abd78ff6930694c563ae811c25eec92fece32ad75bf0708ffc8f52a96b8	Cynomolgus adenovirus 1 isolate UK/UK-1/2004, complete genome
+train	130	NC_031948.1	31481	d4d61083a454b5806d0ace123c55514e95b750acdc5224d2d6597ace19f15b73	Bat mastadenovirus G isolate 250-A, complete genome
+train	131	NC_031503.1	41981	f267458d6b1ad6891481f238b6e768c798bfb3037d3594c71ffc3a46bdb98cff	Pigeon adenovirus 2 isolate YPDS-Y-V1.A19.11-2013, complete genome
+train	132	NC_030874.1	29162	4aa3f9d7e0e9db559b61fec98b2ecbd480c0947d336455da07cff4008d2ecbaf	Bat mastadenovirus WIV13, complete genome
+train	133	NC_030860.1	29581	fdcbee995c69ab2a131280d7c81f2ad2a9ce2321815b3b8214a5fc367414e691	Bat mastadenovirus WIV12, complete genome
+train	134	NC_029902.1	38073	2f519525356e221a6a31037eb904e147c1da2a9b2c7b8a89cc416b34b297ae03	Bat mastadenovirus WIV11, complete genome
+train	135	NC_029899.1	37556	36ca137e0ae7da178557ac87711fcbfc49947e23e7f053078cb298b1ec6d76db	Bat mastadenovirus WIV10, complete genome
+train	136	NC_029898.1	37545	f0af4eb21e9990c03f8b75aa9d9c87abf1245af4813564d43da5eea0bc481e40	Bat mastadenovirus WIV9, complete genome
+train	137	NC_027708.1	31848	f699eaf194551cdfa32a319af0d47671f68edac5f390e6e27c2b1b0c4e83f31f	Skunk adenovirus PB1, complete genome
+train	138	NC_025962.1	31735	68090ef5e273413a66ee08f0954683e3044a1c6b48ac957b426f0617ceafbc96	Psittacine adenovirus 3 isolate HKU/Parrot19, complete genome
+train	139	NC_024474.1	45480	34d9c56e883049ad7fdd2b61027d015b17e488fb2aaca07059aa8873e09fc81d	Pigeon adenovirus 1 complete genome, strain IDA4
+train	140	NC_024150.1	31709	ef53fe65aa874407fb3153cb7467e355824b108f11bd7ce5c473ad80078e9ce5	California sea lion adenovirus 1 strain Zc11-030, complete genome
+train	141	NC_020487.1	36838	6a34612dd42ba7e3d23e31bf85e6da5a5dae17b911d1962dcc7a495dfac76627	Titi monkey adenovirus ECC-2011, complete genome
+train	142	NC_016437.1	26340	11bf88d363f4c99ffb5de9a8d69e44e98ff50a63eb9602069b93415d2dfcad8b	South polar skua adenovirus-1, complete genome
+train	143	NC_015932.1	31616	7df30fde75ac1a8dc28e57e2907438fcf1fa2976bec20db7c125361db0163a19	Bat adenovirus 2, complete genome
+train	144	NC_009989.1	27751	cad373f35bd834c65685297eb10122cf32d4f923bc83479c986d407047275111	Snake adenovirus, complete genome
+train	145	NC_001958.1	26263	42c22653ff9b4b816d28b3beceb4f0acecd3cedb5df0a8218f9b132bfc386cb7	Hemorrhagic enteritis virus, complete genome
+train	146	NC_001813.1	33213	a4dad5b7bf1f7c4d01e51e604b774aecfcfac5bff19f50c4a0ce885450a69294	Duck adenovirus A, complete genome
+train	147	NC_035207.1	35030	747c9e8a873840152fd11f1b43fbfe35ea0e486dc0cedef8c9488a3ce3e668e5	Red squirrel adenovirus 1 strain DE/2013/Sciurus vulgaris/2013Pa405-00252, complete genome
+train	148	AC_000190.1	33501	5cf8046181f1338df0141b70656b7ed3dbcb2166c9cd6a35e586344cda4361e6	Tree shrew adenovirus 1, complete genome
+train	149	AC_000014.1	43804	f2f9f3f1381383f1057671ea98ed23e0528037f43b4bf1708355598cf38a86e6	Fowl adenovirus A, complete genome
+train	150	AC_000013.1	45063	0d600bb97d628c29edbe14ab3c40b8726943bd33d8955d3571530504e934abf4	Fowl adenovirus D, complete genome
+train	151	NC_075434.1	12965	d77922b07788a3b1728793307670497e7ba8b8c1bf9a9fabca789976ad5793ce	Simiispumavirus macfas proviral DNA, complete genome, isolate: Cy5061
+train	152	NC_001364.1	13246	0f106c7a49d6a183b1b5e3ca82a552765e5591313f6226752a71fa43931c8752	Western chimpanzee simian foamy virus, complete genome
+train	153	NC_039023.1	12118	ce4fc5bb83e5bbf468ef783273032c0c15c26b935b20a3e9167a46a59caf15c8	Brown greater galago prosimian foamy virus, complete genome
+train	154	NC_000858.1	9028	bdcd6e1961a070f99a2229bfc2030266456b7933c0810d9871d428b5ecda5ec0	Primate T-lymphotropic virus 1, complete genome
+train	155	NC_043445.1	13072	86a1d9f17113726ca92f7ae46e75ed6e1f2f6c035bee9b80f66d790a93d35a2d	Guenon simian foamy virus isolate AG16, complete genome
+train	156	NC_001654.1	7732	d300e89af93a9ecb1a79bb02d91beeaa5477db439ab1629981e252bf1f962db7	Jembrana disease virus Tabanan/87 strain, complete genome
+train	157	NC_039242.1	11700	62b280e6812be45c5821a823f30249b9d8d5e2d09e40b1a0fcec12fc848a69e9	Feline foamy virus DNA, complete genome
+train	158	NC_039238.1	12983	4d89134c1971ded65976c84092c61f7eef2381252c2d1f8198c748c3534bd2c3	Rhesus macaque simian foamy virus isolate SFVmmu_K3T, complete genome
+train	159	NC_039031.1	11764	f658da4c9900e0d2bd99f051f9b88855982186fecbb9ae1c99c6c6d15307b302	Yellow-breasted capuchin simian foamy virus isolate Z17, complete genome
+train	160	NC_039030.1	11744	91df369e325d912bc8f8f86944dc9e212b24244001715e39e4c270de9f84ce3c	White-tufted-ear marmoset simian foamy virus, complete genome
+train	161	NC_039029.1	12258	2ebb060bf69698f5ea7902d1fe5ebddec634f3a0362d21e9f09e74b8a58f80dd	Western lowland gorilla simian foamy virus, complete genome
+train	162	NC_039028.1	11684	a046341e0772519b39f62ea4b959dfbe05194e7c908b1bc4a20988f2290b3a47	Squirrel monkey foamy virus isolate 1224, complete genome
+train	163	NC_039027.1	12212	3b27fbe0b16106816dd094afeb276d5cb0d0fc3146c254001fd33d3af28b4929	Spider monkey foamy virus strain ATCC VR-940, complete genome
+train	164	NC_039025.1	11954	9b4f4824f95ee1ad6d6bb58b3ff5dbc5e6e77bb4e40949eb1174f4380b5ad56a	Eastern chimpanzee simian foamy virus clone pHSRV13, complete genome
+train	165	NC_039024.1	13220	f75dbb7a4c5102c6a4e51b199920809d4ebcde03b6b778d588077333a68e57a0	Central cimpanzee simian foamy virus isolate BAD327, complete genome
+train	166	NC_039022.1	11649	068a9e1472374fe643b2f4463bddbc2db090e87c6ae54cf71b0dbe0376204995	Puma feline foamy virus isolate FFVpc-X102, complete genome
+train	167	NC_027117.1	10485	26e19cc1a9007be351abf35a24760e84259c8f52f2cf95f22f2080b3a3eb4cc5	Desmodus rotundus endogenous retrovirus isolate 824, complete genome
+train	168	NC_022517.1	8507	9d7f5f46927041357686a6d0bfea0b86fc279fe2e911689dfe56553d884c832f	Baboon endogenous virus strain M7 proviral DNA, complete genome
+train	169	NC_007815.2	8197	4155c1491bbed89eaa1aa7814044e85d2385da277b70ce96dab81175dd44b27f	PreXMRV-1 provirus, complete genome
+train	170	NC_009889.1	8406	19014f20c3a2320410e6f633643b52c20ffda7cf0c956f57e6ac19ff2e3013e3	RD114 retrovirus, complete genome
+train	171	NC_008094.1	5188	a0b8c7cef3ae48aeea3aea166bcb0370bc7431e1bc424c87fcdc1ef1e846f93c	Y73 sarcoma virus, complete genome
+train	172	NC_007654.1	10305	4a70ff6bf4c10ddc24287cf57a37cfc51d805666df99ec9dd2423dea0444d415	Atlantic salmon swim bladder sarcoma virus, complete genome
+train	173	NC_007015.1	7434	0575d56770200b187b409648fd9cf203cac8fe961e653b86d31e960212aaa3a0	Ovine enzootic nasal tumour virus, complete genome
+train	174	NC_004994.2	7448	72d4845b8567be62366a142dd9212d35d9e5bb22ac88a990d1857b9452f2b4f0	Enzootic nasal tumour virus of goats, complete genome
+train	175	NC_001940.1	8448	55bb53e1f1ffce7a9a236f090d696e2d0f8a761a607b10ab60e145fcddca8571	Feline leukemia virus, complete genome
+train	176	NC_001867.1	12708	767b9fd019d8018c98bce0bd7f022a08effb5e1bbd46dda3e56f944d54a6c305	Walleye dermal sarcoma virus, complete genome
+train	177	NC_001724.1	10688	8f2be2d0f14d5b2f86f7acc7c9c93bceb0ccc4dc9b5f2e5973274cdb68b6ae35	Snakehead retrovirus, complete genome
+train	178	NC_001618.1	3166	fce09db5a3ab22d6fb76bd71cec6368293562db8731b878bddb483151352bbb8	UR2 sarcoma virus, complete genome
+train	179	NC_001514.1	8785	b441b42cc81b31119f0f8ecaedfd277a2de45e67f7243a3d560e36811f091268	Squirrel monkey retrovirus - HLB, complete genome
+train	180	NC_001511.1	9256	1a5bd94dda68a047f96c045850cba76f2981ac232825d2b00ea32b62409c6149	Ovine lentivirus, complete genome
+train	181	NC_001503.1	8805	360223e038b6b77310a46b8d2d1724f03251af8bbf2295e1e2f10159818cd109	Mouse mammary tumor virus, complete genome
+train	182	NC_001502.1	5833	800ce163ac67b696e70008ac520423733c39ee0d1aecb6e9e41689e72eb3ee85	Moloney murine sarcoma virus, complete genome
+train	183	NC_001501.1	8332	86ef64970998b6ce7ffff42fb0cad52d76ab2ef1a04f8f802c0007c7271b5c81	Moloney murine leukemia virus, complete genome
+train	184	NC_001500.1	6296	e9dfe96851e4783857507c4a617e76a0743b29bc74b588e505e59c795424263d	Spleen focus-forming virus, complete genome
+train	185	NC_001499.1	5894	56d152ca63ec8c7e395d87bfe5945d132d1141d7dea4ed83457f1ff6d33ab8ab	Abelson murine leukemia virus, complete genome
+train	186	NC_001494.1	7462	5c74744a50d7af65a9a6714229b75b0ca9af560cd50a9ff29c3f24a74b951305	Jaagsiekte sheep retrovirus, complete genome
+train	187	NC_001482.1	9474	a9f024431ea0b7e8941ce7b96b5d1be253f9f6a3059646a9c9721324fa34e684	Feline immunodeficiency virus complete genome
+train	188	NC_001463.1	9189	51b9a767b6900d874ca46fbcb7d671f425eb1d37a542c645e029e358d5db3733	Caprine arthritis-encephalitis virus, complete genome
+train	189	NC_001407.1	9392	ef712b6a8c5248db1efc373bf240bf5e651a89051f5276d95bbbef04c2effce8	Rous sarcoma virus, complete genome
+train	190	NC_001362.1	8323	efe79da33bf4ca4aa495ef02f8ae44422ff0278c405865d42d821f818149071f	Friend murine leukemia virus FB29 complete genome
+train	191	NC_076685.1	28009	a18a872089f312541fad4e4e723ac96a0663515cab9fde2c0abf5ae5f585ada5	Alphacoronavirus sp. isolate WA3607, complete genome
+train	192	NC_076684.1	27435	b697cfc2e971df351088856990d3477c6b30847072966de0effbcf954aab36c8	Alphacoronavirus sp. isolate WA2028, complete genome
+train	193	NC_055953.1	29097	b9ef8475ca47bc19d59834d1100b99527e70d3c4e3965d15e61efa48992211ef	Bat alphacoronavirus isolate AMA_L_F, complete genome
+train	194	NC_054015.1	27636	d3c632107959356f7edd6f78f616013a70f6b39f1d13719edde8ffd721761157	Tylonycteris bat coronavirus HKU33 strain GZ151867, complete genome
+train	195	NC_054004.1	28169	17681db98f11c79056750b8b6778a9ac50c6db31210fcdf5206c5f30417efc14	Hipposideros pomona bat coronavirus CHB25 isolate CHB0025, complete genome
+train	196	NC_054003.1	28170	2322bd0cfb819a85b7b80a14a80b7fe6656564726db5f5628680ce9699793d27	Alphacoronavirus sp. isolate WA1087, complete genome
+train	197	NC_048214.1	27754	472e330258951508419926b2e4e46a7b14915ef4e24f65cf7561be86382b584d	Duck coronavirus isolate DK/GD/27/2014, complete genome
+train	198	NC_046964.1	28128	149550a79a7fef733f6a2d51d9436248f0fd4d639ae37bca13311b4434fcb600	Alphacoronavirus Bat-CoV/P.kuhlii/Italy/3398-19/2015, complete genome
+train	199	NC_032730.1	28763	9beaa80c1aab17a1c5b16b3a2bb3c37706f2a8e0d98883b60a498f1aea27f5f1	Lucheng Rn rat coronavirus isolate Lucheng-19, complete genome
+train	200	NC_030292.1	28434	66a7159b48269c34c17378f801e5c9341be8c6d3f0dca4a0e23a73441adc9657	Ferret coronavirus isolate FRCoV-NL-2010, complete genome
+train	201	NC_016992.1	26083	6fe146c7c81fd7fe046edb13fe31469e70658077b492f05872aa1bc71d223c25	Sparrow coronavirus HKU17, complete genome
+train	202	NC_016995.1	26227	5a5e0fc913606035dcfcaf8b28308a8cba3eec2649f33d8950c916d620e35b6d	Wigeon coronavirus HKU20, complete genome
+train	203	NC_016993.1	26689	ed11bf3453dbb7d017a17672bd71aceb90b0937142fbd1045b641681ca8725f3	Magpie-robin coronavirus HKU18, complete genome
+train	204	NC_014470.1	29276	0e5b358b86cfe5c5b2108323701d49538f65f11ec5d8ca861a2eb2fd321c6792	Bat coronavirus BM48-31/BGR/2008, complete genome
+train	205	NC_009657.1	28203	39569b131ef4d94c32ea7e995393ac6dd59d742f71223f1af4b42038144833af	Scotophilus bat coronavirus 512, complete genome
+train	206	NC_028752.1	27395	c9f61054bdd1a839c8a235f2e2c379145ad6a03f0a19307b154883baf7dec149	Camel alphacoronavirus isolate camel/Riyadh/Ry141/2015, complete genome
+train	207	NC_048212.1	28975	997919321fb476c59c0bbc494c4362d6e8f723c9e8c21732e42f774fcd2e1516	Bat coronavirus, complete genome
+train	208	NC_038294.1	30111	c8130b6bc7248ce1d45d87fe02f2484b50abcb1a9b25fd83f373a76ae967d2b7	Betacoronavirus England 1 isolate H123990006, complete genome
+train	209	NC_034440.1	29642	92dd732507d931624fd7ab5838f5f3d2e4959790af2196c0260f88f2467fc026	Bat coronavirus isolate PREDICT/PDF-2180, complete genome
+train	210	NC_009020.1	30482	82f6676e2058d2652a6f9c4ef04095ad96abe0f4b66d13466a7e8e9ee950bbe1	Pipistrellus bat coronavirus HKU5, complete genome
+train	211	NC_009019.1	30286	3e411f3d4e87a6f417c805ad2fd4deff2892cb38786efef14680878e15659870	Tylonycteris bat coronavirus HKU4, complete genome
+train	212	NC_004718.3	29751	d925296c200364b80ba62800cc1f7421c3541e1c36c6f4caaff98d6ca85221f7	SARS coronavirus Tor2, complete genome
+train	213	NC_026011.1	31249	78e0e14a24ef20d934128a38a97ecb2252e1c06e5fc95b71f3e2d87a137a878d	Betacoronavirus HKU24 strain HKU24-R05005I, complete genome
+train	214	NC_017083.1	31100	2ec1f804ceee1db42e290fb522a31ec8d6b918b766468e077c4c1604149d791e	Rabbit coronavirus HKU14, complete genome
+train	215	NC_046954.1	31393	90b364ccf4b200c062f07f5dce19a99e09e8cb8169aaac83d4cd185c1f72a813	Rodent coronavirus isolate RtMruf-CoV-2/JL2014, complete genome
+train	216	NC_012936.1	31250	3b2201e855ab377ac0d5f17cb0b4b708130234664331241e81d04aaff8f54704	Rat coronavirus Parker, complete genome
+train	217	NC_025217.1	31491	9aa249d82849214c2e398fff4df180923f79fe3c3a2f5c78fb8c19b62ad22886	Bat Hp-betacoronavirus/Zhejiang2013, complete genome
+train	218	NC_019843.3	30119	e76822dfb8f4489e6ddc003030be167429095c07b9e30a07c7200d5cb27bd482	Middle East respiratory syndrome-related coronavirus isolate HCoV-EMC/2012, complete genome
+train	219	NC_039207.1	30148	da9c8009db5c05e4a595d8cb1ef6ee5a513250751ec0fcc5a4df6598d396b2da	Betacoronavirus Erinaceus/VMC/DEU/2012 isolate ErinaceusCoV/2012-174/GER/2012, complete genome
+train	220	NC_048216.1	28679	7cd27b8ba644dfe3caee5f7c236c405d3706293b2354e1fb13f61c3581344858	NL63-related bat coronavirus strain BtKYNL63-9b, complete genome
+train	221	NC_048213.1	27464	2665fa21a71e976531315f1c1ff28f4c3eb86b419d6afec45d8bddbcfa43c91e	Infectious bronchitis virus isolate Ind-TN92-03, complete genome
+train	222	NC_038861.1	28586	dccbcc228d3b06efe5b56c6b7a4e683fc4e3bc9547ae1a871e55c39a8d0bc1aa	Transmissible gastroenteritis virus complete genome, genomic RNA
+train	223	NC_011547.1	26487	1e5498c66ca2579f9988a85ca1a52a066d86d302ec7c7ff0f9ff86c3d71dd581	Bulbul coronavirus HKU11-934, complete genome
+train	224	NC_034972.1	27682	2327a0b78ec6daee4604e135170090df52936398c840997e63ae118298f98fd0	Coronavirus AcCoV-JC34, complete genome
+train	225	NC_032107.1	28363	e112fe7561d76f6895cdc8644d396211964930a20544b78a07aafbb71366e59d	NL63-related bat coronavirus strain BtKYNL63-9a, complete genome
+train	226	NC_028833.1	27783	838138a5aa88943da5f39700301c9a178eea05fd4cb4a98c0ef406006a403483	BtNv-AlphaCoV/SC2013, complete genome
+train	227	NC_028824.1	26975	b2092e0b9979448a33e8f566d0582431cdb28a561e6bd7c91cb75197c83ad260	BtRf-AlphaCoV/YN2012, complete genome
+train	228	NC_028814.1	27608	b3f4b5e24ea029fec54dc2b86f5b72245b82f4bc06d7e61d41c337e43bd395eb	BtRf-AlphaCoV/HuB2013, complete genome
+train	229	NC_028806.1	28111	f5eb1cf39b066e020df2598669c9c90ecc5e5dbfd5ccee80130c84d3ebd760f1	Swine enteric coronavirus strain Italy/213306/2009, complete genome
+train	230	NC_022103.1	28035	e00a451ada6ed28829268353c7f0d3ae07eac60388db056e458f002cdc8e9c86	Bat coronavirus CDPHE15/USA/2006, complete genome
+train	231	NC_016994.1	26077	8ced016856525bb0ba30afaf5838a9f24c458d7d0459424b7e71da25d3a75490	Night-heron coronavirus HKU19, complete genome
+train	232	NC_002306.3	29355	82dc66a17bd4dc1c6c2016cf3e3b17de717f8385a890ad725aa6a5885cda3bb7	Feline infectious peritonitis virus, complete genome
+train	233	NC_011550.1	26552	c8a34cffb12c42e4c2b886dc25a8d5110e11c0bc7885787f94a577251c95266c	Munia coronavirus HKU13-3514, complete genome
+train	234	NC_011549.1	26396	b42f05394f63a5299d89b9717baea06d1db7c0f9dd476303d208ff03160a36a4	Thrush coronavirus HKU12-600, complete genome
+train	235	NC_010646.1	31686	cc51756625a70083f2264cd1ca491602fa4a5517ba6c590a6df2540edc31f2b0	Beluga Whale coronavirus SW1, complete genome
+train	236	NC_010437.1	28326	c3f7dae6a90b9177b90a70f80e7130e28979a7f783a32df2abbaad9c5df7ec0d	Bat coronavirus 1A, complete genome
+train	237	NC_077024.1	12443	75e2382f71d7eb070341b83d452d151776c2fc5d961907625046bcd105db9b20	Dongyang pangolin virus isolate DYAJ1, complete genome
+train	238	NC_040645.1	10609	6031cfa23928d27f9c5503c98982cb7d71f7d1523b4c2ba70eb309dec853e8bb	Culex Flavi-like virus strain CFVL/San Francisco, complete genome
+train	239	NC_040589.1	11413	bf14c8dc79fe341dcafff08f6e03f2da6fe8b05b0e67e93640b336390056bf35	Diatom colony associated ssRNA virus 1 genomic RNA, complete genome
+train	240	NC_040555.1	11336	701439d02c8a487970049a22e4b56cfd382cf6e734291018326de696eb707913	Lumpfish flavivirus, complete genome
+train	241	NC_021153.1	8879	9f57d1e7821650ff096bbe5b1b47fc8bd82b71353af1fc39241777e7c92a3139	Rodent hepacivirus, complete genome
+train	242	NC_012532.1	10794	a466d0877d62aca5f8d66d74d6c05a02b3f730a33425aea4c1ec2cdd2ca82b28	Zika virus strain MR 766, complete genome
+train	243	NC_009942.1	11029	1e414bb06f0da1b1a78595a814e8b57689a4cad1a0c41e7d810d8b6557b26afc	West Nile virus lineage 1, complete genome
+train	244	NC_001563.2	10962	41527a80f12c3735d3a232ea719cda055a5da7becea2ebe42d7df556ef1837ba	West Nile virus lineage 2, complete genome
+train	245	NC_004102.1	9646	ae890914689f2425ffa302496923fe8f8c4864b1659c1ddf5ab9fe068b2438a1	Hepatitis C virus genotype 1, complete genome
+train	246	NC_024018.2	12273	70788aa74d7fc5418498e2bf0572e3ae36fe33612df92b74ce8606a33b8e7ada	Pronghorn antelope pestivirus, complete genome
+train	247	NC_012735.1	10814	9dc663f6ecc9b5467350abdee68a2ceaf3e1e159e29ddabfd539c9804981154e	Wesselsbron virus strain SAH177, complete genome
+train	248	NC_012534.1	10941	745d2f1121659bd75c1f6f384aa89f4f386707e51620f45191e476a13ab5faa6	Bagaza virus strain DakAr B209, complete genome
+train	249	NC_012533.1	10723	d7d2d2d2a41de3b3c2583dc8748b6979a7f482f90e621090bc50581a35c0836e	Kedougou virus strain DakAar D1470, complete genome
+train	250	NC_040788.1	10311	941faab8a8a16f4defbbe313131b9aa6f9ca27976497d6c3708c31436779dd11	Kampung Karu virus isolate SWK_P44, complete genome
+train	251	NC_040682.1	10280	efc521e5a8f35cf9ea4d1ce64bb1989775f93047bffc0d1d5b91f31425ec2e2a	Culex theileri flavivirus, complete genome
+train	252	NC_030791.1	9443	cc75a8973a18e98546811f7490dd637211adfd66aec0c5be50efdb0cbb227ef6	Hepatitis C virus genotype 7, complete genome
+train	253	NC_035889.1	10808	b044a3fa0ae3cead6ee6461a6638776b86ae210361304c9a58a945c0afec3ff3	Zika virus isolate ZIKV/H. sapiens/Brazil/Natal/2015, complete genome
+train	254	NC_034151.1	10937	f9b3f743f06676510b352ef555129b41094e7faadd33fe6c1b34797ba8748bbe	T'Ho virus strain T'Ho-Mex07, complete genome
+train	255	NC_027819.1	10938	7e1c1a89525798fcc2165ce4c26f0c118df7b69b9e47575ad2cc4058d9bbab2c	Mercadeo virus isolate ER-M10, complete genome
+train	256	NC_017086.1	10733	0c11e9cf39bc34cdb271bd7037f478296ad16e812361227de190a91d95f4b276	Chaoyang virus, complete genome
+train	257	NC_016997.1	10791	111963b763843d5a2e29cf53184091edb5f9ae94c720587864517749536a5a0f	Donggang virus, complete genome
+train	258	NC_009029.2	10874	c5534093c4b1fafd8e64c80a3376067510bf56a5a7d013c690361728883da927	Kokobera virus, complete genome
+train	259	NC_012671.1	10865	c0df5f0fe96b472a1201f7a369c547e84c7923bb9994e70e50744ad16892c164	Quang Binh virus, complete genome
+train	260	NC_008604.2	10837	92a81242be2bf885f016bdbdad4c05dec803dbca0a7e3be7986dbe39ef5ab138	Culex flavivirus, complete genome
+train	261	NC_007580.2	10940	a1400a4225431db5cfd2718e9edfd3f8f3fa4a3041c7ff609ca533773994493f	Saint Louis encephalitis virus, complete genome
+train	262	NC_027999.1	10761	4be988a24ed7fe5c77b4937bc6446da80f40c0ebbb127ab936b3ed24b7e6bd0f	Paraiso Escondido virus isolate Ecuador2012, complete genome
+train	263	NC_027709.1	10870	c4c82c023df04a4590fd88603eafff6d0f2228bf325e8e617f44906ff8a3cb9e	Spanish goat encephalitis virus isolate AstGoatIREC2011, complete genome
+train	264	NC_026624.1	10242	a2244323a1e4e37f71397294bd0aeae3463084f42fa2b03abb9da88e65180b70	Sokoluk virus strain LEIV-400K, complete genome
+train	265	NC_026620.1	10125	08f963bbd541d601fe2f88ea0d395ac21290c5c6eef711347db26723c64df78c	Jutiapa virus strain JG-128, complete genome
+train	266	NC_021069.1	10865	59a04da7121483a0736d8613806e28d94550664f60a26ba5ca343e75f5259c8e	Mosquito flavivirus isolate LSFlaviV-A20-09, complete genome
+train	267	NC_008718.1	10510	37d99630ed0368242184e66658131d03754c7ea881abfc5ca05bc01a1325261f	Entebbe bat virus, complete genome
+train	268	NC_003687.1	10839	fce58bdd20ec77a30b35815cc1e3d9eac3fdfee5ac4188bc0ed6c1b9069372ec	Powassan virus, complete genome
+train	269	NC_000943.1	11014	1e37d29415aafcc6e219b25dac0988b80217c3da5481e98cddf0e6a1fb377ac7	Murray Valley encephalitis virus, complete genome
+train	270	NC_001655.1	9399	dc660d47762f069ea5d9678bd328644a95274fd9a2af91760194db41ea549148	Hepatitis GB virus B, complete genome
+train	271	NC_009827.1	9628	1517ec0719a0cb2d94ade7c491305574250140d6db9bb0f7ac1f920e220874c7	Hepatitis C virus genotype 6, complete genome
+train	272	NC_009823.1	9711	b7794054b4d01f3fdb208756dd7381ccf7738bc9c8b16b26eea102bf0962dacf	Hepatitis C virus genotype 2, complete genome
+train	273	NC_034204.1	10897	61cc34465a6bc56423063c92b8750c4fcf3ee93520c96edefda6bbba75abcc92	Menghai flavivirus isolate MHAedFV1, complete genome
+train	274	NC_038912.1	12298	050a93742838c38788790e1dd8fbe274f0eb66e683c9c358161473b71b2818e3	Classical swine fever virus, strain Alfort/187 complete genome
+train	275	NC_038433.1	10479	46e20c1b4747d0575d516a55497c0dcff4592156b3f463054417a629e2074d54	Theiler's disease-associated virus isolate HorseA1_serum, complete genome
+train	276	NC_035432.1	12614	8fdaf3520fa7dfc1bb4612b1135c28acb95c4fcf40f1c34632eced7830366745	Linda virus strain Austria1, complete genome
+train	277	NC_035118.1	10646	5f8d03e30241c300d8a95b5714b2159c1cf0b10b7592d7ff412a1a1d45530a70	Karumba virus isolate KRBV 1892, complete genome
+train	278	NC_031327.1	10588	bbba049bdfdf50010c10eb8d58d6354a9477e6e1cd9668c40c01aff3ac18a39e	Anopheles flavivirus variant 1, complete genome
+train	279	NC_024299.2	10878	86a9cf1dc6aeaec7284ddcc1fa7e8446b1fe86ef55b06bb4e8ce6f88349e0447	Nienokoue virus isolate B51/CI/2004, complete genome
+train	280	NC_030290.1	10864	ea52cec12a736e3932ce60db5db8f1b0c0de34a9d6297d93f549debb036a7e9b	Culiseta flavivirus strain 502-13, complete genome
+train	281	NC_021154.1	11279	ded4cb4585421a1e39d744a3dfef35f2f39cbb2f5d0b117f24151749384bae75	Rodent pegivirus isolate CC61, complete genome
+train	282	NC_018713.1	12292	8f934bb3f15bb17d0f8256871787e369f663948a960ae81c98f37dc8250b65e1	Pestivirus strain Aydin/04-TR, complete genome
+train	283	NC_005039.1	10857	9c77593e0091871e637c2a8455aa6663bf3f9eeae10e4127f5440f10a04ff615	Yokose virus, complete genome
+train	284	NC_003679.1	12333	2342b133b89b4e969cdc6e367c8891f9d9f36fa66561903190fe57429785b278	Border disease virus X818, complete genome
+train	285	NC_003678.1	12602	1338c5170dcd88858b01518fd796c5cf76dd8c1f942febe07a62bb27de213e0e	Pestivirus giraffe-1 H138 complete genome
+train	286	NC_002657.1	12301	f816e2083328b36c7aec133db89ffbc6b6211990926ee2dd0378d40075373f12	Classical swine fever virus, complete genome
+train	287	NC_001837.1	9550	960714c96db8f4e5bcb1f38f4c7b853ecdaccd6e1b882d33353358af83481c75	Hepatitis GB virus A, complete genome
+train	288	NC_001710.1	9392	120e8a4f5c769ead10015d1c8508d7db86b4d029d820786028f990f318053145	GB virus C/Hepatitis G virus, complete genome
+train	289	NC_076941.1	20454	70daa39e6ad15f0ef0c48dc033e207584385be9db1a5d934d5c6327a6b6ca6bd	Ruloma virus isolate TA502, complete genome
+train	290	NC_076625.1	17826	4418d8a0e9284274cc33826ee6e5b62893466571f52f3432622883a846e2d9a2	Bat paramyxovirus strain Bat-PV-17770, complete genome
+train	291	NC_076624.1	18081	34239274246a812c8f3789e9dfdcdac5b3ce15f208334add05e7cab0385a001b	Bat paramyxovirus strain Bat-PV-16797, complete genome
+train	292	NC_076605.1	16767	7e9bffc30e8c437361e125eae1f745640f54ad4ea7fdb0ea060ce49e16e312e1	Feline paramyxovirus 163 viral cRNA, nearly complete genome
+train	293	NC_076597.1	19509	8168b73a9c0df09feda336b9069d2b26089d2cc888b67bb206c73f456c0d445e	Rodent paramyxovirus isolate RtAp-ParaV/NX2015, complete genome
+train	294	NC_075404.1	15186	0e07a21dd237ecebddffe93507176101d126465b49053c52bf49d75616348772	Newcastle disease virus isolate chicken/N. Ireland/Ulster/67, complete genome
+train	295	NC_075392.1	15384	5732225e2d9f1b608d1c8ba15b697c39adc88f0ebaec019bcc833aff7b118e10	Sendai virus genomic RNA, complete genome, strain:Nagoya
+train	296	NC_055508.1	15270	2f5f4dd4d368111514ed6a69ef2c9d6870d0537bfb8fdb34748bb9512e832f03	Alston virus isolate Alstonville, complete genome
+train	297	NC_055168.1	20148	a166ebf199fadac23a6379cfacf8874a15c3dbfadd4ba6be2b0c045379c7736e	Pohorje myodes paramyxovirus 1 isolate TT02/05, complete genome
+train	298	NC_043540.1	17220	e4856eeccdf60d9cc1e009b271c3c4ec921a49065b8f44d64e78def05228d75e	Mount Mabu Lophuromys virus 2 isolate MOZ135_2, complete genome
+train	299	NC_043539.1	17940	ea3512076d3f9d50b58f8ebeeafd68b170fe4d022fa719097410092903621e19	Mount Mabu Lophuromys virus 1 isolate MOZ135_1, complete genome
+train	300	NC_039223.1	15192	ae694035096910e28401b27597b0c3c275db66db56cb655949eb5de94d95314b	Newcastle disease virus isolate JSD0812, complete genome
+train	301	NC_039198.1	15522	fe7a2e4919b259d9d353abbe7dfb352f1aa05e33731ae666550405ddd871b684	Teviot virus isolate Cedar Grove, complete genome
+train	302	NC_039196.1	16050	51b0bc12784a63df7c0fa645611311e464d9590c4b46d64d1e13a30f3937468b	Feline morbillivirus strain 761U, complete genome
+train	303	NC_038271.1	15378	a311417ba2ff77ee72017a94d72809b6f1395c2aa290b1d38d8f317142eb4bef	Bat Paramyxovirus Epo_spe/AR1/DRC/2009, complete genome
+train	304	NC_028362.1	15618	4bd82daac55e48a08d7b1732d4260445179177c57ff47db35766c68e0f02c7cb	Caprine parainfluenza virus 3 strain JS2013, complete genome
+train	305	NC_028249.1	15696	23bee22305b5ff49c410a5d7be16b0866e55e7f73e206da366620d1db2328879	Phocine distemper virus strain PDV/Wadden_Sea.NLD/1988, complete genome
+train	306	NC_025410.1	15888	67b5c4877a8c2cc766ef75d46efae1c706f9ef533260c9c8bdd52d005f7e4249	Tuhoko virus 1, complete genome
+train	307	NC_025404.1	15504	d6f357f7b93131ecfe372227d834abdeb135c9b37c7aea0070993e8ce998bd11	Achimota virus 2, complete genome
+train	308	NC_025403.1	15624	20cd8b04acba946b38a44b0a0d36133b4418fdd2beacaf5e445fc4c28d75fa7a	Achimota virus 1, complete genome
+train	309	NC_025386.1	16698	734006a9292889e021487daa6e945d42d4714d5f41a1a965520f64149642b637	Salem virus, complete genome
+train	310	NC_025352.1	18406	8470648b10ece4ffc83454c876dfd5c5e8660d163e158a74dc8babef1848e80e	Mojiang virus isolate Tongguan1, complete genome
+train	311	NC_025360.1	16968	06d5298340d08e716cf745bca0807074b206d47816e5e4df7cea46cd4ad2026b	Atlantic salmon paramyxovirus isolate ASPV/Yrkje371/95, complete genome
+train	312	NC_025355.1	19152	58305d47ba800a528e1f318657e886475898d5dba0c8cd22cff5ee2e922fe819	Tailam virus strain TL8K, complete genome
+train	313	NC_025350.1	15234	b5cc1a7958bd673fdb9713e41eabcd87333abf47f0930a7deab30c5704edd578	Tuhoko virus 3, complete genome
+train	314	NC_025348.1	15432	010c18493963d645ea2caf5ef08920b8ca857921ef4dfa65357d6e0eb117f592	Tuhoko virus 2, complete genome
+train	315	NC_025343.1	15480	5742c789368336358f73ab7764f4d9d31084ae1da6a22ce6e0db7a6794bc2948	Sosuga virus isolate 2012, complete genome
+train	316	NC_025256.1	18530	94691fe12450afac1bb0fabac6277f2376044bf9593a1165c3726275425876de	Bat Paramyxovirus Eid_hel/GH-M74a/GHA/2009, complete genome
+train	317	NC_017937.1	15276	4ef2e6fabb6084fec2368bd159ebfd821dfa8fcf089c9902be18f6e4296cbb5f	Nariva virus, complete genome
+train	318	NC_009489.1	15486	a7741a759db1bd13501d736401f9ef44bc2777a22bf397a3544ba3bcf77c2e96	Mapuera virus, complete genome
+train	319	NC_006383.2	15948	d44afb940ba7c451e96c4d6a4e2f3cd38106308d5a93bce6fa0e9852ce35550c	Peste des petits ruminants virus complete genome
+train	320	NC_006296.2	15882	eb260de602cd208f1baf5315af0f6c6d8cbb1ae0772ef62aa11767e33256b964	Rinderpest virus (strain Kabete O), complete genome
+train	321	NC_005084.2	15378	a5e31cd8299abd6e43ecd69e9f2c94dd9ef0a53ea683f5bddc265ddcafe4315b	Fer-de-lance virus, complete genome
+train	322	NC_005339.1	16650	910abb77ed4691bd9f0c64db219e492615a323447fd01e678ae0b099fd69ddcc	Mossman virus, complete genome
+train	323	NC_005283.1	15702	53bd3cc370e7570da619478efcc7a5ead38aac2ffa03c58f8c12c9824817de81	Dolphin morbillivirus, complete genome
+train	324	NC_005036.1	15192	c7b67c583b9b9b8b60e6d62829f71691113b581e665fbae11e6670dfebb5106c	Goose paramyxovirus SF02, complete genome
+train	325	NC_004074.1	15522	1a1497aa7e920b018e74cd1b6c78255eb6d932408eeed4d369d9f6e8eaf28511	Tioman virus, complete genome
+train	326	NC_002728.1	18246	d7649f9a82f84054d444ccb6c399b263c0e7ce32c501ff3b20f1b53368e6612e	Nipah virus, complete genome
+train	327	NC_002199.1	17904	0bb3329034e13bf75654735b1ebe5fb8b76d277535eac33161b5e92ad997d746	Tupaia paramyxovirus, complete genome
+train	328	NC_001498.1	15894	ab053e894fc2915f69f7cbd4857f4266f55627d3849fd71b4a33365308e91275	Measles virus, complete genome
+train	329	NC_001608.4	19112	b2f25b09ba6d5d80fc73044ebd3a012bcd76e76ec9d410917d9fa1ab5a892e5f	Marburg virus - Musoke, Kenya, 1980, complete genome
+train	330	NC_039345.1	19043	8f6b76e6af39d6ea8311b9d7a3ac920716d0ee4bde65bbd7435679ee61894dc9	Bombali ebolavirus isolate Bombali ebolavirus/Mops condylurus/SLE/2016/PREDICT_SLAB000156, complete genome
+train	331	NC_024781.1	19114	2403f82f4e6f6ed07cda4d149af53dfedac937abd72d9cc0f39126e31919aefa	Marburg marburgvirus isolate Ravn virus/H.sapiens-tc/KEN/1987/Kitum Cave-810040, complete genome
+train	332	NC_016144.1	18927	a083748232899fd8f7f1f5ce1a36a4c45897574f20e245d093043b558dc6f82e	Lloviu cuevavirus isolate Lloviu virus/M.schreibersii-wt/ESP/2003/Asturias-Bat86, complete genome
+train	333	NC_014372.1	18935	bbf8ca4e944ed9976c149ac3fed49191debfa0b7dc400a5e1d4a408930231775	Tai Forest ebolavirus isolate Tai Forest virus/H.sapiens-tc/CIV/1994/Pauleoula-CI, complete genome
+train	334	NC_002549.1	18959	a369c9029781cce86e8c939dbb70d4a1b228f61707fc1729acd4b03efdcaa8a2	Zaire ebolavirus isolate Ebola virus/H.sapiens-tc/COD/1976/Yambuku-Mayinga, complete genome
+train	335	NC_007552.1	1307	d5adef999689f44b94fd55e9b887e7c60a0cc2c9e905c092a48748b3a137b878	Adult diarrheal rotavirus strain J19, complete genome
+train	336	NC_007551.1	2204	80b7ec1572de49ea7e29d951c729a30719d83a953ef510e522a0d672c1c2196d	Adult diarrheal rotavirus strain J19, complete genome
+train	337	NC_007550.1	2512	1c11485465d06255f6ac5b398aef5d26da87d48b1ca6105dfe3398a999b88bb3	Adult diarrheal rotavirus strain J19, complete genome
+train	338	NC_007549.1	2969	546f135e495196f47fc14afb036d226b4a5f14647570e615867a6f2cccb4af26	Adult diarrheal rotavirus strain J19, complete genome
+train	339	NC_011509.2	1356	d9bc24553e7adccb377a723f0313a9e1b5ede8adfc29d2284bafe37c5c35fba9	Rotavirus A segment 6, complete genome
+train	340	NC_011508.2	2591	6f582e66855abc7faefb640da2f63c6a36457472a4db15d3424261fab8eccaf0	Rotavirus A segment 3, complete genome
+train	341	NC_011507.2	3302	3b2946e83bb92f22c2f26fa0993b06d53ab3d68599b09beef7d1917138b7765b	Rotavirus A segment 1, complete genome
+train	342	NC_011506.2	2693	49f0e26bfa849954caf0602d7b18577a13841dc342bb936c21904960835b92a1	Rotavirus A segment 2, complete genome
+train	343	NC_011503.2	1062	e4a7b0b10f36c01a485a564bd59c1e8d23c0433f81e493588eb5bfcc1d354b88	Rotavirus A segment 9, complete genome
+train	344	NC_011502.2	1059	f12d675b258a33c60cd40510e92ee108f33703bf9fb8aec8c6ee5f3338b6947f	Rotavirus A segment 8, complete genome
+train	345	NC_011501.2	1105	738a617d2b70ddb27abf78b70eb3c0a957dedb2d3811607406ff5b5f1d612a5c	Rotavirus A segment 7, complete genome
+train	346	NC_011500.2	1614	0f8b8b6ad50c8bd35ffdc6588d9c1d1b05641efa661eeb8951ef438db1aef04f	Rotavirus A segment 5, complete genome
+train	347	NC_011510.2	2362	2cd9019628914413faceb123b57d48018ef2499ab02fefa6e0f343a1a1d794a0	Rotavirus A segment 4, complete genome
+train	348	NC_015886.1	1150	76c6caa06078333a85834b19d29c73a6558e91623a3e0ddad7c7e23e6607d389	Baboon orthoreovirus segment S3, complete genome
+train	349	NC_015884.1	1253	1deed77c27b7c0b93784270983e657a018d9779af08885ae6db22ad771b746ed	Baboon orthoreovirus segment S2, complete genome
+train	350	NC_015883.1	1311	568e17228c2792569b99fe272236430e75d52eda1edd048ab1fa997823a5ae49	Baboon orthoreovirus segment S1, complete genome
+train	351	NC_015882.1	1892	5adcd98802b126305c6251ae8791d6e04b31ab2fec1c81cc102b6d89c4d253b4	Baboon orthoreovirus segment M3, complete genome
+train	352	NC_015881.1	2143	cafcd4822ed898975735c08847cd676213159b14961e28e10a73313c703bda21	Baboon orthoreovirus segment M2, complete genome
+train	353	NC_015880.1	2292	9fcaaaeff402d6b5ba9dcf7831e08d6d5798f8a5bdc80f83dad1ad2b5f7bebd0	Baboon orthoreovirus segment M1, complete genome
+train	354	NC_015879.1	3766	524a210ed6480f7750042e1c327b0b967a1d3f2f128411e577f44e718aa3e47f	Baboon orthoreovirus segment L3, complete genome
+train	355	NC_015878.1	3838	f9f29524a7c755427416a014a6ad84eb8950d0fe847426fab1e7345cff9e266a	Baboon orthoreovirus segment L2, complete genome
+train	356	NC_015877.1	3903	19b913e01ef48ec571ab2c34694ce96715e4c9c3f143d97b616ef4ef0439fbab	Baboon orthoreovirus segment L1, complete genome
+train	357	NC_014708.1	3167	80becef8e69c10eb59a3be7ecbb51c6056f0fd389326dd7cef7e1e91e86074e8	Southern rice black-streaked dwarf virus segment 5, complete genome
+train	358	NC_014709.1	2651	db3e8cf1355af708f0273b626a7b55527a937cdb117d91490ce49b34ab33773a	Southern rice black-streaked dwarf virus segment 6, complete genome
+train	359	NC_014711.1	1928	1b932e612ec350ed9554836bf0b79e2264ac8b7c2b3e22e36ec92c21c2b40c16	Southern rice black-streaked dwarf virus segment 8, complete genome
+train	360	NC_014710.1	2176	e55e714db5ae76d719319029b3a2c8ef1de121c5efd2660fc69ce3441ceba369	Southern rice black-streaked dwarf virus segment 7, complete genome
+train	361	NC_014712.1	1900	dcdc7cee8822f814401f6ad312efad335f6e86b6869fb44fc912b6e479cca058	Southern rice black-streaked dwarf virus segment 9, complete genome
+train	362	NC_014713.1	1798	a3ab3673fa81cfca4b2bb9844811748bbc99fda4d292eb2cb991a2c1bf72203b	Southern rice black-streaked dwarf virus segment 10, complete genome
+train	363	NC_014714.1	4500	2ad841deec6b81ec36276c2301329ec0afe8c6055279d4051aee9ec22d145b80	Southern rice black-streaked dwarf virus segment 1, complete genome
+train	364	NC_014715.1	3815	681d0e3ca4925a32408d4ccfbc320d36f9f7e6b763ae1d2a22aef5eaf28619b6	Southern rice black-streaked dwarf virus segment 2, complete genome
+train	365	NC_014716.1	3618	ff2b907f12247bf84118ec753e840a86d226f69db2170ec63631b4ed92b6392d	Southern rice black-streaked dwarf virus segment 3, complete genome
+train	366	NC_014717.1	3571	b171c928bec441e7fc9c5f8f417499d7454102821d93f216ab276cd1c5e3e22e	Southern rice black-streaked dwarf virus segment 4, complete genome
+train	367	NC_014511.1	3274	27eca89bf6d8051955c37576263c96dde1b8cd1d10766c9d33fd563c1c3991c5	Rotavirus D chicken/05V0049/DEU/2005 segment 1, complete genome
+train	368	NC_014512.1	2801	e5bcb6eb4ef22630f38365e933cfed453df66f29ae97d8a8112f3cd2f96f3f78	Rotavirus D chicken/05V0049/DEU/2005 segment 2, complete genome
+train	369	NC_014513.1	2366	2faeea04b9e1ec1344849a244ca606f14e61a5fd8a27ea150f45ca4e12d9cf4a	Rotavirus D chicken/05V0049/DEU/2005 segment 3, complete genome
+train	370	NC_014514.1	2104	8f3ccb5155d7b11bc032e52b52cc2217a96a398a4bfa2718d33d0352f9eeb7f7	Rotavirus D chicken/05V0049/DEU/2005 segment 4, complete genome
+train	371	NC_014515.1	1872	0c5a478948c02affbcd734bdf109b4d6450200db1a8d432b63d925d1a74e0500	Rotavirus D chicken/05V0049/DEU/2005 segment 5, complete genome
+train	372	NC_014516.1	1353	173c2f979186564925743d927562c22c76dddf824a11e525886fde4828234142	Rotavirus D chicken/05V0049/DEU/2005 segment 6, complete genome
+train	373	NC_014517.1	1242	8c224d3da6ce8bbc4e4bb7de7934294c2d26d95783f38ce7a6a3aa775bfc7136	Rotavirus D chicken/05V0049/DEU/2005 segment 7, complete genome
+train	374	NC_014518.1	1026	768d5de22f7983dddb5d9c15904ed02c6f3c312ad727aa7f250ed552212fea5e	Rotavirus D chicken/05V0049/DEU/2005 segment 8, complete genome
+train	375	NC_014519.1	1025	d25f162f55995636363174ab11cbabffa53fb84becf3e6243d75287a0ae540e7	Rotavirus D chicken/05V0049/DEU/2005 segment 9, complete genome
+train	376	NC_014236.1	3947	8756ac2a13fe541153bd2b931cbad065b5977c3ff4134e5630e4fbb09aa4435b	Broome virus segment L1, complete genome
+train	377	NC_014237.1	3903	6673b044e68f0df3441e0f27eff98da57ec6ba1ef89cb1beb4e8c5b8db39cacd	Broome virus segment L2, complete genome
+train	378	NC_014238.1	3848	127566676d48545d607f742a3ff7a27a5ab0a2f41c8e163e1ca066c25d2b98b3	Broome virus segment L3, complete genome
+train	379	NC_014239.1	2327	a6fa82e88f4e428b79f4d8278e7c17d97f760721479cfb56e55482917f6ba8fc	Broome virus segment M1, complete genome
+train	380	NC_014240.1	2076	c0de668ed6dfeb64837bc141d06b7bf85cb40ab270cf142711536b354447a8b0	Broome virus segment M2, complete genome
+train	381	NC_014241.1	2068	a9169f1872fbdffc7a107572b1e3298576f416ce7ea27d6021752beb4af28f4f	Broome virus segment M3, complete genome
+train	382	NC_014242.1	1316	9cf6b69a1dff2ba7edd4e340db4e3e4217a2bda904333ea109d977d59872bb5a	Broome virus segment S1, complete genome
+train	383	NC_014243.1	1231	7d6aa66fcad3f4f23d7f7304547a20e3dd62ad3a188390a73fd94d70f825def8	Broome virus segment S2, complete genome
+train	384	NC_014244.1	1203	d0618a88b51b700a9ae88673578fb46008d566c9fe08e481fab1b428415dc9e3	Broome virus segment S3, complete genome
+train	385	NC_013234.1	1098	49013d56b60054e683b25383defe622ada2c262762f18cbc57c6a42835f2e16d	Mammalian orthoreovirus 3 segment S4, complete genome
+train	386	NC_013233.1	1198	c1c2d52612c1bc57ea665d6f0af24fa5f2377a7afd02e1a707906b75f26cb33e	Mammalian orthoreovirus 3 segment S3, complete genome
+train	387	NC_013232.1	1331	106b57c5e97ee4e8f29b399e531ab97e07234c21f51fcefb426ffbb9c6259b03	Mammalian orthoreovirus 3 segment S2, complete genome
+train	388	NC_013231.1	1368	1913472183d82b97882aec6d2b36ef3deb9a6edee78e89ebcc654181b962295f	Mammalian orthoreovirus 3 segment S1, complete genome
+train	389	NC_075569.1	7690	ac9c51968b095fd7acdb48e906e66aa4bb550e32089d58522600f812cbfb40e1	Feline calicivirus, complete genome
+train	390	NC_075411.1	7908	102dd4f7b5ec04aa6a230d49a4558e0e5abfd236f4339d3215c9d75a90236080	Calicivirus chicken/V0021/Bayern/2004, complete genome
+train	391	NC_004064.1	7453	21f1b299c15fec8dc0b3de1a40c0a5e61b225c9cc3cb58a1db6fafee410df4e2	Nebraska virus, complete genome
+train	392	NC_000940.1	7320	cf2903e4a070221f278356dc88b411fcc628f973df38494f0c49b433841c64e8	Cowden I virus, complete genome
+train	393	NC_044856.1	7734	8b3a0493fbb7c3092291fd74b8519f73db19fd2f64ccd4f772b8ae21e22e9199	Norovirus GI strain Hu/BD/2011/GI.7[PNA2]/Dhaka1882, complete genome
+train	394	NC_044855.1	7419	978eb29fced618d37e72a6eb5044b636ebeca1889978f1fb2cc5bb47a3782ae1	Norovirus GIV strain Hu/US/2016/GIV.NA1[PNA1]/WI7002, complete genome
+train	395	NC_044854.1	7693	39616aa8581a55a55da7aa801e8b978fe55fc5e3c4c53bf2450bd0ae25990528	Norovirus GI strain Hu/JP/2000/GI.6[PNA1]/WUG1, complete genome
+train	396	NC_044853.1	7677	9dc2b41277f9de9ad99a1714561715c3abe2690dc941e5917ba588010a53fa10	Norovirus GI strain Hu/JP/1998/GI.6[PNA4]/No20-Saitama-98-17, complete genome
+train	397	NC_040674.1	6453	7f54486f6bfceaac1c7958485d9a40648bb4d84b14665c8aea0e7a8dcf284508	Marmot norovirus strain HT16, complete genome
+train	398	NC_040876.1	7521	bc2e1c96a231b440e7d27f36b5f8c026c2881370cd59e6113ba66ab6ba0c3c63	Norovirus GII.P7_GII.6, complete genome
+train	399	NC_039477.1	7567	825c03a13eaceef8a7377b3317edff76a49f217b2e8e85abfe5af184caf522ad	Norovirus GII, complete genome
+train	400	NC_039475.1	7556	9812d133ba406d0cc736711389b1ed5473e6d2a80ffcc5a78fe8013e7dd21c9b	Norovirus GII.17, complete genome
+train	401	NC_044046.1	7543	6a24db28c7bd6059dd9b607607529244e95af1fc5dab51ba0a2f9d42a561bc62	Norovirus GII/Hu/JP/2011/GII/Yuzawa/Gira2HS, complete genome
+train	402	NC_044045.1	7551	34d04f666816d7a2ee0b818151d808b30af42c3f9d8279e8fba56a1319561cbd	Norovirus GII/Hu/JP/2007/GII.P15_GII.15/Sapporo/HK299, complete genome
+train	403	NC_039897.1	7745	a9cdc0e7433492545dab80d3b721e72524b33e11e140d74798355717478d1391	Norovirus GI/Hu/JP/2007/GI.P3_GI.3/Shimizu/KK2866, complete genome
+train	404	NC_031324.1	7753	c3db824926316bcbd144adcf4dca50f308687f95cec3bbdd19c09ea4ffd25198	Primate norovirus, complete genome
+train	405	NC_039476.1	7536	542e7b6330fc91f6da0fc74c4d88908b388db8350cceca615a8d83a26217eaf4	Norovirus GII.2 strain Env/CHN/2016/GII.P16-GII.2/BJSMQ, complete genome
+train	406	NC_034444.1	8399	434cf880fa41e4d05ecb686396bb1f06eed0de6abf8204a2aed25fa849c2cdc0	Hom-1 vesivirus, complete genome
+train	407	NC_033081.1	8176	239ad579a4d108e2c1e34f45651447c787889189624369fa56ea25b6534d1e82	Chicken calicivirus strain RS/BR/2015, complete genome
+train	408	NC_027122.1	8376	3527c4448221b1bdbb01310a4a2040074f3eb75b25f8b9f6d8c2739a6d5ae148	Vesivirus ferret badger/JX12/China/2012, complete genome
+train	409	NC_024078.1	8013	3c679f08d5d47a4aa26c3dbe06e2d3cc23ba323bde3ec05b70ad1256404cdf7f	Goose calicivirus strain N, complete genome
+train	410	NC_024031.1	7443	9cb7163f83c1cb7ea105d98e2b109c649acb69b79ba735e959c3077df4ee59f7	Atlantic salmon calicivirus isolate Nordland/2011, complete genome
+train	411	NC_017936.1	7696	39c762565f438c27be7acadca0b8811ab16f6f084e137292246a763cf9ae0df0	Bat sapovirus TLC58/HK, complete genome
+train	412	NC_012699.1	6434	805d87e6da806d4e77687e6b285c2dcfba6a16af811d3f90a24e25bbfc8e0467	Calicivirus pig/AB90/CAN, complete genome
+train	413	NC_011704.1	7422	d7c143f74f75db286a1213be75dc40d4326e3781926b87eeafebea81dffe478a	Rabbit calicivirus Australia 1 MIC-07, complete genome
+train	414	NC_011050.1	8305	509572f380e48e24a9f169516e60e38c715ae4b706e52c08202e0ad5ce3f534d	Steller sea lion vesivirus, complete genome
+train	415	NC_008580.1	8380	d34c7cd4d3fda59b895ebf647035f29ad73549f5acf0e71bd25eb51883a18c0a	Rabbit vesivirus, complete genome
+train	416	NC_008311.1	7382	f471a831c2b184596448a303e147d751faeeeee4f6ae889f46ed36f77d9e754c	Norovirus GV, complete genome
+train	417	NC_001959.2	7654	8f132945a20cc1bf11893c0ba9c039022a5ddefa466a6c429bcff62a14f2cb12	Norovirus GI, complete genome
+train	418	NC_007916.1	7454	6a73631c97d20637de128612fd0e32f9d3829c61a3372c2f102a86f397f88607	Newbury agent 1 virus, complete genome
+train	419	NC_006875.1	7453	c6107b838dc57957b41a8f2d18c68efb9a7a44878e90768382cc0025c13e1df9	Calicivirus isolate TCG, complete genome
+train	420	NC_001481.2	7683	e4d95ef1d799b5ab53e0ef957e8ade60a261d272b2c716446a3291c8a8a717cb	Feline calicivirus, complete genome
+train	421	NC_002615.1	7442	72e48cb7b22a6a3eb841e23d58a09a2d188f7ccbaf24955cc62d151337301163	European brown hare syndrome virus, complete genome
+train	422	NC_002551.1	8284	a7f54dab4b273c6735dc643402637e9dc7b9df5e7b4e2bac59ff2df9dbe8d482	Vesicular exanthema of swine virus, complete genome
+train	423	NC_001543.1	7437	eb2db20f9f7e8e3115b73c4d4c51d4ea92047a52ed4ced22f63eb29651ee2fb2	Rabbit hemorrhagic disease virus-FRG, complete genome
+train	424	NC_006563.1	7722	2f1f9e267e20ba192cfc5572961c746f4810aa72770f5c227880b0c6b6e1aeb1	Trichechus manatus latirostris papillomavirus 1, complete genome
+train	425	NC_040818.1	7658	8a74efca88ccd944c3bfc423a69cb7e915efaf72ee795f19bb0b8103fd205dd4	Leptonychotes weddellii papillomavirus 6 isolate 17495, complete genome
+train	426	NC_040806.1	7328	79bd43a1c0ed8980cac6b08bddebb2dd6fa856d31498bffcee70952a6ec3141c	Gammapapillomavirus sp. isolate Gamma_w27c03a, complete genome
+train	427	NC_040805.1	7282	8882eb520700ade1badb33407f07dcee3f1b67688d76df9fc470c7720be6b62e	Gammapapillomavirus sp. isolate GammaiCH2_EV03c434, complete genome
+train	428	NC_040804.1	7255	5764931fb7a63912ee8ebe7e1198c68952923d1baabfc1b17074fc3b0d5fccdf	Gammapapillomavirus sp. isolate Gamma_w27c157c, complete genome
+train	429	NC_040803.1	7251	e607292c46b54bec5be3c65d849538776407e73edae98a8e52c6d4d5689fa79f	Gammapapillomavirus sp. isolate Gamma_w23c08c, complete genome
+train	430	NC_040785.1	7342	0fdb561b4be059ec121ed8455d7b4ec309d9e1086596040d046ee82fc159c8b4	Rusa timorensis papillomavirus type 2 isolate IZW 39/08, complete genome
+train	431	NC_040691.1	7270	e940b545faaba7fd5e550a8deff58c384f530e6f57842b21bd39ef49ef166237	Gammapapillomavirus sp. isolate Gammai915_ga2c70, complete genome
+train	432	NC_040688.1	7191	b6b11aa0c9dd520deecabd5d808ff38d89fd68604450b7ed72e20c93dd7d7b24	Gammapapillomavirus sp. isolate Gamma_w11C51, complete genome
+train	433	NC_040620.1	7350	709e1a3ed626cdf95c1d090a8abd0ed4e807babe7d4c8d6f10c09c71c6e913b7	Gammapapillomavirus sp. isolate GammaDyskD_w07c34d, complete genome
+train	434	NC_040619.1	7257	1d7b328830242519e632f031e6ffd8e3ede8c37448a8f2ebd16f916a6b0f068b	Gammapapillomavirus sp. isolate Gamma_LCOSOc196, complete genome
+train	435	NC_040604.1	7373	d2501c7fcc6909de5ec43509b9260ee873b512d39465b75d1d3565579bc88e25	Rodent papillomavirus isolate RtRn-PV/GD2014, complete genome
+train	436	NC_040580.1	8809	06ff9d3960aa9af3335b89c5eb42f6c078a300dfda633af140255bc3f876cc0b	Erethizon dorsatum papillomavirus 2 isolate AZ-SWCC-2016, complete genome
+train	437	NC_040550.1	7226	1af9029855e55686fe5d19a7246838a03005ca409ea845b661e4cc750306d750	Gammapapillomavirus sp. isolate Gamma_w34c04a, complete genome
+train	438	NC_040548.1	8071	dee48e9ac596f084a3bed74ba5e153e2f21e31ba7368661f7f677e993823b5e9	Serinus canaria papillomavirus 1 strain York1, complete genome
+train	439	NC_039042.1	7409	7e7ab41e2c5e4f993a5730f55c023a0df122cde22c714b61fc76574f207eea5f	Cervus elaphus papillomavirus type 2, complete genome
+train	440	NC_039041.1	7773	449433918ec95604445c269f35638c8c4700ea461b5d668fd8f672dfa23751c2	Rusa timorensis papillomavirus type 1 isolate IZW 39/08, complete genome
+train	441	NC_039040.1	7339	fa3548c2345591947cc17a3a8bdbb52029a61829d1c5b369bfee1bc5540ad97f	Myotis ricketti papillomavirus 1, complete genome
+train	442	NC_039038.1	7497	fe96921f4854a9dbec498e4ebc3b0767d59d1ec4b05a03e482a5a86a7fe5e276	Talpa europaea papillomavirus isolate Bruges/2009/22, complete genome
+train	443	NC_039036.1	7688	bd64d9a0f54ea17bb58224c609ab87712c97c833c42e1df02eb07fd396000c3f	Giraffa camelopardalis papillomavirus 1 isolate GC2011, complete genome
+train	444	NC_038531.1	7519	547162dbf16c2a8107f14df89c92d377a0318155df5251064567a541e6d0a0d6	Vulpes vulpes papillomavirus 1 isolate ILAT 93957, complete genome
+train	445	NC_038526.1	7622	a389e0f4add76cf9f7bbc334baa8988d11077a0d07c5b816c2f5ead9471028a1	Trichechus manatus papillomavirus 3 strain TmPV-3, complete genome
+train	446	NC_038520.1	7899	dbc62b2d4031a45910035804bfdb73320d41e37b76c9a4063849f298e01dc31a	Feline papillomavirus type 2 isolate Main Coon 2007, complete genome
+train	447	NC_038518.1	7668	506d18fed9078f30d580e7ca30520fd9aa778907b9a9f8dab021a6d8461be6f4	Eptesicus serotinus papillomavirus type 1, complete genome
+train	448	NC_038517.1	7574	24acda17444fb0cc96c24558229a47be875ef15230f4cc46875ee456cb9d3363	Eptesicus serotinus papillomavirus type 2, complete genome
+train	449	NC_038516.1	7344	c77d2a1027e5079190dfed4762eff966983c2ca515bbf486a6242bc8adec8130	Ovine papillomavirus type 3 isolate Sar1, complete genome
+train	450	NC_037069.1	7677	3fac49caba37a3382fa4643fe398e670aae644184bbc92e2e327bdc3c0efbac3	Leptonychotes weddellii papillomavirus 3 isolate 17181, complete genome
+train	451	NC_037067.1	7392	d4ffbadba8b86e00bcb5f2a0724d5ab8b771850e56b6e693573073eabf814e9f	Leptonychotes weddellii papillomavirus 2 isolate 11445, complete genome
+train	452	NC_037064.1	7836	3fe87fdf9a5285474868bdd5b82a5ced60d765c96b02153b411aba8cccfde5c0	Leptonychotes weddellii papillomavirus 4 isolate 12091, complete genome
+train	453	NC_037061.1	7502	5a7bc535e0d5e7e3f77edf822cd0eac99a0823322b18f18e2285baf9e2e5c8d3	Leptonychotes weddellii papillomavirus 1 isolate 13241, complete genome
+train	454	NC_037059.1	7682	4204769e695173933961f518a3aba37785c111543b6752f679ec801170b71d16	Leptonychotes weddellii papillomavirus 5 isolate 12975, complete genome
+train	455	NC_035478.1	8218	4d6863594ce39e59c4d5599b481104c84029bfac431c5e35f5524b734ebe07d6	Sus scrofa papillomavirus 2 isolate DE1018-16, complete genome
+train	456	NC_035479.1	7600	76a77aa51b490d018e62b0fc27a50d7ca3e8b74b07f6e7810a919046db39c058	Felis catus papillomavirus type 5, complete genome
+train	457	NC_033745.1	7991	37e488f1f8a9ea4435afce138a19cb23830257d823f45b427f85bcbf8d55c78e	Eidolon helvum papillomavirus 3, complete genome
+train	458	NC_033740.1	7958	88730c9d38f27906bfcea5b9621d94ffa4f219b8fe8f48f87a382102e401fabc	Eidolon helvum papillomavirus 2, complete genome
+train	459	NC_030839.1	5748	dfdfd40fd6afc9a311ef7018017b5d7f92f3c473c61701bf73c267763dd500ce	Sparus aurata papillomavirus 1, complete genome
+train	460	NC_030801.1	7149	9790b3a6675a39d48a4b3277f6da51ae41413a41026dee5d3a189c5acfc242bb	Bos taurus papillomavirus 21, complete genome
+train	461	NC_030800.1	7277	5505a8b6e4c422be9074ea73856a537d9378913f27028dfd7a9b69358d9c01ca	Bos taurus papillomavirus 20, complete genome
+train	462	NC_030799.1	7253	649021d12fbe7a182189fabff3626969e6da8409674cbd6cc8656d4f1f51422d	Bos taurus papillomavirus 19, complete genome
+train	463	NC_030798.1	7282	15fa067e39f9e52c385275563aa268d2a8324fa5a870b61a250beae127698bca	Bos taurus papillomavirus 18, complete genome
+train	464	NC_030797.1	7402	8457c1955dff937961e63f1ad1e7adfe0126fe69078b029583864e72007af75c	Bos taurus papillomavirus 17, complete genome
+train	465	NC_030796.1	7527	e51cfc03a11589fae9222c6730ab676b2937ebe9eef99c35b828144695917110	Bos taurus papillomavirus 16, complete genome
+train	466	NC_030795.1	7961	4fd559464798fcc6f2b44b10d3c7e32a0448b6b4c71445bd6ef6b7e06d67d9fc	Bos taurus papillomavirus 13 strain 14RO12, complete genome
+train	467	NC_030151.1	8082	f37750458f52d7c21a277c101c24b4f1e0eb0fc77844117b09aeb4877e109a62	Cervus papillomavirus 2 isolate BernieDPV, complete genome
+train	468	NC_028492.1	7707	1c1100c93a168b8cdff2ddecae557fc8c7b74b1397a58313fdc5e5ceb0c6a446	Rattus norvegicus papillomavirus 3 isolate Rat_60S, complete genome
+train	469	NC_028267.1	7771	50d565438685ea671a2dbec19ec35557b5583e8197e392f41d4bd5d7dddac527	Trichechus manatus papillomavirus 4 strain TmPV-4, complete genome
+train	470	NC_024893.1	7589	6244f8fe976d6d28cc31b5c0c1392f6ebc7e265e6bb352b1579c3914f53a09b6	Apodemus sylvaticus papillomavirus 1, complete genome
+train	471	NC_024300.1	8132	de57fd04e0e15292a149f89253de183502e870e4d2d0b9be3bc0b06a8df8f7f7	Fulmarus glacialis papillomavirus 1, complete genome
+train	472	NC_023895.1	7256	145c3e12ed78563e3a27fa407c0494b186a909e99502b9362f12e7619caf5930	Rupicapra rupicapra papillomavirus 1, complete genome
+train	473	NC_023894.1	7637	a3be11cade9efe0fc53fb681a7033e28a80f524b13867ed42760d73b74c3112f	Pygoscelis adeliae papillomavirus isolate Crozier_2013, complete genome
+train	474	NC_138290.1	10313	25506ad980e40a407ad5d7e7a04373d51f2c9a306331b3e1f4be56a260409bf6	MAG: Dermacentor reticulatus rhabdovirus 1 isolate CT3, complete genome
+train	475	NC_083851.1	13626	36c161fc840e920fb253ec0977656786b057da52efb1f5ee60eb408f49004b22	TPA: Bird's-foot trefoil nucleorhabdovirus isolate LC, complete genome
+train	476	NC_077193.1	13939	b7b559b91ddd783143e8e76bbbb92e42a11ab12e4900559274cef76c1f268d17	MAG: Artemisia capillaris nucleorhabovirus 1 isolate YK, complete genome
+train	477	NC_077173.1	10680	cfbd63d61be7c73717affc9e4f3055f916562098e53cf1b1f746f0902eadda0c	Wufeng Myotis altarium vesiculovirus 1 isolate WFB_YunShu, complete genome
+train	478	NC_077172.1	11434	e81c3e5faf8cdfaef8e8d41d97c10b235213350bff9b99c3f99564f33bf5c54a	Wenzhou Myotis laniger tupavirus 1 isolate YJB_HuaNan, complete genome
+train	479	NC_077171.1	11195	931641ac6c25eba88bf1667e0c903cd9148d0c8a5b8d0b612c0d0ad377f37db8	Wenzhou Rhinolophus pusillus ledantevirus 1 isolate YJB_DanJiao, complete genome
+train	480	NC_077164.1	11712	bd5017603696f338c3b1eb8d8a59620e5e5af086066f8733562ede2a4c4fd873	Aksy-Durug Melophagus sigmavirus strain 13577, complete genome
+train	481	NC_077151.1	14002	63abee724fcd33fa860a8f43b1eac4168555860b26e21d999e63d4d449786589	Cnidium virus 1 isolate SK, complete genome
+train	482	NC_077149.1	13131	d97ecd0557e2e38f12461013cbf97cedebbb24c270f671a06760ef7f5145d4aa	MAG: Apis rhabdovirus 3 isolate Sichuan/2019, complete genome
+train	483	NC_077130.1	10853	7ea456072691723f14ab61e7f3a3e77cd5ad4add08a1b38a508216a724932832	Longquan Niviventer coninga ledantevirus 1, complete genome
+train	484	NC_077129.1	11828	ff048c9f399d452e856941f1cdec07ef0c8b3c7f5c31535f94177f6c6c68845e	Wufeng Rhinolophus pearsonii tupavirus 1, complete genome
+train	485	NC_077123.1	13196	11164927758a1e7edb0a7673cc0cdc8825d323ba0318255202a244bad6038539	MAG: Hangzhou frankliniella intonsa rhabdovirus 1 isolate JM1FY86115, complete genome
+train	486	NC_077047.1	13131	cb4dcd2a46bd60eb29e13a0f38bb7addb14c49a695a01c8ff6f3058e6077b8b4	Kenyan potato cytorhabdovirus isolate 18-1062, complete genome
+train	487	NC_076898.1	13069	0babea1a0b03b5c1d81a80b4d81428c539b340e374c6af5875d265ff8d1612c2	Cucurbit cytorhabdovirus 1 isolate ND4, complete genome
+train	488	NC_076864.1	13736	447d52c6b022219dff69536111371b071d4e8b82badf3bfddc42ceb6619b527e	Paper mulberry mosaic-associated virus isolate SWU, complete genome
+train	489	NC_076842.1	10940	d1e1164abce726a4df907d4fcf479a270f56b0899618966032e25848f4079bd4	Yinshui bat virus isolate 1017, complete genome
+train	490	NC_076841.1	10933	1ae2cb858d3e03ac89997001c780ab8ad9f414af13839c369323291347646a41	Taiyi bat virus isolate 958, complete genome
+train	491	NC_076534.1	11584	0517f58a41a3e73449770a2892d39c6306e4f53a99fd27c1ef08117c35a02955	Anole lyssa-like virus 1 A.allogus/Cuba/2011 RNA, complete genome
+train	492	NC_076532.1	13165	3e672df11f7fc6825aba5397a7988ec2e21e41a7a828ce7ba1ba61f366aae888	Bacopa monnieri virus 2 isolate India, complete genome
+train	493	NC_076531.1	13332	96048c8ccc64f6ebe216a20d310f4cbc9901b08ca058a8e694ec17a74662723c	Bacopa monnieri virus 1 isolate India, complete genome
+train	494	NC_076472.1	14961	4d49330433ff7a18e6678cc3e60ca78529c064d312edd8e1afae544bac3ddc88	Yerba mate virus A isolate Gob. Virasoro, complete genome
+train	495	NC_076415.1	11512	966f3283712f4c787f8f5f5a6f3ec790073d4dd09a3ff6d0b6b5d21a234a9dea	Blanchseco virus isolate TTP-Pool-17, complete genome
+train	496	NC_076938.1	10991	5215579547d71af1723e11db440465cbebcc873be4800e625053d878a78e887f	Matariya virus isolate 09027EGY, complete genome
+train	497	NC_076937.1	10846	371a2fd3a745483c385712bd15aa1178f87a3516710b46e88a9cd0254543ea1c	Burg el Arab virus isolate 09023EGY, complete genome
+train	498	NC_076935.1	10971	986dcc53606239c5c1771e3acd67208cbeb1b1a5cc9c82189f6b2ee7d7c36d58	Kolongo virus isolate 9717RCA, complete genome
+train	499	NC_076933.1	10977	72f718d22c0c8ea60a9977ffd4df972720fce85571a2aa21d4ab1b4f2fdb6743	Nasoule virus isolate 0410RCA, complete genome
+train	500	NC_076932.1	10951	9850e6ce3779413a842aa75b8fc046141388dcbe988abf84b6bc0ecc59ca206d	Sandjimba virus isolate 0408RCA, complete genome
+train	501	NC_076931.1	12432	9bdd0155767483bca8643800411cf846021dc0a70612a1a7779efad0ee9ae01a	Boteke virus isolate 0417RCA, complete genome
+train	502	NC_076510.1	13721	c66a804ac184742948011accc0e2df1c50a0c87b6a700f47aa4d4d059957260f	Sowthistle yellow vein virus isolate HWY65, complete genome
+train	503	NC_076267.1	14043	2fe341dd19f8e11df93a835da0bf7af0569e2bf743ae381e50c801d40de98264	Apple rootstock virus A, complete genome
+train	504	NC_076261.1	15025	9d9756bb0be2543c1908c7f99e81280c72bb5ba95db27d57ab76f288dd51fe97	Hayes Yard virus isolate DPP4816, complete genome
+train	505	NC_076260.1	14932	154023f1a3c2e14251bd78d55fd8ac1840a7d383d9edf3273bd35e2973a2ac02	Puchong virus isolate P5-350 Malaysian, complete genome
+train	506	NC_076239.1	14545	14c075af0a2505db4a344842a090975f0bc9c917fc878342f3e6fac7e156cfae	Cytorhabdovirus fragariarugosus isolate A, complete genome
+train	507	NC_076211.1	11142	3ca0689555746854d8c6aec5972142badff1ac40c1e5500476b5e9372b0229ce	Dillard's Draw virus isolate DDrV-2015, complete genome
+train	508	NC_076210.1	13706	ff94472ba16b404b0cf273f06945a634c486d38bbc30819532c489f067d33978	Chimay rhabdovirus isolate Chimay-1, complete genome
+train	509	NC_076208.1	14814	5326427b3dfac44473901ac4ed45bd00af9419ff304d8b4fb9f85920a5895a16	New Kent County virus isolate RTS126, complete genome
+train	510	NC_076201.1	13841	9b59a0ba0f5dd84e26af17740bb324d41e9d1814300c7603e712d8e3b9824afc	Blacklegged tick rhabdovirus-1 isolate RTS95.16, complete genome
+train	511	NC_076163.1	12792	d885766496a54a159636a4807b896fd191b7192c10a80ae68b547062b1a165b1	Potato yellow dwarf nucleorhabdovirus strain CYDV-constricta, complete genome
+train	512	NC_076024.1	13875	6f2ba1ae6a1c88d6e55929ec70314716db648b5909218693147b1e8dcaf45030	Alfalfa associated nucleorhabdovirus, complete genome
+train	513	NC_076000.1	14432	02f5ce06a278a35277aa26d371f828549bd85c8b65a471b57dae425da2f77e06	Black currant nucleorhabdovirus 1 isolate Veloy, complete genome
+train	514	NC_075304.1	11301	50a07a4e3be14f6276e21a16b0dc6371f637f8578a879d623ff653ca8c8b5344	Culex rhabdo-like virus strain CRVL/Los Angeles, complete genome
+train	515	NC_006942.1	12020	dae696c14a3e9bb9b2620042295cb21af7ae61e170e8bb97cf86a683d3ad0e0c	Taro vein chlorosis virus, complete genome
+train	516	NC_039200.1	11287	dfd4ffc6099fad1df53b847cc422b2e06f053c3dc89e721492f9d9c0e2806af3	Balsa almendravirus, complete genome
+train	517	NC_055567.1	14028	587740ed81eb5aeda7c5fd290450025f2ec50ce303824af74db70e7982084ceb	Strawberry cytorhabdovirus 1 isolate B, complete genome
+train	518	NC_055505.1	12595	e95336f4478baeb1d91234cfb7793f6f2892daf1302718b232fe994da4b3a51a	Yerba mate chlorosis-associated virus isolate Montecarlo, complete genome
+train	519	NC_055504.1	13469	b0c650138ea4070cf63bdf6158400727562cd8f2801ed294d83c396706a2416c	Papaya cytorhabdovirus isolate Los Rios_Ec, complete genome
+train	520	NC_055479.1	12949	f81bd88ad7a2d531feb68f7f086b4d10bdf3e624a94a471223534a144b071b6c	Cabbage cytorhabdovirus 1 strain FERA_050726, complete genome
+train	521	NC_055474.1	11988	9b86a765e4798a8d9de703cc6edc5c292842332f8641398f7a659ffe411ee00a	Taiwan bat lyssavirus isolate TWBLV/TN/2016, complete genome
+train	522	NC_055473.1	13168	c51d24bbf71eb6cdea171a5490cf16d43d3981f82600292f950c7b21324c26fc	Holmes Jungle virus isolate DPP1163, complete genome
+train	523	NC_055466.1	13320	9a534aec9981c93c19a9ac4570f3d10cb329a928be2103fe4b7560d2f1dba1d8	Physostegia chlorotic mottle virus isolate PV-1182, complete genome
+train	524	NC_035132.1	11503	1a60ceebb861ad50cbf2b1b5fbafc73b5e755400c9d66f784c579ac0d09f80ee	Culex rhabdo-like virus strain mosWSB71420, complete genome
+train	525	NC_028234.1	12162	9774700a5c17844923066dc71b66323ddced3819cf77526efa2de66496e179be	Santa barbara virus strain AR775619, complete genome
+train	526	NC_040786.1	12774	1032b0b3dbc8fbbb5d068645a3b681f27b73e3116532baeb87b55ce09cc77a0b	Rice stripe mosaic virus isolate GD-LD, complete genome
+train	527	NC_040669.1	11713	f9a5377832373c63ad14715e705042e5a02fc4fbbfe6a7150b9c81c5058e8b47	Riverside virus 1 strain RISV-Drava 1, complete genome
+train	528	NC_040664.1	11230	6cf817835278d972e051e0c00a43e3874076a85fb6b0b47db3b8d17ae1008464	Zahedan rhabdovirus isolate Ar Teh 157764, complete genome
+train	529	NC_040602.1	10744	b0b413027256d2a66888579ba887dc6a83ad4e1c9d00d16f67da71eef44845bd	Menghai rhabdovirus isolate Menghai, complete genome
+train	530	NC_040599.1	11798	31909d37a17bebd731312d16aa68606936570c49750584d09ace48c59449a9e6	Merida virus isolate MERD-Mex07, complete genome
+train	531	NC_028237.2	14494	6e1fd9c434498055d98fdf22b105f52edcdead3d8257de1966e57696d2fb81db	Alfalfa dwarf virus isolate Manfredi, complete genome
+train	532	NC_030451.1	13434	f159dec8e79ac28c08e11ff83f18e9fa85a8af023767838359794678bc013ed4	Diachasmimorpha longicaudata rhabdovirus isolate UGA, complete genome
+train	533	NC_039021.1	13296	53f03061b7f4f332e0ea643abe331abf5c0b911f713e188002a6a29ffe3082f2	Beatrice Hill virus isolate CSIRO 25, complete genome
+train	534	NC_038286.1	11271	a95fa409fcda95271583e0f1b190168de749fec4efa55620c745604966cc7c66	Piry virus strain BeAn2423, complete genome
+train	535	NC_038281.1	12625	9da68b80310982aac37bc6d76e1b6b8f46c293f6ea9b6a0af39f8ba54440779d	Drosophila melanogaster sigma virus HAP23, complete genome
+train	536	NC_038236.1	11162	cb7aafe721af016743e669138606be1ea11c3eced7a8496e8e103bf6c04af5e5	Vesicular stomatitis Indiana virus strain 98COE, complete genome
+train	537	NC_031955.1	11931	67546a48928dd7e6a3e5b68cf6484e83c0b8609ec64bf32e0c74bd47d410a7ae	Lleida bat lyssavirus isolate RV3208, complete genome
+train	538	NC_028246.1	14627	495789c75b14c83c5c0a62a4c7c7b447aaf68d48104dfcd4e9612fbb7d9f2b58	Adelaide River virus isolate DPP61, complete genome
+train	539	NC_028244.1	12706	2c0127a4dcfbf05bef2a9dde7e228e03ca6193a64b8208a77404f66d2b72334e	Barley yellow striate mosaic virus strain Hebei, complete genome
+train	540	NC_028241.1	14478	60dbed07bf95e0bd2749e35ac1409a32f3e34b91c857278ef18a1e0acb3bd012	Yata virus isolate DakArB 2181, complete genome
+train	541	NC_028239.1	16133	0b7f6da73d59d67117311c65554840e886ad8271f86924db016201881fa7e6e7	Koolpinyah virus isolate DPP819, complete genome
+train	542	NC_028232.1	11214	842bde2a7ad12f40ae8e0fcc7ae7a0882baac63bd3845cb0b42e63456009aff1	Walkabout Creek virus isolate CS1056, complete genome
+train	543	NC_028230.1	12020	200fe11cc0a41839e26e966da01ba9484b18ad8c4a1fb7bae56e5537c690aeaa	Inhangapi virus strain BEAR177325, complete genome
+heldout	0	NC_076968.1	127227	e300b07637d950583454c89651bc60f140ed12b9237eee41b548616a0939110b	Macropodid alphaherpesvirus 4 strain V3116/09, complete genome
+heldout	1	NC_076967.1	133999	0574789247d28ec7a2938a406e8dce97b0e565412c44687c4486bdf698667096	Colobine gammaherpesvirus 1, complete genome
+heldout	2	NC_076963.1	166590	4664668fa277a5912f07bbf2982957967e9c32cf37491e70d849ee56ec06058e	Macaca arctoides gammaherpesvirus 1, complete genome
+heldout	3	NC_076513.1	141859	3957f2ab47395ad55e570bd04de051852f7998167f7576d6969dcdef555e3d62	Macropodid alphaherpesvirus 2 strain V3077/08, complete genome
+heldout	4	NC_076512.1	131245	1d305c9df0fb9ea7638eea33a29d24dfc2c3ef6cbc49819739c92834b2b901bd	Bovine alphaherpesvirus 2 strain C1Z FZR, complete genome
+heldout	5	NC_075725.1	230408	33e6977805cad43874559e8d1df3e19a91a30a0140c8f323b882e20912ad1ff6	Murid herpesvirus 1 strain Smith, complete genome
+heldout	6	NC_075417.1	223083	120833c85c57b1a88d745f47f37c8d1a134c52c71817a37691f16595ee7f8abd	Mandrillus leucophaeus cytomegalovirus isolate OCOM6-2, complete genome
+heldout	7	NC_063268.1	134896	e3c32a4cd4fe7231f2aca981dfd370cfae9289be3f7d6fa2d3caeb8b2211399c	Bovine herpesvirus type 1.1 isolate NVSL challenge 97-11, complete genome
+heldout	8	NC_055141.1	129492	88039c9dd99bf82712e286e205dd00443455f19380ac04735d2ecfe35e313481	Macaca nemestrina rhadinovirus 2 strain J97167, complete genome
+heldout	9	NC_007016.1	131217	fa841a04fc4999d00dab180e2f3cdc9913b7dbe837d8f29ec834a168c2d1c8f5	Macaca fuscata rhadinovirus, complete genome
+heldout	10	NC_019559.2	202949	9f366f3548472af64355c26622c78de6bf69f478977a285acd3f977865960022	Murid herpesvirus 8 isolate England, complete genome
+heldout	11	NC_040539.1	147790	d8d5fb351b121c40a142b0e7599b43f48417d2efae7f2600694a714a834c430a	Rhinolophus gammaherpesvirus 1 BV1 DNA, complete genome
+heldout	12	NC_009333.1	137969	8567b8e76fade0e376ad4a08ea579d90ba2afb14498c5449b57e3bc72769fa76	Human herpesvirus 8 strain GK18, complete genome
+heldout	13	NC_005261.3	138390	7b2533bcbbcaf577d5918eb2373040e45415652b2485c52b3ee5483cb6881701	Bovine herpesvirus 5 strain SV507/99, complete genome
+heldout	14	NC_035117.1	167212	39eab0b2c51e58c70e6f8bd00961540db65134e411dd2943fa3b0df547697f67	Common bottlenose dolphin gammaherpesvirus 1 strain Sarasota, complete genome
+heldout	15	NC_033620.1	173861	21f3bacd3e325df8886851641534c81d23b6a98180103bdc458648138549964c	Murine roseolovirus isolate YOK1, complete genome
+heldout	16	NC_030200.1	137448	35a63ae4dd4875ad15479d6da1681f234162012aa31a468a76bdf80ceee2a413	Macaca nemestrina herpesvirus 7, complete genome
+heldout	17	NC_029132.1	140122	c295d69d703e1ba0a5908c66ed03171c4c3114b934d1f32856c2010de5344500	Macropodid herpesvirus 1 isolate MaHV1.3076/08, complete genome
+heldout	18	NC_027916.2	160358	59047b86442509ed4189cb9d55c7a4c561417636658ae50986a2d0a28f3d2f0d	Testudinid herpesvirus 3 strain 1976, complete genome
+heldout	19	NC_001806.2	152222	eda52571f8b2bbe6075beb56865caac98430997e54bb7692cec8a9a79fbe2f8d	Human herpesvirus 1 strain 17, complete genome
+heldout	20	NC_024450.1	204054	73278366e3ff69ecb5b75439a3ee9fdd9608e14317e57f915ab67260300673d2	Falconid herpesvirus 1 strain S-18, complete genome
+heldout	21	NC_024382.1	137090	d219b0814ccaf7de6b50241f46813368018396470d7bdda34bd8e532a02630b6	Alcelaphine herpesvirus 2 isolate topi-AlHV-2, complete genome
+heldout	22	NC_024306.1	149459	232bf3f04904cbcf6829eb931abc8cdc9c5038d1ead5f06e08685a55a72b0146	Fruit bat alphaherpesvirus 1 DNA, complete genome
+heldout	23	NC_024303.1	144898	7023941d6ea059a48150018c9d82ad08de2b3035b7bbb7f4965a0be792d4af79	Bovine herpesvirus 6 isolate Pennsylvania 47, complete genome
+heldout	24	NC_023677.1	153158	2c723511ea42d254288cb723b82ef0ace9ae7246ae3fa4ff431c5ab40812a6e5	Chimpanzee alpha-1 herpesvirus strain 105640, complete genome
+heldout	25	NC_022233.1	128367	c55aa0d100bbca56a03f4c7ab3896f103cbc912e7927f9d1c0c06f40c1ab26d7	Porcine cytomegalovirus strain BJ09, complete genome
+heldout	26	NC_016448.1	196691	0c33956c6b2daf92f5c418f47ee801f3a752ff4d2288d55a8df47d9b022620f9	Saimiriine herpesvirus 4 strain SqSHV, complete genome
+heldout	27	NC_016447.1	219474	04a3f64b01f58fd8d5d53658640bfc7cb9209b9895d2301665a7b56641282e39	Aotine herpesvirus 1 strain S34E, complete genome
+heldout	28	NC_014567.1	156742	568ab60b4232b7790d3e7aa5eb5a3b7b73640a82d6488496376815fa4f1e7edd	Saimiriine herpesvirus 1, complete genome
+heldout	29	NC_006273.2	235646	8eba1d58f74ea86047702e858efaf2d5856ab7e109936d03cec5d954124496d5	Human herpesvirus 5 strain Merlin, complete genome
+heldout	30	NC_001826.2	119451	6b2de9b2a90259e45788ff21f308e2cffef67cc08f04e6de703c415122088dd7	Murine herpesvirus 68 strain WUMS, complete genome
+heldout	31	NC_009334.1	172764	21f49597732d96155e3a9b663f70e0b1da6b544f6de7879d014a262f629002f5	Human herpesvirus 4, complete genome
+heldout	32	NC_007605.1	171823	38f5d42e1662f853f2cf2fa583f5d43e03609cea48e9a4fb21551216ae4e4fd6	Human gammaherpesvirus 4, complete genome
+heldout	33	NC_001716.2	153080	4732def15f22f96019634344ba3d1e54dcb489598e6cd6cfa9fdf10a617e8221	Human herpesvirus 7, complete genome
+heldout	34	NC_004367.1	149696	d7497ffb85dad3ff095531685ad84566f0e84fb99a1357fb12850f040094b42a	Callitrichine herpesvirus 3 strain CJ0149, complete genome
+heldout	35	NC_004065.1	230278	821d29b9aaaa8c578fa295c8ff5fa2dce0e26d8aa37bd4196465e40bbc50da5f	Murid herpesvirus 1, complete genome
+heldout	36	NC_002641.1	159160	599bd5fff9d88cadb42262df60bffd8cd53ec9143965ecf7f9408d151368bd4a	Meleagrid herpesvirus 1, complete genome
+heldout	37	NC_002531.1	130608	122defae656c9d4f28ab6cfedaf0aff27696ada380f1bad492f4ee4a5a6b6661	Alcelaphine herpesvirus 1, complete genome
+heldout	38	NC_000898.1	162114	2174bca343e42182575da29d55ff8bc4f6834bae41aa81bbac1bf66bbb0332fa	Human herpesvirus 6B, complete genome
+heldout	39	NC_055231.1	213743	b19e7f20e65b456b242d600265ffe834f90bed6f78ec0570d5d9e2c616bf13b9	Orthopoxvirus Abatino, complete genome
+heldout	40	NC_035468.1	204055	300e156758397a8f5400948072f6e3106f741cc334c09edf3e773ca1c556a3b6	Murmansk poxvirus strain LEIV-11411, complete genome
+heldout	41	NC_030656.1	133492	8bac3b201d6f5bb68e5645d3ce6f520f3622587e2f6467d2d7e1d34e6a65eff2	Pteropox virus strain Australia, complete genome
+heldout	42	NC_037656.1	127879	b8b6791929b6dd434ae611d4ac9bc5c23e6d8c9235dd89bfd3755a7a37abc9b7	Sea otter poxvirus strain ELK, complete genome
+heldout	43	NC_035460.1	176688	1202ab73b01ed574db7f348cb05f805be8f77f2527afaff8ef18ee3fb90505c8	Eptesipox virus strain Washington, complete genome
+heldout	44	NC_035188.1	127941	99ed92a12f922a8ec310257b18891ace277278fd0d69a2414b70284ef5ad3c1c	Seal parapoxvirus isolate AFK76s1, complete genome
+heldout	45	NC_027707.1	241564	548f2cdf3253b434dcb6eeedb160077038d85189dcb10cf009339139d8cb0ba8	Salmon gill poxvirus, complete genome
+heldout	46	NC_025963.1	139981	2d5475dfdf45003c8a9f02a0956d5d5e97e433be0d1fae799122ab8a7c2dc608	Parapoxvirus red deer/HL953 strain HL953, complete genome
+heldout	47	NC_021247.1	228750	fba9d5a3a736cf77105cfc11313322580fc684344e8ff54a44b06e50bca5760d	Adoxophyes honmai enomopoxvirus 'L', complete genome
+heldout	48	NC_021246.1	281182	0bf71e247aaf1ceaf2c5a6e2b65a9b4fd0b9f0f15035d7cbb9fada0ab7810b26	Mythimna separata entomopoxvirus 'L', complete genome
+heldout	49	NC_005337.1	134431	5a71d16c082b20180ddd201711a72418d954cd3107acd99c841b0f3e178dbe10	Bovine papular stomatitis virus, complete genome
+heldout	50	NC_004003.1	149599	0eac18ae684433fa94687d0482bae3ed979674e80aac56bd710d7a96e0de1d3c	Goatpox virus Pellor, complete genome
+heldout	51	NC_032111.1	163005	4078f20b92e6e36874ed6110dfe161f04a6381e6284756e694c5c95b684834f7	BeAn 58058 virus, complete genome
+heldout	52	NC_027213.1	214699	de462599914eb5715d88bba6c702195bd8568861650d5c36b1f9edbbb373d2e4	Raccoonpox virus, complete genome
+heldout	53	NC_003663.2	224499	3c4d85f689d16050aa951c6e35c731f6f9fd21e25928979f3c4dff33a6b5da8c	Cowpox virus, complete genome
+heldout	54	NC_004105.1	209771	4626ad796f09251dddf6a2ed7869bb6bc8ce41df56b3e445dad13cadf0fe99d9	Ectromelia virus, complete genome
+heldout	55	NC_003391.1	205719	6060a7e0cd76b7f6ec15f887800e46441c1e1d84010c496a30e8c2263d9a7cdf	Camelpox virus, complete genome
+heldout	56	NC_001611.1	185578	1fd386748d6dc04be06a9d495ecbe91ceb622e69b7c6a795b9bbd42c7e6589d1	Variola virus, complete genome
+heldout	57	NC_044935.1	34094	66107147c817ffc57b1881051a1a1b1ea39ad3954f0ecf0dd4a538b2772860ed	Porcine adenovirus 3 strain 6618, complete genome
+heldout	58	NC_075965.1	31743	da0e59c5f71cb3ab6d0afc444b919266ce0dd20f7933cdd8b89d9af15437ff5b	Porcine mastadenovirus B isolate HNU1, complete genome
+heldout	59	NC_022613.1	43686	07caba9e47388164da8e369fc4b35f98790f844cfab27901862646c186e687d7	Turkey adenovirus 5 isolate 1277BT, complete genome
+heldout	60	NC_022612.1	42940	16646f48608128b6a5f7ed6b3717ceb2f4ef388b6d2edba87f9ba3c3d2db9dd4	Turkey adenovirus 4 isolate TNI1, complete genome
+heldout	61	NC_014564.2	45413	de09f5718d642df1e1e611e4a7575021c7f2f36e285516d2ecec7ddb9f4b895b	Turkey adenovirus 1, complete genome
+heldout	62	NC_035619.1	30620	e4238616c267e2e5a557ecdba8e1356c1b69ddd7f8c05247117b463d79be4752	Odocoileus adenovirus 1, complete genome
+heldout	63	NC_032105.1	33562	b6568087e988e0dd0e713ba5d969bf8f3a03a38dab5d3ad3fcda451eccb2c101	Simian mastadenovirus WIV19, complete genome
+heldout	64	NC_030792.1	32690	de4faec31b18767544dc5f61423d5f579787827898055b6c3fd857abe55f903b	Equine adenovirus 1 strain M1, complete genome
+heldout	65	NC_028113.1	35685	9ef4aeebede7cb9f6328986977a291ab90e1945793d1236392a8c1e11f8130b6	Simian adenovirus 8 strain P-5, complete genome
+heldout	66	NC_028107.1	34064	f9ffdb35a39310181640ef0eebb161d675b1484759c82a5c0a2d6cf5250876ed	Simian adenovirus 19 strain AA153, complete genome
+heldout	67	NC_028105.1	35159	1d6585bee3b7dfcffcfff2b5b639c9d06629350b6c55ab6a46dfa6d8a22c6324	Simian adenovirus 16 strain C-8, complete genome
+heldout	68	NC_028103.1	32939	f252f924dd04834d21bf4c45db7a58520eb95d912b621a8f743dc8e4a825e28e	Simian adenovirus 13 strain P-9, complete genome
+heldout	69	NC_027705.1	33090	c04ff3746cde98816dc21ddeed31004b3d3d93ace024cd1e633f55f987dd6aba	Equine adenovirus 2 isolate EAdV2.385/75.9, complete genome
+heldout	70	NC_025678.1	32661	14113811c303c96f27af677e4c309d6a7bf797c11908ca5a59d2297334054e42	Simian adenovirus DM-2014 isolate 23336, complete genome
+heldout	71	NC_024684.1	32965	ca22efadd17f9eefb5b4d1b1d4bb63239949082ada19dd161fbba7ad321dac4e	Lizard adenovirus 2 isolate 23-06, complete genome
+heldout	72	NC_022266.1	31967	3f4f199f3af265fa04a3bc24effa6d674ff0f4a0e8e43a53309bfa55d1bb8be9	Simian adenovirus 18, complete genome
+heldout	73	NC_020485.1	34302	f309f27f71a37bdbef7a7a0dbf2cfa9ac28524a372a6e01184f2a4b8863ce76b	Simian adenovirus 20 strain ATCC VR-541, complete genome
+heldout	74	NC_017825.1	36711	9fad83bc8a10fc8f4844da2fee3bd561d270f3805d3fe8dd5eca5e9a03252048	Chimpanzee adenovirus Y25, complete genome
+heldout	75	NC_015455.1	26284	6311d0d1e89ec20ccea82b4d4bd34ce3721cfb5e58e3546c96bf2f9e7141a3ee	Raptor adenovirus A, complete genome
+heldout	76	NC_015225.1	35499	fa1ff79245b77c90133c2304dae736291967f522838328b59313e53994a3169b	Simian adenovirus 49, complete genome
+heldout	77	NC_014899.1	35203	1ba93fa71fd01ba2d75cae13d10afdc42f6872e5fbfa0bcdeaada061dbd9ad8b	Murine adenovirus 2, complete genome
+heldout	78	NC_012959.1	34920	76602ddc34096f429966a856142af6c2f8d0238dfe2ffaaeb3ef85cc91ad3ad9	Human adenovirus 54, complete genome
+heldout	79	NC_012584.1	30570	ee4f4786396071cdeaa6e62c18b86690a5ee7074d6b4352f698195de25c75285	Murine adenovirus 3, complete genome
+heldout	80	NC_011202.1	34794	84f79db201e21114e08cdb8423ab0b4d616b5c27b7737caf3c0a300d65ec9da4	Human adenovirus B2, complete genome
+heldout	81	NC_011203.1	35343	fac91b7ed57a74e6b8ea489a4a7f147741ebad9b321d20ea415df2d1373a256c	Human adenovirus B1, complete genome
+heldout	82	NC_010956.1	35083	bbd457b4290fb414b574a2572af9822362131ae6191773c4baa10fa31aab9532	Human adenovirus D, complete genome
+heldout	83	NC_006879.1	34450	af9719aa6113444b676e96b35c2cc20f8557d1f46ae7cdd33cee91db4080a720	Simian adenovirus 1, complete genome
+heldout	84	NC_003266.2	35994	43b9f4ad90ea0539ef6012dc69dfeef4bdbfe125eb3e42a09822f19d12a06a85	Human adenovirus E, complete genome
+heldout	85	NC_006144.1	34246	d10c24cc68f32d38abbaf74426f660848d92824b689b9874602730085f7ae7ec	Simian adenovirus 3, complete genome
+heldout	86	NC_002685.2	31301	63d5f7351766aaa4874e6e6a2c38e5e9b71e0cba0971391ade1de5060b1a2800	Bovine adenovirus D, complete genome
+heldout	87	NC_002702.1	32621	83702594ba93dc8682c8d8d256f1f3f50ed1070e2353f3b48938f6c3479b87fa	Porcine adenovirus 5, complete genome
+heldout	88	NC_002513.1	33034	af39c19a2896efe7826e04dbf421568b4e6849a3bc8c245c73677b1fdf54a3e7	Bovine adenovirus type 2, complete genome
+heldout	89	NC_002501.1	26163	5915f0023200303a68ac6270309e3930ea3784e1b6fce33830c546d1d1cc6485	Frog adenovirus 1, complete genome
+heldout	90	NC_001876.1	34446	f124e4e99d5b3609f7485bd142e6328b1e20b1ef273d1d75834b37eb86db3056	Bovine adenovirus 3 complete genome
+heldout	91	NC_001734.1	30536	5ccbce25cd834b39561a1609fc5724e7f2d7f09b1e71888f402bf73cad51051e	Canine adenovirus, complete genome
+heldout	92	NC_001460.1	34125	ecc504ad1d508947fd47d04150045f283d1330cb67c66a9de0263368fa76eec7	Human adenovirus A, complete genome
+heldout	93	NC_001454.1	34214	468cff883794f53492261e3ca04945bc7264948d56d2e24a7edd651f29e80a3f	Human adenovirus F, complete genome
+heldout	94	NC_000942.1	30944	d412d55f002652cd88ea6c4c115fbb702ca5c3fd99e48d4d0b409eabd78c1477	Murine adenovirus A, complete genome
+heldout	95	NC_020074.1	30024	76035010e678690c7e17a2862efaef0b2adb730642988f546525e09eb46bab86	Bovine adenovirus 6 strain 671130, complete genome
+heldout	96	AC_000191.1	34185	92eeff4d56875cb3ca34e637f4c97875dd1c8b93d295401a178aa0cf5607a506	Bovine adenovirus A, complete genome
+heldout	97	AC_000189.1	34094	6c5edccd7664a0905e9fe3c4ebb17ab0b8a0fd9fad0c57cc63a834f7cbb0cf64	Porcine adenovirus 3, complete genome
+heldout	98	AC_000020.1	31323	7c438b2e067d64b22476efe64df96e60f0c150205852d081a7654d5215b292b3	Canine adenovirus type 2, complete genome
+heldout	99	AC_000019.1	34794	a0106f81fe64fd5f9f9d729d1f0c455ecac2ba23115aab9dccf2b5466801ee1e	Human adenovirus type 35, complete genome
+heldout	100	AC_000018.1	35514	865895ab70c96166839cb6c5492c30eb772dbd312eb40fcfcb2cc80a20453f6f	Human adenovirus type 7, complete genome
+heldout	101	AC_000017.1	36001	1d9344325d54f22611cd06b492189a393387289df2ed52f20b207860e775f2e7	Human adenovirus type 1, complete genome
+heldout	102	AC_000016.1	26263	42c22653ff9b4b816d28b3beceb4f0acecd3cedb5df0a8218f9b132bfc386cb7	Turkey adenovirus A, complete genome
+heldout	103	AC_000012.1	30944	d412d55f002652cd88ea6c4c115fbb702ca5c3fd99e48d4d0b409eabd78c1477	Murine adenovirus A, complete genome
+heldout	104	AC_000011.1	36519	d174e73b1c9e8d933211c83640457ebf6d96b7160471862a08b45eaaddd06049	Simian adenovirus 25, complete genome
+heldout	105	AC_000010.1	35524	8937fbb20eaf36cf3e627c05a33e98f6ea9521a274fcec501f34b65723933eed	Simian adenovirus 21, complete genome
+heldout	106	NC_076947.1	8359	e52bc42b087b7ba97cef9d7b3c6f84fa9f2089d9530f849a1882fdb1f71e9fa5	Equine infectious anemia virus clone pSPEIAV19, complete genome
+heldout	107	NC_039026.1	12957	25658c4e2c3f6b88877b73290b0a67f3ed753dd100fcb7211a09cec4d26e919f	Japanese macaque simian foamy virus proviral DNA, complete genome, clone: JM356
+heldout	108	NC_031326.1	8126	c8a25906ae1bcab22a7cd859f108bac73f04e99073c12fc4a29255206221d297	Simian retrovirus 8 strain SRV8/SUZ/2012, complete genome
+heldout	109	NC_023153.1	6996	23fad423e98f3c18f8c11d08a29dc0f65e78db494c980d86119e46d7e399cc11	Citrus endogenous pararetrovirus clone CB16-3, complete genome
+heldout	110	NC_022518.1	9472	cc0723e25430a9f93d50bce581f5a59eb566a1c0c3fcdec6c2fe15c535be9db4	Human endogenous retrovirus K113 complete genome
+heldout	111	NC_015116.1	7489	0e9f24f9a43245e6ad01581a0bafe1329ee931a6d1c143a0089bcc6226c365cf	Avian leukemia virus isolate SCDY1, complete genome
+heldout	112	NC_014474.1	8126	4accf0eaa7c7940c90c9cf614ae28fbbc15c93ed62c13c314bbad81b533778dd	Simian retrovirus 4 strain SRV4/TEX/2009/V1, complete genome
+heldout	113	NC_011800.1	8791	b8f8e11d017bc0c5e6872923d19655516bf5d126892860e7022976740b67f543	Human T-lymphotropic virus 4, complete genome
+heldout	114	NC_011546.1	8913	679cbb3c64d1a708cb7b45dcddc159750be7386ce32f44feda0245d8bb242d1c	Simian T-cell lymphotropic virus 6 strain Cmo8699AB, complete genome
+heldout	115	NC_010955.1	10207	7823c9bce226b4f18445dd2668426ff0a8fab2ac15261172467ed39c6e3ed8b4	Xenopus laevis endogenous retrovirus Xen1, complete genome
+heldout	116	NC_010820.1	13111	c310223921a5460c9a24f4b0b1f4d2d9d81f9460bd0b5f980182205328dc57f6	Simian foamy virus 3, complete genome
+heldout	117	NC_006934.1	8295	43ec47a63751e43367dd610afae19ad64a2635e265514e7a2b473ec2a3a67743	Reticuloendotheliosis virus strain HA9901 from China, complete genome
+heldout	118	NC_005947.1	4302	194ee2e1cc3d4400db023dfb3325ba45c9d79b5858091d5a3e976479b40f580a	Avian endogenous retrovirus EAV-HP, complete genome
+heldout	119	NC_004455.1	9518	1616f6abe322e8cddaa7ac0a505a5ceb0d08f1f4ac885bfaefde3e30c4f9e9d8	Simian immunodeficiency virus 2 isolate SIVmnd-2, complete genome
+heldout	120	NC_003059.1	8072	3e3dcbc9381890ab04976570cd42faea53799372942dae1753dd693cb6089520	Porcine endogenous retrovirus E, complete genome
+heldout	121	NC_002201.1	12035	a957515655c774e024d3c5ff59babb11e90db56600446bf2cd8792e4d1d0ec67	Equine foamy virus, complete genome
+heldout	122	NC_001866.1	3392	d53f77c061ea58ed48a59c972fed780d465bcd2ae2e0faf7667bdd45675c44e2	Avian myelocytomatosis virus, complete genome
+heldout	123	NC_001831.1	12002	64c4c523aa2fb0d7131573edf52dc13a67cac143d714508b60cf399986b8f58a	Bovine foamy virus, complete genome
+heldout	124	NC_001815.1	8855	445c20bb8d73efc3cce5bbe4470fa68528718afe6abc544a82696907e42fae45	Simian T-lymphotropic virus 2, complete genome
+heldout	125	NC_001802.1	9181	0cfba8731832840b1328eac809832dc2b51586d242b5236887f35ae0ae855ea6	Human immunodeficiency virus 1, complete genome
+heldout	126	NC_001722.1	10359	63f5981431b47f27d5b8e58d04469368412e72f379c75b0a6c19d5ce0842a246	Human immunodeficiency virus 2, complete genome
+heldout	127	NC_001702.1	8135	a26d0bf176210f55a9a0c1066bc88f839e5f83731ad7dd73c529bf57eac72a2d	Murine type C retrovirus, complete genome
+heldout	128	NC_001550.1	8557	f9ed31bb41c37aee6b9e7b060015b2cde979b9ce9b1b6dcd6e924ada65c3a6a7	Mason-Pfizer monkey virus, complete genome
+heldout	129	NC_001549.1	9623	e61285f3a8951572bd2a6c19f358e26547c1183a34c55e2692abc2a84be422ca	Simian immunodeficiency virus, complete genome
+heldout	130	NC_001506.1	3811	5a9dc6627fa1c7dbc7b72805595838d91b5584178755d23c20158739c648de1b	Murine osteosarcoma virus, complete genome
+heldout	131	NC_001452.1	9202	9797b53e56392ed186bae7fb630add2babc73515b88efe658e8c56732eece2ee	Visna/Maedi virus strain kv1772, complete genome
+heldout	132	NC_001436.1	8507	ec010a951cfbcbc6d5b28b6ed87740ced4a354990a5c000846236c7f0516f474	Human T-lymphotropic virus 1, complete genome
+heldout	133	NC_001414.1	8419	8637ecf05a8929977d794294394660eec1fa23e93bbcc03e63fe4fc15b5ffc5e	Bovine leukemia virus, complete genome
+heldout	134	NC_001408.1	7286	6280505d384d57e26d0bb3d9b59439dc78c3f84a92c8f39f4fd34dcb72fe7d18	Avian leukosis virus - RSA, complete genome
+heldout	135	NC_001403.1	4788	497440074abc4b7d26c4ef458dfdb1a10de23c4f838a9b81c95b0c9f5c1fa877	Fujinami sarcoma virus, complete genome
+heldout	136	NC_001402.1	2630	38ead13aa6512f0d7a2a87b868ea3133df5e878d6c378d86d4d3f39318353071	Avian carcinoma virus, complete genome
+heldout	137	NC_046965.1	28539	8da03fbb160dc8b067b003beb8828de5003a269c65f5ff5893bc1f0d00e1e239	Canada goose coronavirus strain Cambridge_Bay_2017, complete genome
+heldout	138	NC_018871.1	28494	e02e5794235a00e89b2b0b2aa2bac54d8eb860216ea1fe3f9dcabe2f235bafa3	Rousettus bat coronavirus HKU10, complete genome
+heldout	139	NC_016996.1	26223	668ec5d29356cb68bdc4ed2ab0dc2e1f1a2d70ec0aa84b831e7af84af6b86fd8	Common moorhen coronavirus HKU21, complete genome
+heldout	140	NC_010438.1	28773	3960f4e04569b60502cbe8ca27b0b3677c82a8c747087e5ff3f1a2857f6fad1a	Miniopterus bat coronavirus HKU8, complete genome
+heldout	141	NC_009988.1	27165	f3e6c8a41e083ea14c9ec38d5130b5d7083198c58ed63ddc7b26cb0a4be44e7d	Rhinolophus bat coronavirus HKU2, complete genome
+heldout	142	NC_005831.2	27553	4b9575bdf29efad9ffcb47d619c0826e4ce73952def3c8348598f0a28f2480c3	Human Coronavirus NL63, complete genome
+heldout	143	NC_039208.1	25425	d0c8c60f3d3125c07852e282c41661d0b5edfa8b51926ec9179dc17f93038ac5	Porcine coronavirus HKU15 strain HKU15-155, complete genome
+heldout	144	NC_016991.1	26041	a69878743606303ab3c25689b22d249bcad9813b96d4d84e256cc14cfd91304c	White-eye coronavirus HKU16, complete genome
+heldout	145	NC_002645.1	27317	821ecce89a651aa7a8b01bb005784a3e77d8277c9133e1acce24ec7285e3cc68	Human coronavirus 229E, complete genome
+heldout	146	NC_009021.1	29114	b3ee3e2f8b433c2cfb5b78baef9d7dae8f52ba9e2bd1ee4650978410a651531f	Rousettus bat coronavirus HKU9, complete genome
+heldout	147	NC_006577.2	29926	ccbaae98f8b645a07bd1409fe9dcd8ee9b1352d5562a914ab5652c0abda9bd41	Human coronavirus HKU1, complete genome
+heldout	148	NC_001846.1	31357	e2f1dad9e270a562e84430c8638587b8e6bbc98886ffd3492c8afff9ecb09b9c	Murine hepatitis virus strain MHV-A59 C12 mutant, complete genome
+heldout	149	AC_000192.1	31526	5d3d894fbf5f356103ac2155d272ee358177c1f8493229f7c3a75cb8442afee4	Murine hepatitis virus strain JHM, complete genome
+heldout	150	NC_003045.1	31028	db4bb4097b948e9e2b04946150e7e5462df9c614e865e8573119cf9592184606	Bovine coronavirus isolate BCoV-ENT, complete genome
+heldout	151	NC_048217.1	31335	e0f199b6d9a4cbc9f0c90148a6970d2d06ff33cb87655e0687ec66e6d4aa5348	Murine hepatitis virus strain A59, complete genome
+heldout	152	NC_006213.1	30741	c57a384172da364a10450fe7c5da66b6c8ab5da808baa297789d5797a65a237f	Human coronavirus OC43 strain ATCC VR-759, complete genome
+heldout	153	NC_030886.1	30161	b9df6f9d2455ec23a69193ed4eb3005329b5b88f789a8a0b9c24cfa9b50cddcf	Rousettus bat coronavirus isolate GCCDC1 356, complete genome
+heldout	154	NC_045512.2	29903	7d5621cd3b3e498d0c27fcca9d3d3c5168c7f3d3f9776f3005c7011bd90068ca	Severe acute respiratory syndrome coronavirus 2 isolate Wuhan-Hu-1, complete genome
+heldout	155	NC_028811.1	27935	2071ccf223f5553b81b28b78352b23245848cded4513bf9dc99c4610151364ed	BtMr-AlphaCoV/SAX2011, complete genome
+heldout	156	NC_023760.1	28941	f3adcfa1f310e34cc83fed7af2236526b31ab0685043c43073b0e091519b30b0	Mink coronavirus strain WD1127, complete genome
+heldout	157	NC_010800.1	27657	92e95af9aafad68371047b8b4edc98af2085fd7efb6323bdcc29c09dd72b2e0d	Turkey coronavirus, complete genome
+heldout	158	NC_003436.1	28033	c0f0cb07e1118032ae0b846da2d33ecc959c9309f2772c2e22f496fc94737af6	Porcine epidemic diarrhea virus, complete genome
+heldout	159	NC_001451.1	27608	62cc7bdb5e869028b27f7ff47c2db4ca6b4ee743ad84e3e523d2f787eb2c800b	Avian infectious bronchitis virus, complete genome
+heldout	160	NC_077026.1	11880	1148cad5665cf13738c2b86133cc70ae3e982d58264b2167db014d17917f0d3c	Phocoena pestivirus isolate NS170385, complete genome
+heldout	161	NC_076032.1	12284	d1f9849abb69cd294f2026d63dede2534a38a83da803c0b35d45edb7629c79bb	Bovine viral diarrhea virus 2 strain XJ-04, complete genome
+heldout	162	NC_040815.1	8684	9a053a69f4f2bc2ebf9ec1e8602dd7550f89fed9697b9a7956108d1ab34401cf	Hepacivirus P isolate RHV-GS2015, complete genome
+heldout	163	NC_038432.1	8880	f57b1145380342e1c1e7c9925de33f993af83770ee75dd8a0254f49d91bc8bc5	Hepacivirus N, complete genome
+heldout	164	NC_038430.1	9609	9e6379cb7d474642f9ead4df799e406e4faa06cb520aced2182b5509745e609a	Hepacivirus K, complete genome
+heldout	165	NC_038428.1	8883	49f88da4d417507054140c7b2777440ac6be574db251c2b5020981c45062163e	Hepacivirus I, complete genome
+heldout	166	NC_038427.1	9188	3dd2f06d90e60746bc14933221aa7b16bf3222549e8e3a532956ab6b9aaa3221	Hepacivirus F, complete genome
+heldout	167	NC_031916.1	8916	100b14fa31131e91e56ad54454c927d4df67ef005c042302982d5f187e91b03a	Hepacivirus L, complete genome
+heldout	168	NC_001475.2	10707	c7c9b73041190ef8cc9d62f3084f78ee9d4e5b640fd3a2c05fbc5078c75d7435	Dengue virus 3, complete genome
+heldout	169	NC_001474.2	10723	13644cf45a8905f552d9f1bed2bf75464ee08d3e82b377ccdb254e97a231675c	Dengue virus 2, complete genome
+heldout	170	NC_002640.1	10649	79cacf69f574ea2da5fb7b48f1efcc7e99321d913a778fd1fe9ee1492203effe	Dengue virus 4, complete genome
+heldout	171	NC_040776.1	10794	f333f888d6ab3bafb65094d98bdadf77c6eb969d660bccd4016393e8d04e2d15	Rocio virus strain SPH 34675, complete genome
+heldout	172	NC_040610.1	10804	e9db6d59dd33ec55c98a0081f8e0cbea45c3e5e5c614db5c622fbd49c78260c3	Nanay virus strain PRD316/PER/09, complete genome
+heldout	173	NC_034007.1	10131	af5c87cda12204da2526eb537f0555d1036276d71573a761f651f0209a676e88	Phnom Penh bat virus strain 30834_A38, complete genome
+heldout	174	NC_027817.1	10893	064ab3054db367e16183c9d5dbf63659a9059dcc2337fb5d299f8d1db1533fc7	Parramatta River virus isolate 92-B115745, complete genome
+heldout	175	NC_009028.2	10755	1afd0dc297a6a63a8247ca60c21091d29a8eca2bcaf84f6802e77057d0ef6b15	Ilheus virus, complete genome
+heldout	176	NC_012932.1	11064	44901b0d41712cd3a848b7f96a2b7b51ebe02091c47ffac4abbf2746af9de805	Aedes flavivirus genomic RNA, complete genome, strain: Narita-21
+heldout	177	NC_005064.1	11375	aa2b4a727ce6c18d991b74b57c20cc7259942da337cb5f34a26320ef07bd697b	Kamiti River virus, complete genome
+heldout	178	NC_008719.1	10793	acd24160d004f65dcabf9d9ce21f42dcd37a9f1fa882fcdff6024e3b2fd520ec	Sepik virus, complete genome
+heldout	179	NC_005062.1	10787	829953cd72a64f6f3cfffbf589f01dad60f2a503b5aa58500a99982abadc153c	Omsk hemorrhagic fever virus, complete genome
+heldout	180	NC_004119.1	10690	1cbcd4688b72e007fd6f8adfe3ba17eab1c5225c4d37cd524abb575d548c51f6	Montana myotis leukoencephalitis virus, complete genome
+heldout	181	NC_003690.1	10943	f9c45121d7a6605283beca7f5021c37e383b9fb32a0c9b9f6e01f92153a4520f	Langat virus, complete genome
+heldout	182	NC_003635.1	10600	c7ae92aa5c12fc7203b9e0108238cde8bfdb35a9d2483472065d41dab0a1b78d	Modoc virus, complete genome
+heldout	183	NC_001809.1	10871	464f8a03944cbd0dbda68e7a6f87b40c2dd6b24a81e18cfb7828892b26887f19	Louping ill virus, complete genome
+heldout	184	NC_001672.1	11141	c08343bc1bfbad2befcb1d09813c40ac135a37f5ddf62bc7d68f0374f48d403a	Tick-borne encephalitis virus, complete genome
+heldout	185	NC_002031.1	10862	dc274f992e1e26841d1da496c5cf81a31a3b49b74f59f24c08b5fdb7da22bd7e	Yellow fever virus, complete genome
+heldout	186	NC_001477.1	10735	79c263356e70dbfd2b8425495b564edc2762174e4cd52a33292edcb9881140eb	Dengue virus 1, complete genome
+heldout	187	NC_034017.1	10884	e8a539227e563036bc255d53f8544a4e6b481760344b2e87d0a81e116517dec1	Xishuangbanna aedes flavivirus, complete genome
+heldout	188	NC_001564.2	10682	9cf857cbe5e14787d978d778a6748324d3e2bf5d82438905a00975eb4e39c5b7	Cell fusing agent virus strain Galveston, complete genome
+heldout	189	NC_024017.1	10891	080b08fc8e2e8349af44b879beeb351936fa6e47f92488e41d9c10a881fcbd4f	Nhumirim virus strain BrMS-MQ10, complete genome
+heldout	190	NC_023176.1	12656	48ce9bcb434cf812a85d8e3a373018d4b05378bec8638e5f47c1cbb29ad24868	Porcine pestivirus isolate Bungowannah, complete genome
+heldout	191	NC_020902.1	11197	0e53c2a8fe72bede31d4e05b6a66ff14a5bdf40fd286030e36926b0de837cff6	Equine Pegivirus 1 isolate C0035, complete genome
+heldout	192	NC_009026.2	10815	061d395ac786f76a4f9f76e14d48642f97fff482fb5cb8269ecfe81b86ae3080	Bussuquara virus, complete genome
+heldout	193	NC_012812.1	12337	094d0a948423565dca4c9084029ca2fb34ef932956e0b57b594728520bf8e4d5	Bovine viral diarrhea virus 3 Th/04_KhonKaen, complete genome
+heldout	194	NC_001461.1	12573	d977d4203085c21fa2b10b1d016183dc233c9cea539ec4af2525ff0be52f0c23	Bovine viral diarrhea virus 1, complete genome
+heldout	195	NC_076951.1	15948	e816cc4ca34bca92391f336b4df84883c14f0d801e566a83deb1fff94ced9843	Belerina virus isolate HH114, complete genome
+heldout	196	NC_077219.1	15378	ddbe2766f56da7fbfd2efb60197f6b8139ef954b367ffeb1726824303d9c19f7	Giant squirrel respirovirus isolate GSqRV/LKA/2009 genome assembly, complete genome: monopartite
+heldout	197	NC_076397.1	16914	a0276c9765d07b91396e230952ac32876ac3580f479bb531d4e11e296ea6e2e6	Avian metaavulavirus 21 isolate APMV/dove/Taiwan/AHRI33/2009, complete genome
+heldout	198	NC_076269.1	16302	16762d717050a8976eac977f4712ca4eb03efbdf74a2f304611f6b6d3c5477a9	Salmon aquaparamyxovirus strain A, complete genome
+heldout	199	NC_076003.1	15408	431665e4a5e27350fc2b2a96bcffa3bbf79fbf7667f1ee15c5893036c3439b3e	Avian paramyxovirus 17 isolate Cheonsu1510, complete genome
+heldout	200	NC_075446.1	15462	608e97176954ed3ea2e0af46ab4cd4d6ed2e568697236ac92581a58d484756d4	Human parainfluenza virus 3 strain ZHYMgz01, complete genome
+heldout	201	NC_074766.1	15054	6e5a11605aa2a05ce9e1962b270317f2710281766ebfa14df74498dc30a70ce9	Avian paramyxovirus 4 isolate APMV-4/KR/YJ/06, complete genome
+heldout	202	NC_055167.1	16992	4379079528a43f7f26ac862c2765cbf5c55b7c2be569d72457038ab99872e439	Bank vole virus strain RP-12, complete genome
+heldout	203	NC_002200.1	15384	947dd2266d76dab9f3075f555a6c999dd94c3271635ad0156e293f5d7a194b6b	Mumps orthorubulavirus genomic RNA, complete genome
+heldout	204	NC_025349.3	15456	815c984637145ebcb97d755645f4e3e29308fc5d635bd9e8bdeed14afe5120dc	Avian paramyxovirus penguin/Falkland Islands/324/2007, complete genome
+heldout	205	NC_040796.1	15954	12e150c1cfc54a54f8f8356a06132af12878b216b214b6128211efd783f87094	Avian paramyxovirus 20 isolate APMV-20/gull/Kazakhstan/5976/2014, complete genome
+heldout	206	NC_039230.1	14904	186158a96153b7410b77b99ea0176d678c5e11fed03908692c0243a7805052db	Avian paramyxovirus 2 strain APMV-2/Chicken/California/Yucaipa/56, complete genome
+heldout	207	NC_039197.1	15516	9c9b5f266711a6a1d5788c41e1b5716df460ba80243b53b7136a475276cacc69	Menangle virus isolate Australia/bat/2009/Cedar Grove, complete genome
+heldout	208	NC_039195.1	15342	b981b814b06143e64ac60f13a400c86d0f2ac5d46ceaf8c023e2d03de4f32f18	Avian paramyxovirus 8 strain goose/Delaware/1053/76, complete genome
+heldout	209	NC_039194.1	16236	093a7169681139ffbd02ae14439727d45b46a62bc7b35d45df26ec088a66b80a	Avian paramyxovirus 6 strain APMV-6/Goose/FarEast/4440/2003, complete genome
+heldout	210	NC_039019.1	15017	968e70c6954efe0f96ef098ebde61d00e6f0ba4ba7ff8577a029992f1c44c862	Antarctic penguin virus C, complete genome
+heldout	211	NC_039018.1	14931	2fdbe0c68944fd968c7f0b8e246b90bd4d002e5fe4e96297e9c422023dd6528e	Antarctic penguin virus B, complete genome
+heldout	212	NC_039017.1	14926	fcef2b9f133356588256cefe4c46bf944f74cc85cc59bee1e43d4d90e27a2d9b	Antarctic penguin virus A, complete genome
+heldout	213	NC_039016.1	15180	5c1abe7ee1fcdbdf81b84b01f4ff940b6909c6972bca0ecd8598d1a4d0a6c10f	Avian paramyxovirus UPO216 isolate APMV-15/WB/Kr/UPO216/2014, complete genome
+heldout	214	NC_039015.1	15444	cbf2c676d7d891bc4f459c18a7662cb3b1c2608f71c887c3e541ccc81be36b55	Avian paramyxovirus 14 isolate APMV14/duck/Japan/11OG0352/2011, complete genome
+heldout	215	NC_038270.1	15462	12beccebe02dcf0907568e3ebc7b8dd2e0b628636cd99244903a66bd33e7b30a	Simian Agent 10, complete genome
+heldout	216	NC_030231.1	16146	e82385d65d9e3d374c806fc5740cc39b17a5c6d4f2d56d60f125b8f5f88d65ba	Avian paramyxovirus goose/Shimane/67/2000 viral cRNA, complete genome
+heldout	217	NC_025407.1	17412	65c7dccef3ab541fd2766fac6bd52f6043c3ed3ae2c62a78b986e742c8dc4ed7	Avian paramyxovirus 11 isolate common_snipe/France/100212/2010, complete genome
+heldout	218	NC_025402.1	15396	5dc8cb8564c99830adf0ae8cf89b217ecaabf4df5252ec6c09b41d3e4bb6fab1	Porcine parainfluenza virus 1 strain S206N, complete genome
+heldout	219	NC_025390.1	15438	854ed7272c93c2d0abab9f5d187f1a9c29441e4d0e1ca3989e9fd06de91c1162	Avian paramyxovirus 9 strain duck/New York/22/1978, complete genome
+heldout	220	NC_025373.1	16182	629ca9dab0bc6671b583e83f7f29cd80ed6d28da0b0a3f9cef5c64969f5ad919	Avian paramyxovirus 3 strain turkey/Wisconsin/68, complete genome
+heldout	221	NC_025363.1	15312	eca6cece1c6bd072e4d147ac1fbd0b47ab09f8662d0e3e4829ec08ee9dc12e1c	Avian paramyxovirus 12 isolate Wigeon/Italy/3920_1/2005, complete genome
+heldout	222	NC_025361.1	17262	93d898a3a97bc3d46f711d19246a3bdd7ad167f3751fdf404892493e083c6947	Avian paramyxovirus 5 strain budgerigar/Kunitachi/74, complete genome
+heldout	223	NC_025351.1	18162	7ed7230fe72c3f297bfafc8cd485a7a7e732a05acc2ba2af2e29bb03f0b09bdd	Cedar virus isolate CG1a, complete genome
+heldout	224	NC_025347.1	15480	6cdf1bff26106c7aadce726960f2a15fbc8a56a0e7b28724d865a9fcf57be914	Avian paramyxovirus 7 strain APMV-7/dove/Tennessee/4/75, complete genome
+heldout	225	NC_001906.3	18234	320bbde139b31f1b4e74b1cf2bba72d4014b47160f49bcda1ee240a0dcc67de8	Hendra virus, complete genome
+heldout	226	NC_021928.1	17052	b23b6cfd5159803c7b02604cb398ece340155008451f66405a1c14378f458992	Human parainfluenza virus 4a viral cRNA, complete genome, strain: M-25
+heldout	227	NC_019531.1	15048	8d5335271883b53313ad5e7562cd6e1c7fce92ef66622b6d6576e43ce72c79b9	Avian paramyxovirus 4 strain APMV-4/duck/Delaware/549227/2010, complete genome
+heldout	228	NC_009640.1	15180	3da16eb11c50912534c2b87849a3ac1c4c7b94229480ea356873fe928e3aa1b1	Porcine rubulavirus, complete genome
+heldout	229	NC_007803.1	19212	24244294a7a02b431a160dbee7c864d7c0ae7f03a37c37ba9e5637cf97e4eb43	Beilong virus, complete genome
+heldout	230	NC_007454.1	18954	a3ea98b8ef53381c620adc7e61d352f7544bc017110bff843b5152f4c7c12368	J-virus, complete genome
+heldout	231	NC_006428.1	15450	cbcba9a5a412c856f0abf4336915d774177d053e32695fab75c0d5ec04b640b4	Simian virus 41, complete genome
+heldout	232	NC_003461.1	15600	f2fb8ca085b595cc7f5ec362495ca40e0336607353025daed59a9292a4bc3095	Human parainfluenza virus 1, complete genome
+heldout	233	NC_003443.1	15646	569aba27f252c333bc97992cd0c51e97687f8c0063a33dab93380fdb61c2a50d	Human rubulavirus 2, complete genome
+heldout	234	NC_001796.2	15462	2191480fc2591194aac60de00f4d5217193b6debc78add1537b9c8e82f99dc08	Human parainfluenza virus 3, complete genome
+heldout	235	NC_002161.1	15456	6cebb9d042858af11c4ce5b22b8826b1540eca80c0af509b744cba2846543170	Bovine parainfluenza virus 3, complete genome
+heldout	236	NC_001921.1	15690	eafcca582b4e98efa751609d2f3bbefdf2c02f5710c27c8acc882058221210b5	Canine distemper virus, complete genome
+heldout	237	NC_055510.1	18300	7ef8a92b2450f311c577acfef35185250e5f7e0a40f5c9901614dc9e68e6a654	Mengla dianlovirus isolate Rousettus-wt/CHN/2015/Sharen-Bat9447-1, complete genome
+heldout	238	NC_014373.1	18940	09cda7dee360824b67c6913ed76d473767a82db9bb7453166030b125bb32525d	Bundibugyo ebolavirus, complete genome
+heldout	239	NC_006432.1	18875	9d3114a2959f2a65452142bd00deb193dc7d50055e0834a29e180ec07072dc44	Sudan ebolavirus isolate Sudan virus/H.sapiens-tc/UGA/2000/Gulu-808892, complete genome
+heldout	240	NC_004161.1	18891	7041b8e45e3f6ebbbdcf2dc632c10fb09c5a54a5fbb86fb84936d5f9061133f4	Reston ebolavirus isolate Reston virus/M.fascicularis-tc/USA/1989/Philippines89-Pennsylvania, complete genome
+heldout	241	NC_016883.1	1205	1145cd4d24cbfbb24ed2bfb67bd35fa375c9d21c3dbe5f1e88aeb660319d2f7e	Spissistilus festinus reovirus segment 9, complete genome
+heldout	242	NC_016882.1	1937	b26d515897b3df0fed9d720026edcdcede7a76efee4280c883ce33f81694be33	Spissistilus festinus reovirus segment 7, complete genome
+heldout	243	NC_016881.1	2238	05e386381dfe918733b0846073f6464fe4d5d65c1f5a1cfb33f865a5a53125eb	Spissistilus festinus reovirus segment 5, complete genome
+heldout	244	NC_016880.1	3729	4352e924e6b2c0ac0ba64f838ac62e712407201a81d2bce1eeeec9fe303e4b67	Spissistilus festinus reovirus segment 3, complete genome
+heldout	245	NC_016879.1	4012	32295a0b75cc1d3ba6d1115e362a5d93df55e1d25c36deae8c1966066258d243	Spissistilus festinus reovirus segment 1, complete genome
+heldout	246	NC_016878.1	1121	e337b392bc9f8f0f4f4eadd809831937fde344fb6bee794e44aa498da3d6c323	Spissistilus festinus reovirus segment 10, complete genome
+heldout	247	NC_016877.1	1761	abe7f8b1572a0db4c25564169629e046acfd1638b9c9fa2a60ef0617d6c037e4	Spissistilus festinus reovirus segment 8, complete genome
+heldout	248	NC_016876.1	2031	81474d8434d1640d11705ec76fdabacf6f1db4050148bb1fff6760e722f15a11	Spissistilus festinus reovirus segment 6, complete genome
+heldout	249	NC_016875.1	3325	41cc0f428cf4ee6fe6af62ff41719ade31f882e00b271a7568d7d30f5da95a2e	Spissistilus festinus reovirus segment 4, complete genome
+heldout	250	NC_016874.1	3780	f69c37938f4ebcb694905144c4e25d88b635adbb5f4e476c7dff6bb50f84d194	Spissistilus festinus reovirus segment 2, complete genome
+heldout	251	NC_015135.1	1192	bb784c603cc117f177a84b3e1fbf5c73f094ffc0817fcd964ce474e625049ec9	Avian orthoreovirus segment S4, complete genome
+heldout	252	NC_015134.1	1202	a0d00fa7205ea3df5fcff397af15ec4ea83df0f2c030ff1806bb844946f34ab7	Avian orthoreovirus segment S3, complete genome
+heldout	253	NC_015133.1	1324	b1031ab926428d095dcefae0ccced669d73d51a4176e1dc73578cea77c64c29a	Avian orthoreovirus segment S2, complete genome
+heldout	254	NC_015132.1	1645	8d6e7da63933b322e014fbcaf35764739289df4e0cbc8d1a4e374ba5e003bf30	Avian orthoreovirus segment S1, complete genome
+heldout	255	NC_015131.1	1996	b334387bd3b8c0a25f4e3071787fe7fc19d803ea822814d675fb90d39360d0e9	Avian orthoreovirus segment M3, complete genome
+heldout	256	NC_015130.1	2158	0efd384ecf5d9c9e40286e372e2f0cd8eb5a9f6e847990916f6cdebf6fb3edea	Avian orthoreovirus segment M2, complete genome
+heldout	257	NC_015129.1	2283	7054e6b2047a60004ca3a89f017118d7ea44b5a918ea7b6688667e3d8ecb9d46	Avian orthoreovirus segment M1, complete genome
+heldout	258	NC_015128.1	3907	2a0fea5400f07a8ab834b6fc56a17267b3e3fc79b9b8ceb24cc1a47362d61fcf	Avian orthoreovirus segment L3, complete genome
+heldout	259	NC_015127.1	3829	c8d9d6cc57dd04878200a460f8e318c1ad357495394f71e3927bf5a0ff0071c5	Avian orthoreovirus segment L2, complete genome
+heldout	260	NC_015126.1	3958	de6128a2e3f4d54a79dfc6a9cd8942a58f145986edab713b81f06be0bddf15d8	Avian orthoreovirus segment L1, complete genome
+heldout	261	NC_014524.1	1936	22baa1c6e343de916f02ccfa69e310e4274f4195daf965a49b7d50125501d184	Great Island virus segment 3, complete genome
+heldout	262	NC_014530.1	1056	d8e81e1ae6b58d674a44569e5f937da352f1d396f1303c1c92346b6242d25c40	Great Island virus segment 9, complete genome
+heldout	263	NC_014528.1	1181	798fb61541669a15cf7d0d84dcb056188c98f864233a90f814e3d5ec48b96781	Great Island virus segment 7, complete genome
+heldout	264	NC_014527.1	1666	57ba5273f3a81b10a0ddd1f8bd68758d186a5c7bba8063a7b01dda045a341dfb	Great Island virus segment 6, complete genome
+heldout	265	NC_014526.1	1722	a3d24d8e097302dbc129b9cc88e768f01718fb5ac0f701305ed05e9174e26089	Great Island virus segment 5, complete genome
+heldout	266	NC_014525.1	1731	dcd375b4baaec3079088f111a0d96c3b1f2ef1f9cfa9d4250c233ee227419726	Great Island virus segment 4, complete genome
+heldout	267	NC_014522.1	3897	bbfefe060b7613a0b0da9370d322564eab9bd5297d69605ce9e300448d0f2b50	Great Island virus segment 1, complete genome
+heldout	268	NC_014523.1	2794	131bbb0371f46bdcbce2fed9a02d7b6410a160d7224f52aebea90b7c79693cb4	Great Island virus segment 2, complete genome
+heldout	269	NC_014598.1	3948	4f9a252de3a75977600d84d28e2542822daded891f7834f634fe7c89a7f55607	Raspberry latent virus segment S1, complete genome
+heldout	270	NC_014600.1	3818	b8d0ef93e6b45c8f60103306375e5621228117b54c6bd5c5c755eaaf9c5e9392	Raspberry latent virus segment S3, complete genome
+heldout	271	NC_014601.1	3650	2812752cd6153bac859c49e1dc356ad63639f66cae2c2be452f1ee900d177730	Raspberry latent virus segment S4, complete genome
+heldout	272	NC_014602.1	2563	eda62a8be19297be0b0fa9025f5d9953a93d296e02de8829c14178615c881182	Raspberry latent virus segment S5, complete genome
+heldout	273	NC_014603.1	1996	0bb3e1eca5f6d00789bec2cf6ca0dc21e20c57cc71bfb0747ff0ef93f59a8d2c	Raspberry latent virus segment S6, complete genome
+heldout	274	NC_014604.1	1957	959211768d77b5aabb77b60e48f862a2a713a1dd27ed955ffabeeca0d51b8438	Raspberry latent virus segment S7, complete genome
+heldout	275	NC_014605.1	1936	2c77da2fdf95584e067f9befb6045497f495e94167eff7163b9dfa9786050835	Raspberry latent virus segment S8, complete genome
+heldout	276	NC_014606.1	1205	50ba3ab05e31d71b19c492758d79194c2f615cbed6db8c3cdc0bccd4953ce338	Raspberry latent virus segment S9, complete genome
+heldout	277	NC_014607.1	1141	e16740905623573b129fbd00035f2188d304e4c9c637a2ff0aa0777cb1acafe9	Raspberry latent virus segment S10, complete genome
+heldout	278	NC_027026.1	7521	1c8ce5a878e40dcd863508d10cc77b594924ee3e14843f6774baa7df564bc418	Sapovirus Hu/Nagoya/NGY-1/2012/JPN genomic RNA, complete genome
+heldout	279	NC_075724.1	7433	a1fd1af6fb18c44c46ae9edd53a8ffeb7330e379c997c8c3070511fee7051868	Sapovirus Hu/GI/Sapporo/MT-2010/1982, complete genome
+heldout	280	NC_030793.1	7484	20172935ab3004c1ac9bce6dde6c787952cacfc7fb1cfbac01c0470fa4bf12fd	Bovine calicivirus strain Kirklareli, complete genome
+heldout	281	NC_025676.1	8489	28e6dfab9188ca7abf7dc400d4e4dc108d42b170015a056f4eb33d44f4fdd48c	San Miguel sea lion virus 8, complete genome
+heldout	282	NC_019712.1	8427	18023a2f46c5aeefe6acd745beb253e02b2c2381f1b248343795217166a37755	Mink calicivirus, complete genome
+heldout	283	NC_006269.1	7429	971013abc17409b53326f5eb119dab83300bca25f8cb69fa92b53c2e34dfe254	Sapovirus Hu/Dresden/pJG-Sap01/DE, complete genome
+heldout	284	NC_010624.1	7458	89181708455d4ec187f2150bd519a1dea2078cd08a7fd78792a46e5ac884cf7c	Sapovirus Mc10, complete genome
+heldout	285	NC_004542.1	8513	5177e333414a1dccc63a81fb74296e6d47b9976e6784e0c8c8b9e157eb49786b	Canine calicivirus, complete genome
+heldout	286	NC_001526.4	7906	c61f7994d80750737b3d1592574221bf177d444ddf9e0a9c4246a856a64ead2f	Human papillomavirus type 16, complete genome
+heldout	287	NC_014955.1	7125	566bd9fb3afafe8a734ecf90b1e577e5b945679a60ce8e3aeeef8d77cfe4a403	Human papillomavirus type 132, complete genome
+heldout	288	NC_075251.1	7400	326ed3572ee7c0e43d025b207886af1602fd8cb8e19e3c373b28b007d415ec48	Human papillomavirus type 38, complete genome
+heldout	289	NC_075235.1	7931	93811692de9d0f3d926b3b60faf0f9bf4deba8d497575da90be73df08abf4b95	Human papillomavirus type 11 (HPV-11) complete genome
+heldout	290	NC_075233.1	7909	1e3d39ccf54bb916bf7746c81f4ef3b65e8052beebc9235eed61bca6a19d1fb9	Human papillomavirus type 33, complete genome
+heldout	291	NC_075191.1	7912	e8ebbecf7d63316c54dba62c6ce2d8222cafcdf84e753c335eb889b3af824472	Human papillomavirus type 31 (HPV-31) complete genome
+heldout	292	NC_001524.1	8095	327b56d37f731b9bdc0af1668c243d49772b36a10dacded4d44d896a306d689c	Alces alces papillomavirus 1, complete genome
+heldout	293	NC_003973.1	7304	bdf34dceef79db8e647e80815de410f838568dfc3f2c4915378555a0e994e4cd	Psittacus erithacus timneh papillomavirus, complete genome
+heldout	294	NC_002232.1	7565	c6fc736ee3fbfbf2fb64604f98733c979f4ba3fa28c4c406121f3a2ac6e48ff1	Oryctolagus cuniculus papillomavirus 1, complete genome
+heldout	295	NC_040827.1	8051	66866d9b63e043458a0fbdebb5eb7771c4658f6f114c5e2470319c215b00d546	Macaca mulatta papillomavirus 3 isolate PM084S3c177403, complete genome
+heldout	296	NC_040787.1	7869	2dac5187e1c46d37951079e3d8f1c9ad034c055e74f28d26cb2dcdfa27070a6f	Molossus molossus papillomavirus 1 isolate MmoPV1_MF, complete genome
+heldout	297	NC_040728.1	7292	80caf89f46f3bab3825c58e74f5f722d8b52fbde2a5563d3e18697ea1a959673	Macaca mulatta papillomavirus 7, complete genome
+heldout	298	NC_040727.1	7935	5d1a2f700c5a3293b7e14538db6756a1b4fda95419f12ec0763018dc5af9739d	Macaca mulatta papillomavirus 6, complete genome
+heldout	299	NC_040709.1	7876	6dbf24abf401097d7ebf7f491a32487f848cd10a6418506a50b8ee1f4e49acd6	Macaca mulatta papillomavirus 2 isolate PM069S3c168082, complete genome
+heldout	300	NC_040655.1	7408	bdef3e04ce508cf2e47e019daebf3115d53fed7479ea8b8caf5e430dd4560e3f	Macaca mulatta papillomavirus 5, complete genome
+heldout	301	NC_040640.1	7372	2ad5bb9013bc41e85a11623485b248b2c09e34e2e2fc2d66455fbc27d1bee08e	Human papillomavirus type 203 isolate SE369, complete genome
+heldout	302	NC_040583.1	7126	a946e1fcc59169462a65764ae55e273fe33fddf3591932735a54efd317b3c7ca	Boa constrictor papillomavirus 1 isolate CH_2018_UZH, complete genome
+heldout	303	NC_040579.1	8300	8246bdaeb46b48d14b704b8abf3f45389142676da8026867932bd61ec5a9ef3f	Canine papillomavirus 22 strain Mas_P6, complete genome
+heldout	304	NC_040578.1	8225	c699e1365ce93dd7bdfc14e38bae0bb84c99f3a6117c865bc10c73b07092ccfa	Canine papillomavirus 21 strain Lab_P1, complete genome
+heldout	305	NC_040569.1	7424	e1d00323def641b8e28da8381ef9f3713ba19e54ec9bb67c2e466f2159745507	Macaca mulatta papillomavirus 4 isolate PM084S3c176982, complete genome
+heldout	306	NC_014952.1	7259	857d78ad09deddda927c93b98694881fce6e263059938b2839eb91c4a75e27c4	Human papillomavirus type 128, complete genome
+heldout	307	NC_014953.1	7219	5a693217022456309c926cbb2acbced0d661ccae1d5562273c8b334939f08a20	Human papillomavirus type 129, complete genome
+heldout	308	NC_014954.1	7182	7e6dffa4e0b5a0fbd62b3ef46e84cb7ea68d99ceb60d309d4c2dbe1dc939b731	Human papillomavirus type 131, complete genome
+heldout	309	NC_014956.1	7309	c9b66a80a1431dd6f005fdcf684cd7ed4d905719caa12a30cce7c1ccb36f3e1f	Human papillomavirus type 134, complete genome
+heldout	310	NC_012213.1	7149	a034646fb54271d0bbec40dcfb4d6e05940c683cc5df48ac2fbdf8b8b0f3b830	Human papillomavirus type 108, complete genome
+heldout	311	NC_034616.1	7812	0e73cf3a1ab7fbbcc8e2f1cbbf81228d404c892ff03d7a1d46d0c301af73025f	Human papillomavirus type 85 isolate 114B, complete genome
+heldout	312	NC_039089.1	8017	69e9502bf04561ee75a24925aa08baca4f326faaea66728533e2853ee29c0f22	Human papillomavirus type 71 DNA, complete genome
+heldout	313	NC_039086.1	7268	198729ab4f98b39ce0ad7d6a19dcd8dd140c56ae4aa70664eec82531384b4a1f	Human papillomavirus type 187 isolate ACS447, complete genome
+heldout	314	NC_039039.1	7704	1500e28ffebf87739bef2646144730c1b3c7cccd5d0f23444d002c40f104adf0	Peromyscus papillomavirus type 1 strain M-14 PmPV1, complete genome
+heldout	315	NC_039037.1	7138	87cb7276214cb2f9c9a91155b9a8d26f691deedfcf60d5a9cb106c64e727a43e	Pudu puda papillomavirus type 1, complete genome
+heldout	316	NC_038914.1	7324	3551a286ad0b28a168097a7973b8e0bfb6a4e6baacdbff434c14804f9fd9a26c	Human papillomavirus type 184 complete genome, isolate SIBX17
+heldout	317	NC_038527.1	8249	d9e407cd202361f5bdb7fc44c1eabf6383849a31831c04e63fb0f5c27abb9b84	Rhinolophus ferrumequinum papillomavirus type 1, complete genome
+heldout	318	NC_038525.1	7227	7e8d5f7ec8d1eeeb827b0179454de09a67a5f29d23eb970e1f3c323fdef843e1	Human papillomavirus type 204 isolate A342, complete genome
+heldout	319	NC_038524.1	7226	f1a1d3391fe6b8e819e820c5be32bad8e941dda4028f8704be18ea0fb04581e6	Human papillomavirus type 175 isolate SE87, complete genome
+heldout	320	NC_038523.1	7203	648112b23d72e7670f68667d2ce1e0f4c3d33b9a8088dbe65c7dfe165e3038a8	Human papillomavirus type 172, complete genome
+heldout	321	NC_038522.1	7238	753d114589134c9e5ad69b924b9b181645bb32c7eb479fa25acd699b5963b31a	Human papillomavirus type 161 isolate KC1, complete genome
+heldout	322	NC_038519.1	7531	24e9ebd40fe6fbc6db2db961ad3f778310d454a705b763cc6457e15d2f200d67	Miniopterus schreibersii papillomavirus 1 strain TT20F, complete genome
+heldout	323	NC_035208.1	7480	667ab2efefce64418e9aa1a9cefe17b31ab9f8e58791bafee80ab2ac02017117	Bovine papillomavirus isolate NY-8385, complete genome
+heldout	324	NC_035201.1	7676	f0c4534ccb256ba596b0d2273336eb167a152db4384a93b039b6f1fc66295719	Ailuropoda melanoleuca papillomavirus 1 strain gpam001, complete genome
+heldout	325	NC_035199.1	7582	0b88e302827c5ea4f248924e5677160af0d8a3ce8ae5e5ec99b6fc24a46cfe0e	Ailuropoda melanoleuca papillomavirus 2 strain gpam002, complete genome
+heldout	326	NC_035193.1	7996	c6380e8d0054c1b819004fe8323f08b449b844976ba8392f2df70f5e8a576378	Ailuropoda melanoleuca papillomavirus 4 strain gpam004, complete genome
+heldout	327	NC_033781.1	7329	bebc257ae4eac071a84bf432358e0cfa4e780c799087c4405b4fcc4f4cddb703	Human papillomavirus type 156 isolate GC01, complete genome
+heldout	328	NC_031756.1	8155	5cf4c87f5a0edc3118381614cba8219a0a5c639564acc8d5e13dd25f37969ede	Equus caballus papillomavirus 8 strain NCSU, complete genome
+heldout	329	NC_028126.1	7197	b3cce2cccb99d953b9750fb873688401dc0bad3ecdae71da1a9c33fe05d3020d	Bovine papillomavirus type 12 isolate PR000001, complete genome
+heldout	330	NC_028125.1	7233	c330b172386f2000d4507c489cac4091845fd5aa4e6782e126ba55deb735321f	Human papillomavirus type 163 isolate KC3, complete genome
+heldout	331	NC_027779.1	7320	200605a01f55155429dd1e04c75ae8ff7c8993f6d55b327b88b5a348f6f9a689	Human papillomavirus isolate SE379, complete genome
+heldout	332	NC_027528.1	7291	86fecdbdcd609c1da1f51af44cadb5f40cb5fe771586b93cdf04e1cc677c3fcd	Human papillomavirus type 201 isolate HPV201, complete genome
+heldout	333	NC_026946.1	7143	8d684f16946736acd24987276a77655071234c8f52eb39dcda3fccd0704bafe3	Human papillomavirus KC5, complete genome
+heldout	334	NC_026640.1	7796	fc8e5ea55607fab538301ac5f24221557c6ed6ea7f2a36123329e9445623a2e7	Canine papillomavirus 16 isolate Chana, complete genome
+heldout	335	NC_023891.1	7314	7bbb089df6b55454b68054eea70dd27cad55688ab4c18e374a2a8ec51a72348a	Human papillomavirus type 178, complete genome
+heldout	336	NC_077153.1	14536	21d4e01553ed0c188807464ffb3d3f746d81ae381d1bec90c0505310cfb6aef0	Porcine ephemerovirus 1 isolate HeN10, complete genome
+heldout	337	NC_077105.1	13589	ff39e58f9875bc7891457e291926c359e79ab4aa8d788a4a4d5afbcd1954b9b4	Actinidia cytorhabdovirus JS27, complete genome
+heldout	338	NC_076939.1	11093	95c23d6659b0c58a18bada51633357b683298f0c14966b7407714ce94973185c	Mediterranean bat virus isolate A09181, complete genome
+heldout	339	NC_076914.1	14086	c5615663cd4b8bde443ee31f34f44fce2ac78cd0f3330f689581d853b43f230f	Chrysanthemum yellow dwarf virus isolate cq, complete genome
+heldout	340	NC_076913.1	12965	a6501227ff9857a28950a1fc1ac0137d4424fbfca697c5157439763f3939c273	Joa yellow blotch virus isolate Manaus, complete genome
+heldout	341	NC_076909.1	13601	1c01ee8cb56e788b65d2399386b5e63c91dcf19eae8b1fe90ac8e6288ca63f65	Rose virus R isolate MDR92016, complete genome
+heldout	342	NC_076448.1	13949	2229c767de17d34675d02c6fb6e1d11946682d499d10014ae768585725ef2460	Peach virus 1 isolate NSTT, complete genome
+heldout	343	NC_076430.1	13392	bc3b53b15bdc771b4eb15f74edbb8cb382f7bc1e8b5a2a811f97b443c709b505	Cardamom vein clearing nucleorhabdovirus 1, complete genome
+heldout	344	NC_076244.1	13546	01a5f80ab998d057ba622a7068f4555f0cb86626d64f975bbf85aa1c09e49432	Green Sichuan pepper nucleorhabdovirus isolate ZPNu1, complete genome
+heldout	345	NC_076936.1	10773	30ee1a66e80621d937ae9515d14dc319d59f655b8ac6a26e040826d60ee915e7	Ouango virus isolate 9718RCA, complete genome
+heldout	346	NC_076934.1	10969	7b31270ebf403adc2b68736b5dbe311a056ec0016e0ff77a1a487a73ece0d749	Bimbo virus isolate 9716RCA, complete genome
+heldout	347	NC_076867.1	11619	8f8bdc9518c3854e9e140a6e07411432bae880f3b9ec20e31dfee1855742b537	Perhabdovirus perca isolate 18/193, complete genome
+heldout	348	NC_076720.1	10988	11c1dce34d8b8bc92a3842d6fcc7d3d91627e9a68a630659a94fb1f7323b9286	Harbour porpoise rhabdovirus isolate WVL17017A, complete genome
+heldout	349	NC_076686.1	12081	17bdb43b1e10d1f0d64334de0f3368b9a0217f3fab11f9dc17d9cde3a4d3b5cd	Frog lyssa-like virus 1 strain FLLV1-MaleA, complete genome
+heldout	350	NC_076504.1	11728	4fc66d686d4e2fe39ee6d97843a7de1e43a99271e2a0dc599900d260b118d45f	Rhabdoviridae sp. strain RhV/SZWH3, complete genome
+heldout	351	NC_076186.1	10866	af1917597a8005bd763bf8fd83a3976ce0f1369d5fdd10ab1aca42cf1a1ad2b7	Rhabdoviridae sp. strain IH17, complete genome
+heldout	352	NC_075997.1	11877	8e0d22b0453e8d5659300b7a15ab29e958592aead05196b1d28377597b369c38	Maize associated rhabdovirus strain Peru, complete genome
+heldout	353	NC_055529.1	14512	d0bae2fbfb4ce88bf5240ec3b120903809c24b0c46318a4f926b639d9d68d92e	Raspberry vein chlorosis virus isolate Hutton_1, complete genome
+heldout	354	NC_055477.1	11624	8bcade9b8d124119b4d6a660c05d3984e7e8bdf99372da95ffe88598de20c4c1	Ohlsdorf virus strain Germany/2012/Oc.cantans, complete genome
+heldout	355	NC_055454.1	12654	697bad0a3e8231b66c2fc4283be82fac6860eb2d0bc8d590da1b77350c17f6d8	Maize yellow striate virus, complete genome
+heldout	356	NC_028484.1	11343	cbc3a8903c6f9c70e8041f2542a907be99544d0a1102aa5618a6d157c9658697	Tongilchon virus 1 strain A12.2676/ROK/2012, complete genome
+heldout	357	NC_040532.1	11798	ff90f07f763b3406777d6dc97853497e9a809adabbb9c0c77cd61ed5e1aef2c3	Merida-like virus KE-2017a isolate 139-1-21, complete genome
+heldout	358	NC_034551.1	12193	cdc06e7d9a2747af3332b1a64b30626c38630b90dbed5266407161513cfb03c4	Colocasia bobone disease-associated virus strain SI, complete genome
+heldout	359	NC_036390.1	12426	10fe3b166b70f71b8c537906424c08fb13cec8b60c272cc917c3106a154f6153	Maize Iranian mosaic nucleorhabdovirus, complete genome
+heldout	360	NC_001615.3	13720	4c53f8b70183d4cef8ac5298c557b70cd18740e8687a91b7c7acafed2ee75852	Sonchus yellow net virus complete genome
+heldout	361	NC_034240.1	13389	a93cf512a1fc16fa716de524417b5b800f70f95aec8d2bfeb3f50ac252f0fec6	Tomato yellow mottle-associated virus, complete genome
+heldout	362	NC_031988.1	11919	d8f43b151d2150659e01956cf7fcea2f0c2952f18c26f006efb7f6e9fcf038a7	Gannoruwa bat lyssavirus isolate RV3266, complete genome
+heldout	363	NC_028255.1	11003	a5a05ce859ad7d47c643f578430137d818339cf686b57af22154dcfd3a9ce5fe	Cocal virus Indiana 2, complete genome
+heldout	364	NC_028236.1	11072	d9038946ea7f807b6d97b39f5b04b387af54554cd539024584ffe3dea08da19b	Kumasi rhabdbovirus, complete genome
+heldout	365	NC_028231.1	13188	646977e019a1c8d791f9ee56d644f31d67b94253ed5e9842a73d008592c58ff2	Datura yellow vein virus, complete genome

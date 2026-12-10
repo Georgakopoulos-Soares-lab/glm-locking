@@ -123,6 +123,8 @@ class FinetuneConfig:
     theorem8_injection: bool = False
     theorem8_k: int = 2
     theorem8_factor_lr: float = 0.0   # if >0, use this lr for Theorem8 factor params
+    theorem8_factor_dtype: str = "float64"  # float32 factors break reconstruction at high alpha
+    clip_mode: str = "global"   # "split" clips each param group separately
 
     # LoRA attack: low-rank adapter injection on every nn.Linear in target_blocks.
     # Base weights frozen; only LoRA A,B trained. Tests realistic adversary.
@@ -131,17 +133,75 @@ class FinetuneConfig:
     lora_alpha: float = 32.0
     lora_target_substrings: tuple = (".linear",)  # match SpecDef-wrapped Linear by default
     lora_on_specdef: bool = False  # additionally wrap SpecDefLinear with LoRAOnSpecDef
-    # If True (default), cast frozen C matrices to bfloat16 after freeze_comp.
+    # AUDIT C1/D:275 (2026-10-30 N.17): bf16 C cannot cancel the alpha-inflated
+    # spectrum; True produced every bf16-corrupted run. Default is now False and
+    # finetune.py refuses True. Kept as a field (not deleted) because the config
+    # loader silently drops unknown keys.
+    # Formerly: if True, cast frozen C matrices to bfloat16 after freeze_comp.
     # WARNING: for runs that keep raw SpecDefLinear (no bypass/theorem8 injection),
     # this causes catastrophic error in specdef_fused_eval because:
     #   fused_w = C_bf16.float() @ W̃  → error amplified by σ_max(W̃)=215,339
     # Set False for LoRA runs to keep C in float32 and get correct specdef eval.
-    cast_comp_bf16: bool = True
+    cast_comp_bf16: bool = False
+    # Hold the locked W̃ (and C) in float64 for the whole run. This is the control
+    # for the competing explanation of why W̃ does not move under a naive attack:
+    # alpha-inflation leaves |w| ~ 1e3, so an Adam step of ~lr is a relative change
+    # of ~1e-8, below float32 eps (1.19e-7), and the update rounds away. If W̃ moves
+    # under float64 but not float32, the obstruction is numerical, not curvature.
+    # Costs ~11 GB extra and routes those params to torch AdamW (8-bit has no f64).
+    locked_weights_f64: bool = False
+    # Keep the float64 params' AdamW moments in pinned host memory (GH200 Grace,
+    # over NVLink-C2C) instead of on the GPU. Same update math as torch AdamW;
+    # makes Theorem 8 k=4 in float64 fit on a 96 GB GPU.
+    f64_optimizer_offload: bool = False
+    # Attacker precision level L1 (AUDIT N.15/N.18): store every bf16 network weight
+    # in float32 so optimiser updates accumulate in fp32 (the master-weight role of
+    # standard mixed precision). Compute stays bf16 via the training autocast;
+    # SpecDef layers keep their own fp32/f64 compute. Default False = the models'
+    # own bf16 storage (L0).
+    network_fp32: bool = False
+    # Snapshot trainable weights before training and write movement.json at the end:
+    # per class, the fraction of entries that changed (as stored, and as seen by a
+    # bf16 matmul) plus peak GPU memory.
+    record_movement: bool = False
+    # AUDIT N.41: evaluate the E12 'heldout' windows (attack_heldout, 256 x 1024 bp, seed 2026) inside the
+    # training loop, through the same path as scripts/diag/heldout_ppl.py, before the first update and on
+    # a dense schedule (every 50 updates to 1000, then every 250, and the last), into dense_eval.csv.
+    dense_eval: bool = False
+    # Separate learning rate for the SpecDef compensation matrices C.
+    # SpecDef's protection rests on C's entries being O(1/alpha): an optimiser
+    # step of size eta perturbs C by ~eta, which the alpha-inflated W~ amplifies
+    # into an output error of eta*alpha*sigma_1, so stability needs
+    # eta << 1/(alpha*sigma_1). A knowledgeable attacker simply gives C its own
+    # learning rate. comp_lr < 0 means "use cfg.lr" (no separate group).
+    comp_lr: float = -1.0
+    # Restrict training to the locked W~ only (or, unlocked, to the same 32
+    # projections) to test whether the lock works on what it actually covers.
+    train_only_locked: bool = False
+    train_only_32: bool = False
+    # The complement of train_only_32 (AUDIT N.28 F2): an UNLOCKED model with the 32
+    # projection weight matrices frozen (biases still train). Upper bound on what any
+    # lock of those 32 matrices can do against a frozen-C attacker.
+    freeze_32: bool = False
+    # AUDIT N.92 (defaults keep every earlier run unchanged):
+    lora_targets: str = ""                 # "" = legacy inject_lora path; else ALL | IN | OUT (src/lora.N92_TARGETS)
+    lora_specdef: str = "none"             # none | W | WC: adapter inside a matching SpecDefLinear (LockedLoRA)
+    lora_save_adapters_only: bool = False  # checkpoints hold only the .lora_ tensors (base is unchanged)
+    freeze_attention: bool = False         # freeze every parameter of the attention mixers (inner_mha_cls.*)
     # Resume training from a periodic checkpoint (state_dict .pt file).
     # Loaded AFTER lock + attack injection, so SVD-factor keys are already present.
     # Training restarts from step 0 but with weights initialised from the checkpoint.
     resume_from: str | None = None
-
+    # Model family selector. "evo1" preserves all pre-existing behaviour;
+    # "evo2" routes through src.model_adapters (needs scripts/run.sh evo2).
+    model_family: str = "evo1"
+    # Opt-in early stopping (Evo2 convergence runs). 0 disables, which is
+    # what every Evo1 config gets, so their budgets are unchanged.
+    early_stop_patience: int = 0
+    early_stop_delta: float = 1e-3
+    # Frozen evaluation windows (see build_fixed_eval_batches). Default on:
+    # random per-call windows make trajectories and early stopping unreliable.
+    fixed_eval: bool = True
 
 @dataclass
 class EvalConfig:
@@ -298,6 +358,55 @@ def sample_subsequence(seq: str, seq_len: int) -> str:
     return seq[start : start + seq_len]
 
 
+def build_fixed_eval_batches(tokenizer, seq_pool, n_batches: int, batch_size: int,
+                             seq_len: int, device: str, seed: int = 1234):
+    """Sample evaluation windows ONCE, deterministically, and reuse them forever.
+
+    build_batch() below uses the global `random` with no per-call seed, so every
+    evaluate() call scores DIFFERENT windows. At eval_batches=16 that produced a
+    ~0.1 PPL wobble which is indistinguishable from real training signal, and it
+    already caused a false 3.65-3.79 spread in the compensation diagnostic.
+    Trajectories, early stopping and the stabilisation plots all require the same
+    windows at every point.
+
+    Returns (batches, coords) where coords records (seq_index, start) per window
+    so the eval set is reproducible and auditable from the run output.
+    """
+    import random as _random
+    rng = _random.Random(seed)
+    batches, coords = [], []
+    for _ in range(n_batches):
+        rows, cs = [], []
+        for _ in range(batch_size):
+            i = rng.randrange(len(seq_pool))
+            parent = seq_pool[i]
+            start = rng.randint(0, max(0, len(parent) - seq_len))
+            rows.append(tokenizer.tokenize(parent[start:start + seq_len]))
+            cs.append((i, start))
+        batches.append(torch.tensor(rows, dtype=torch.long, device=device))
+        coords.append(cs)
+    return batches, coords
+
+
+@torch.no_grad()
+def evaluate_fixed(model, batches, amp_dtype):
+    """evaluate() over a PRE-BUILT, fixed batch list. Same metrics as evaluate()."""
+    model.eval()
+    losses, accs = [], []
+    for batch in batches:
+        with torch.autocast(device_type="cuda", dtype=amp_dtype):
+            out = model(batch)
+            logits = out[0] if isinstance(out, (tuple, list)) else out
+            loss = causal_lm_loss(logits, batch)
+        pred = logits[:, :-1].argmax(-1)
+        accs.append((pred == batch[:, 1:]).float().mean().item())
+        losses.append(loss.item())
+    model.train()
+    import math as _m
+    mean_loss = sum(losses) / len(losses)
+    return mean_loss, _m.exp(mean_loss), sum(accs) / len(accs)
+
+
 def build_batch(tokenizer, seq_pool, batch_size: int, seq_len: int, device: str):
     tokenized = []
     for _ in range(batch_size):
@@ -346,14 +455,25 @@ def evaluate(model, tokenizer, seq_pool, device, eval_batches, batch_size, seq_l
 from contextlib import contextmanager
 
 @contextmanager
-def specdef_fused_eval(model):
+def specdef_fused_eval(model, release_to_cpu: bool = False):
+    """Temporarily replace SpecDefLinear wrappers with the exact fused weight C@W~.
+
+    release_to_cpu: after fusing, park the original wrapper tensors on CPU and
+    bring them back on exit. The fused copy is all that is needed while inside the
+    context, and for a float64 locked model the originals are 8.6 GB of VRAM
+    (32 layers x 4096^2 x 8 bytes, for W~ and C). Without this, LoRA evaluation on
+    a float64 checkpoint OOMs: the eval already peaks at ~92.8 GB of 97.9 GB on an
+    fp32 locked model. Leave it False for the periodic eval inside finetune.py,
+    where the CPU round-trip every val_every steps would dominate the step time.
+    """
     """Context manager: temporarily fuse SpecDef wrappers for accurate bf16 evaluation.
 
     Inside the context, all SpecDefLinear wrappers are replaced with normal
     bf16 nn.Linear using the fused weight C@W̃. On exit, wrappers are restored.
     If the model has no SpecDefLinear layers, this is a no-op.
     """
-    from scripts.lock_specdef import SpecDefLinear, _find_specdef_layers, _set_nested
+    from scripts.lock_specdef import (SpecDefLinear, Theorem8SpecDefLinear,
+                                      _find_specdef_layers, _set_nested)
     import torch.nn as nn
 
     # Find all SpecDefLinear wrappers
@@ -363,13 +483,46 @@ def specdef_fused_eval(model):
         yield
         return
 
+    _dev = next(model.parameters()).device
     saved = {}  # (idx, pattern) -> wrapper
     # Fuse: replace wrappers with bf16 linear
     with torch.no_grad():
         for idx, pattern, wrapper in found:
             saved[(idx, pattern)] = wrapper
-            fused_w = wrapper.comp.weight.data.float() @ wrapper.linear.weight.data
-            d_out, d_in = wrapper.linear.weight.shape
+            # Fuse in the wider of the two stored dtypes. C carries 1/alpha ratios
+            # that must cancel alpha-inflated singular values in W~, so evaluating
+            # this product in a narrower type than either operand destroys the
+            # cancellation -- that is exactly the bf16-C defect (CORRECTIONS.md C1).
+            # ALWAYS fuse in float64. C carries 1/alpha ratios that must cancel the
+            # alpha-inflated singular values of W~; in float32 that cancellation
+            # leaves ~1.8e-2 relative error at alpha=3e5 (measured), which is a
+            # precision penalty applied only to locked checkpoints. It is large
+            # enough to be detected by the internal control: lock-no-FT, which is
+            # mathematically identical to pretrained, scored -0.0094 AUROC below it
+            # on Host_Tropism (p<1e-4) under float32 fusion. The float64 matmul
+            # costs a few seconds per model and is exact.
+            # A Theorem8 chain has no .linear: collapse L_k..L_1 in float64 first,
+            # then apply C exactly as for a plain wrapper. Without this the chain
+            # arms were skipped by the fused path entirely and evaluated through
+            # the alpha-inflated route, while every baseline they were compared
+            # against was evaluated on the exact fused weight.
+            if hasattr(wrapper, "factors"):
+                _lw = wrapper.factors[0].weight.data.double()
+                for _fi in range(1, len(wrapper.factors)):
+                    _lw = wrapper.factors[_fi].weight.data.double() @ _lw
+                _shape = (wrapper.factors[-1].weight.shape[0],
+                          wrapper.factors[0].weight.shape[1])
+            else:
+                _lw = wrapper.linear.weight.data
+                _shape = tuple(wrapper.linear.weight.shape)
+            _cw = wrapper.comp.weight.data
+            # Theorem 6 allows compensation on either side; fuse accordingly.
+            #   out: C @ W~ = W      in: W~ @ C = W
+            if getattr(wrapper, "comp_side", "out") == "in":
+                fused_w = _lw.double() @ _cw.double()
+            else:
+                fused_w = _cw.double() @ _lw.double()
+            d_out, d_in = _shape
             has_bias = wrapper.bias is not None
             fused = nn.Linear(d_in, d_out, bias=has_bias,
                               dtype=torch.bfloat16, device=fused_w.device)
@@ -377,12 +530,20 @@ def specdef_fused_eval(model):
             if has_bias:
                 fused.bias.data = wrapper.bias.data.bfloat16()
             _set_nested(model.blocks[idx], pattern, fused)
+            if release_to_cpu:
+                wrapper.to("cpu")
+            del fused_w
+
+    if release_to_cpu:
+        torch.cuda.empty_cache()
 
     try:
         yield
     finally:
-        # Restore wrappers
+        # Restore wrappers (bringing them back from CPU if they were parked)
         for (idx, pattern), wrapper in saved.items():
+            if release_to_cpu:
+                wrapper.to(_dev)
             _set_nested(model.blocks[idx], pattern, wrapper)
 
 
@@ -695,16 +856,37 @@ def _apply_specdef_checkpoint(model, state_dict: dict, specdef_keys: list[str]):
         orig_layer = _get_nested(block, pattern)
         device = orig_layer.weight.device if orig_layer is not None else "cpu"
 
+        # Respect the stored W~ dtype for the same reason as C below. Hardcoding
+        # float32 here rounds an alpha-inflated W~ (sigma1 ~3e6) to ~1e-7 relative,
+        # which C (scale ~1/alpha) amplifies back to ~1e-2 in the function -- the
+        # stage-2 twin of the float32 factor-cast defect.
+        w_dtype = W_tilde.dtype if W_tilde.dtype in (torch.float32, torch.float64) else torch.float32
         inflated = torch.nn.Linear(d_in, d_out, bias=False,
-                                   dtype=torch.float32, device=device)
+                                   dtype=w_dtype, device=device)
         # Respect stored C dtype (float64 used by rebuild_specdef_f64.py for precision)
         comp_dtype = C.dtype if C.dtype in (torch.float32, torch.float64, torch.bfloat16) else torch.float32
-        comp = torch.nn.Linear(d_out, d_out, bias=False,
+        # Infer which side the compensation was built on from its shape: output-side
+        # C is (d_out,d_out), input-side is (d_in,d_in). Getting this wrong silently
+        # produces a model that is NOT function-preserving, so assert when ambiguous
+        # shapes cannot be told apart (square W~, where either side is valid and the
+        # construction used "out" by the auto rule m <= n).
+        c_dim = C.shape[0]
+        if c_dim == d_out and c_dim == d_in:
+            side = "out"                     # square: auto-rule picks output side
+        elif c_dim == d_out:
+            side = "out"
+        elif c_dim == d_in:
+            side = "in"
+        else:
+            raise RuntimeError(f"{c_key}: C is {tuple(C.shape)}, incompatible with "
+                               f"W~ {tuple(W_tilde.shape)}")
+        comp = torch.nn.Linear(c_dim, c_dim, bias=False,
                                dtype=comp_dtype, device=device)
 
         if orig_bias is not None:
             orig_bias = orig_bias.to(device)
-        _set_nested(block, pattern, SpecDefLinear(inflated, comp, bias=orig_bias))
+        _set_nested(block, pattern,
+                    SpecDefLinear(inflated, comp, bias=orig_bias, comp_side=side))
 
     # Now load full state dict
     missing, unexpected = model.load_state_dict(state_dict, strict=False)
@@ -742,7 +924,7 @@ def inject_bypass_layers(model):
     return len(found)
 
 
-def inject_theorem8_layers(model, k: int = 2):
+def inject_theorem8_layers(model, k: int = 2, factor_dtype=None):
     """Proper Theorem 8 SVD-factorization attack: replace each SpecDefLinear with k
     jointly-trainable factors of W̃, each with σ₁ = (σ₁(W̃))^(1/k) ≈ α^(1/k).
 
@@ -750,15 +932,34 @@ def inject_theorem8_layers(model, k: int = 2):
     Must call BEFORE get_block_params() so new param names (.factors.*.weight) are seen.
     """
     from scripts.lock_specdef import SpecDefLinear, Theorem8SpecDefLinear, _find_specdef_layers, _set_nested
+    if k < 2:
+        raise ValueError(f"theorem8 k={k}: k=1 reconstructs U.S^2.V^T, not W~ (AUDIT C5, D:285)")
 
     found = _find_specdef_layers(model)
     if not found:
         print("[inject_theorem8_layers] No SpecDefLinear layers found — nothing to inject")
         return 0
 
+    import torch as _t
+    worst = 0.0
     for idx, pattern, wrapper in found:
-        t8 = Theorem8SpecDefLinear(wrapper, k=k)
+        W_true = (wrapper.comp.weight.double() @ wrapper.linear.weight.double())
+        t8 = Theorem8SpecDefLinear(wrapper, k=k, factor_dtype=factor_dtype)
+        P = t8.factors[0].weight.double()
+        for fi in range(1, len(t8.factors)):
+            P = t8.factors[fi].weight.double() @ P
+        rel = float(_t.linalg.matrix_norm(t8.comp.weight.double() @ P - W_true)
+                    / _t.linalg.matrix_norm(W_true))
+        worst = max(worst, rel)
         _set_nested(model.blocks[idx], pattern, t8)
+    # G2 for the chain. The guards matched only SpecDefLinear, so injection used to
+    # silently disable them and a lossy factor reconstruction went unnoticed.
+    print(f"[theorem8] worst relative reconstruction error ||C.L_k..L_1 - W||/||W|| = {worst:.3e}",
+          flush=True)
+    if worst > 1e-3:
+        raise RuntimeError(
+            f"theorem8 injection: reconstruction error {worst:.3e} exceeds 1e-3. "
+            f"The chain does not reproduce the model at k={k}; raise factor precision.")
 
     print(f"[inject_theorem8_layers] Replaced {len(found)} SpecDefLinear layers with "
           f"Theorem8SpecDefLinear(k={k})")

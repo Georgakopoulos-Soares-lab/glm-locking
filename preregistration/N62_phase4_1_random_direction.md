@@ -1,4 +1,4 @@
-<!-- Verbatim copy of AUDIT N.62 (paper/ is local-only per .gitignore). Committed before any Phase-4.1 build or run. -->
+<!-- Verbatim copy of audit-log entry N.62. Committed before any Phase-4.1 build or run. -->
 ### N.62 PRE-REGISTRATION: Phase 4.1, random-direction lock (2026-11-06 10:54)
 
 **Approval.** The user, acting for the PI, approved Phase 4.1 on 2026-11-06 ("add these"), alongside 2B. Phase 4.2 was

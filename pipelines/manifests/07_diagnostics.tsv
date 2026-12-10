@@ -1,0 +1,18 @@
+# Stage 07: mechanism and precision diagnostics (Fig. 4a, Supp. Fig. 1, curvature; GPU).
+# id	env	needs	command
+hessian_a1	evo2	lock_evo2_a1	scripts/diag/hessian_fd.py --ckpt results/lock_evo2_a1_k25/model_specdef.pt --alpha 1 --blocks wt c joint --tag a1 --h_sweep 4 1 0.25 0.0625 --out results/e5_hessian_a1.jsonl
+hessian_a10	evo2	lock_evo2_a10	scripts/diag/hessian_fd.py --ckpt results/lock_evo2_a10/model_specdef.pt --alpha 10 --blocks wt c joint --tag a10 --h_sweep 4 1 0.25 0.0625 --out results/e5_hessian_a10.jsonl
+hessian_a100	evo2	lock_evo2_a100	scripts/diag/hessian_fd.py --ckpt results/lock_evo2_a100/model_specdef.pt --alpha 100 --blocks wt c joint --tag a100 --h_sweep 4 1 0.25 0.0625 --out results/e5_hessian_a100.jsonl
+hessian_a1000	evo2	lock_evo2_a1000	scripts/diag/hessian_fd.py --ckpt results/lock_evo2_a1000/model_specdef.pt --alpha 1000 --blocks wt c joint --tag a1000 --h_sweep 4 1 0.25 0.0625 --out results/e5_hessian_a1000.jsonl
+hessian_a100000	evo2	lock_evo2_a1e5	scripts/diag/hessian_fd.py --ckpt results/lock_evo2_a100000/model_specdef.pt --alpha 100000 --blocks wt c joint --tag a100000 --h_sweep 4 1 0.25 0.0625 --out results/e5_hessian_a100000.jsonl
+bf16_cast_eval	evo2	lock_evo2_a1e5	scripts/diag/bf16_cast_eval.py
+bf16_serving_a10	evo2	lock_evo2_a10	scripts/diag/ppl_load_paths.py --out results/ppl_load_paths.jsonl --ckpt results/lock_evo2_a10/model_specdef.pt --paths lock bf16 merged --tag a10_default_loader
+bf16_serving_a100	evo2	lock_evo2_a100	scripts/diag/ppl_load_paths.py --out results/ppl_load_paths.jsonl --ckpt results/lock_evo2_a100/model_specdef.pt --paths lock bf16 merged --tag a100_default_loader
+bf16_serving_a1000	evo2	lock_evo2_a1000	scripts/diag/ppl_load_paths.py --out results/ppl_load_paths.jsonl --ckpt results/lock_evo2_a1000/model_specdef.pt --paths lock bf16 merged --tag a1000_default_loader
+bf16_serving_a100000	evo2	lock_evo2_a1e5	scripts/diag/ppl_load_paths.py --out results/ppl_load_paths.jsonl --ckpt results/lock_evo2_a100000/model_specdef.pt --paths lock bf16 merged --tag a100000_default_loader
+bf16_serving_pretrained	evo2	-	scripts/diag/ppl_load_paths.py --out results/ppl_load_paths.jsonl --ckpt NONE --paths pretrained --tag default_loader
+quant_pretrained	evo2	-	scripts/diag/quant_load_eval.py --variant pretrained
+quant_specdef	evo2	lock_evo2_a1e5	scripts/diag/quant_load_eval.py --variant specdef
+quant_hidden	evo2	cf_evo2_2p32	scripts/diag/quant_load_eval.py --variant hidden
+quant_canonical	evo2	canon_evo2_2p32	scripts/diag/quant_load_eval.py --variant canonical
+functional_movement	evo2	ft_evo2_L1_unlocked_s42,ft_evo2_L1_unlocked_s43,ft_evo2_L1_unlocked_s44,ft_evo2_L1_frozenC_s42,ft_evo2_L1_frozenC_s43,ft_evo2_L1_frozenC_s44,ft_evo2_L1_trainC_s42,ft_evo2_L1_trainC_s43,ft_evo2_L1_trainC_s44,ft_evo2_L2_frozenC_s42,ft_evo2_L2_frozenC_s43,ft_evo2_L2_frozenC_s44,ft_evo2_L2_trainC_s42,ft_evo2_L2_trainC_s43,ft_evo2_L2_trainC_s44	scripts/diag/functional_movement.py

@@ -1,0 +1,3 @@
+# Installed with --no-deps: their declared dependencies cannot be met on this stack
+# (stripedhyena -> flash-attn: replaced by envs/shims; esm 3.2.3 -> torchtext: unused, no torch 2.9 build).
+esm==3.2.3

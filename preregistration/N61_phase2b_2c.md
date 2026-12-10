@@ -1,4 +1,4 @@
-<!-- Verbatim copy of AUDIT N.61 (paper/ is local-only per .gitignore). Committed before any Phase-2B/2C run. -->
+<!-- Verbatim copy of audit-log entry N.61. Committed before any Phase-2B/2C run. -->
 ### N.61 PRE-REGISTRATION: Phase 2B (24k-step extension) and Phase 2C (unlocked 24k control) (2026-11-06 10:49)
 
 **Approval.** The user, acting for the PI, approved Phase 2B and 2C on 2026-11-06 ("add these"). No learning rates were
