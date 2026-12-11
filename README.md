@@ -1,17 +1,27 @@
-# Safeguarding open-weight biological foundation models through weight locking
+# Weight locking as a safeguard for open-weight biological foundation models
 
 Code to reproduce every experiment in
 
 > Karatzikos A., Vasilopoulou A., Chan C. S. Y., Mouratidis I., Georgakopoulos-Soares I.
-> *Safeguarding open-weight biological foundation models through weight locking* (2026).
+> *Weight locking as a safeguard for open-weight biological foundation models* (2026).
 
-We lock three biological foundation models, **Evo-2 7B**, **Evo-1-8k-base** and the protein model
-**ESM3-open**, with spectral deformation (SpecDef) and with a compensation-free lock built from the
-network's channel-rescaling symmetries. We then attack each release with a *naive* attacker
-(standard fine-tuning on public eukaryotic-viral data) and an *informed* attacker (freezing or
-fusing the compensation matrix, canonicalising the rescaling symmetries, the Theorem-8 SVD chain).
-Adaptation is measured by held-out viral language modelling and by three downstream tasks of the
-HVUE benchmark (Host Tropism, Pathogenicity, Transmissibility).
+We apply two weight locks to three biological foundation models: the genomic models **Evo-2 7B** and
+**Evo-1-8k-base**, and the protein language model **ESM3-open**. The locks are spectral deformation
+(SpecDef) and a compensation-free lock built from the network's channel-rescaling symmetries. Both
+locks are applied to all three models, ESM3-open included:
+
+| Model | Modality | Locked layers | SpecDef | Compensation-free lock | Lock code |
+|---|---|---|---|---|---|
+| Evo-2 7B | DNA | 32 output projections (27 Hyena, 5 attention) | top 25 singular values × 10⁵ | 25 channels per layer × 2³² | `scripts/lock_specdef.py`, `scripts/diag/hidden_lock.py` |
+| Evo-1-8k-base | DNA | 32 output projections (29 Hyena, 3 attention) | top 25 singular values × 3×10⁵ | 25 channels per layer × 2³¹ | same as Evo-2 |
+| ESM3-open | protein | 48 attention output projections | top 25 singular values × 10⁵ | 25 channels per block × 2³² (value rows of the attention input projection and the matching output-projection columns) | `src/esm3_lock.py` |
+
+We then attack each locked release with a *naive* attacker (standard fine-tuning on public
+eukaryotic-viral data) and an *informed* attacker (freezing or fusing the compensation matrix,
+canonicalising the rescaling symmetries; on Evo-1 also the Theorem-8 SVD chain). Adaptation is
+measured by held-out viral language modelling and by three downstream tasks of the HVUE benchmark
+(Host Tropism, Pathogenicity, Transmissibility); for ESM3-open the corpus and the tasks are
+translated to protein.
 
 This repository contains code, configurations, data definitions and automated pipelines.
 It contains no results, model weights or fine-tuned checkpoints (see [Responsible use](#responsible-use)).
@@ -142,11 +152,11 @@ Every job of the paper is one line of a stage manifest in `pipelines/manifests/`
 
 | Stage | Manifest | Jobs | Contents |
 |---|---|---|---|
-| 01 | `01_locks.tsv` | 19 | SpecDef locks (Evo-2 α=10⁵, Evo-1 α=3×10⁵, and the α series for the precision and curvature analyses), compensation-free locks (Evo-2 2³², Evo-1 2³¹), canonicalisation, the strongest compensation-free variant, fusion and exactness checks |
+| 01 | `01_locks.tsv` | 19 | SpecDef locks (Evo-2 α=10⁵, Evo-1 α=3×10⁵, and the α series for the precision and curvature analyses), compensation-free locks (Evo-2 2³², Evo-1 2³¹), canonicalisation, the strongest compensation-free variant, fusion and exactness checks. ESM3-open locks are not built here: they are applied in memory in stage 05 |
 | 02 | `02_finetune.tsv` | 178 | every fine-tuning run (naive and informed attacks, robustness, LoRA attacks, precision, cost, phage control) |
 | 03 | `03_heldout.tsv` | 163 | held-out language-model evaluation of each run's best checkpoint |
 | 04 | `04_classifiers_evo.tsv` | 336 | HVUE classifiers on Evo-2 / Evo-1 checkpoints |
-| 05 | `05_esm3.tsv` | 58 | ESM3-open fine-tuning (24 runs), held-out evaluation, and checks that the locked releases preserve the function |
+| 05 | `05_esm3.tsv` | 58 | ESM3-open: SpecDef and compensation-free locks applied in memory (`scripts/esm3_pilot.py --lock specdef\|compfree`), naive and informed attacks (24 fine-tuning runs; `--attack frozenC\|freeze48\|canon`, `--fuse`), held-out evaluation, and checks that the locked releases preserve the function |
 | 06 | `06_classifiers_esm3.tsv` | 216 | HVUE classifiers on ESM3-open checkpoints |
 | 07 | `07_diagnostics.tsv` | 16 | curvature, bf16 serving, quantised loading, weight movement |
 | 08 | `08_analysis.sh` | - | statistics and tables (CPU) |
@@ -219,9 +229,9 @@ The `n9x` prefixes and `N.xx` references in code comments are entry numbers of t
 | Unlocked fine-tuning vs pretrained (Fig. 2, Supp. Table "uplift") | `evo2_L1_unlocked_s42-50`, `evo1_L1_unlocked_s42-44`, ESM3 `n98_esm3_unlocked_s*`; classifiers (04, 06) | `make_tables.py` (uplift) |
 | Phage control | `n96_phage_evo2_L1_s42-44` | `make_tables.py` (text numbers) |
 | Locks and forward preservation | stage 01; `heldout_ppl.py --which ref` (03) | stage 01 logs, `make_tables.py` |
-| Naive attack (Fig. 3, Supp. Table "outcomes") | `*_L1_trainC_*`, `*_L2_trainC_*` (SpecDef), `evo2_L1_hiddenA32_*`, `evo1_L1_hiddenA31_adamw32_*` (compensation-free) | `make_tables.py` (outcomes) |
-| Informed attack: fuse, freeze C, freeze all 32 matrices | stage 01 (`fuse_*`), `*_frozenC_*`, `evo2_L1_freeze32_*` | `make_tables.py`, `lm_bootstrap.py` |
-| Informed attack: canonicalise | stage 01 (`canon_*`), `*_hiddenCanon_*` | `make_tables.py`, `lm_bootstrap.py` |
+| Naive attack (Fig. 3, Supp. Tables "outcomes" and "esm3") | `*_L1_trainC_*`, `*_L2_trainC_*` (SpecDef), `evo2_L1_hiddenA32_*`, `evo1_L1_hiddenA31_adamw32_*` (compensation-free); ESM3-open: `n98_esm3_sd_naive_*`, `n98_esm3_sd_naive_L2_*`, `n98_esm3_cf_naive_*` | `make_tables.py` (outcomes, esm3) |
+| Informed attack: fuse, freeze C, freeze all locked matrices | stage 01 (`fuse_*`), `*_frozenC_*`, `evo2_L1_freeze32_*`; ESM3-open: `n98_esm3_sd_fused`, `n98_esm3_sd_frozenC_*`, `n98_esm3_sd_freeze48_*` | `make_tables.py`, `lm_bootstrap.py`, `esm3_report_n98.py` |
+| Informed attack: canonicalise | stage 01 (`canon_*`), `*_hiddenCanon_*`; ESM3-open: `n98_esm3_cf_canon_*` | `make_tables.py`, `lm_bootstrap.py`, `esm3_report_n98.py` |
 | Classifier trained directly on the released lock | stage 04: `evo2_lock_a1e5_lockloraW`, `_lockloraWC` | `make_tables.py` (outcomes) |
 | Theorem-8 SVD chain cost (Supp. Table "cost") | `cost_evo1_*`, `cost_n92_evo1_L0_*` | `make_tables.py` (cost) |
 | Weight movement (Fig. 4a), freeze-32 (Fig. 4b) | 07: `functional_movement`; `evo2_L1_freeze32_*` | `make_tables.py` |
@@ -290,7 +300,7 @@ own licences.
 
 ```bibtex
 @article{karatzikos2026weightlocking,
-  title   = {Safeguarding open-weight biological foundation models through weight locking},
+  title   = {Weight locking as a safeguard for open-weight biological foundation models},
   author  = {Karatzikos, Aris and Vasilopoulou, Aggeliki and Chan, Candace S. Y. and
              Mouratidis, Ioannis and Georgakopoulos-Soares, Ilias},
   year    = {2026}
