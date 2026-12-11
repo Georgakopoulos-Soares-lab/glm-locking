@@ -36,8 +36,8 @@ It contains no results, model weights or fine-tuned checkpoints (see [Responsibl
 - [2. Data](#2-data)
 - [3. Running the experiments](#3-running-the-experiments)
 - [4. Tables and statistics](#4-tables-and-statistics)
-- [Where each result comes from](#where-each-result-comes-from)
-- [Reproducibility notes](#reproducibility-notes)
+- [Run names](#run-names)
+- [Reproducibility](#reproducibility)
 - [Pre-registration](#pre-registration)
 - [Responsible use](#responsible-use)
 - [Citation](#citation) · [License](#license)
@@ -200,91 +200,47 @@ writes `results/tables/supp_table_{uplift,outcomes,robust,esm3,cost}.csv` and `t
 `results/n28_report.md`, the ESM3-open reports in `logs/08_analysis/`). A cell without a run behind it
 is reported as `not run`; nothing is imputed. Figure-plotting code is not included.
 
-## Where each result comes from
+## Run names
 
-Run names encode the model, precision level, lock and attack: `evo2_L1_trainC_s42` is Evo-2, precision
-level L1, SpecDef with a trainable compensation matrix (the naive attack), training seed 42.
+A run name gives the model, precision level, arm and training seed: `evo2_L1_trainC_s42` is Evo-2,
+level L1, the naive attack on the SpecDef lock, seed 42. Each Evo run has one config in
+`configs/finetune/`; ESM3-open runs are defined by their command lines in
+`pipelines/manifests/05_esm3.tsv`.
 
 | Name part | Meaning |
 |---|---|
+| `L0`, `L1`, `L2` | precision: weights stored in bf16; weights in fp32 with bf16 compute (all headline results); L1 with the locked pair in f64 |
 | `unlocked` | fine-tuning the original model (the attacker's ceiling) |
-| `trainC` | SpecDef lock, every parameter trained including C (naive attack) |
-| `frozenC` | SpecDef lock, C frozen (informed attack) |
-| `freeze32` | the 32 targeted matrices frozen (the strongest obstruction any lock on them could impose) |
-| `hiddenA32`, `hiddenA31` | compensation-free lock at α = 2³² / 2³¹, every parameter trained (naive attack) |
-| `hiddenCanon` | compensation-free lock canonicalised before fine-tuning (informed attack) |
+| `trainC`, `frozenC` | SpecDef lock: every parameter trained (naive attack); C frozen (informed attack) |
+| `hiddenA32`, `hiddenA31`, `hiddenCanon` | compensation-free lock at 2³² / 2³¹ (naive attack); canonicalised before fine-tuning (informed attack) |
+| `freeze32` | the 32 locked matrices frozen |
 | `adamw32`, `adafactor`, `sgd`, `noclip`, `lr…`, `24k` | optimiser, gradient clipping off, learning rate, 24,000 steps |
-| `m32` | only the 32 inflated matrices W̃ trained (Supp. Fig. 1a) |
-| `unlockedFT_wd0…` | unlocked fine-tuning with weights stored in bf16 (precision level L0; Supp. Fig. 1c) |
-| `n92_lora_*`, `n95_lora_*` | LoRA attacks; `ALL`, `IN`, `OUT`, `LIB` = adapter target list |
-| `n96_phage_*` | bacteriophage control |
-| `n98_esm3_*` | ESM3-open study (`sd` SpecDef, `cf` compensation-free, `canon`, `frozenC`, `freeze48`) |
-| `_BEST` | evaluation of the run's best checkpoint |
+| `m32`, `unlockedFT_wd0…`, `cost_*` | precision analyses (Supp. Fig. 1) and Theorem-8 cost runs |
+| `n92_lora_*`, `n95_lora_*`, `n96_phage_*`, `n98_esm3_*` | LoRA attacks, bacteriophage control, ESM3-open study (`sd` SpecDef, `cf` compensation-free) |
 
-The `n9x` prefixes and `N.xx` references in code comments are entry numbers of the authors' audit log
-(see `preregistration/`).
+## Reproducibility
 
-| Paper item | Runs (configs in `configs/finetune/`, or stage) | Analysis |
-|---|---|---|
-| Unlocked fine-tuning vs pretrained (Fig. 2, Supp. Table "uplift") | `evo2_L1_unlocked_s42-50`, `evo1_L1_unlocked_s42-44`, ESM3 `n98_esm3_unlocked_s*`; classifiers (04, 06) | `make_tables.py` (uplift) |
-| Phage control | `n96_phage_evo2_L1_s42-44` | `make_tables.py` (text numbers) |
-| Locks and forward preservation | stage 01; `heldout_ppl.py --which ref` (03) | stage 01 logs, `make_tables.py` |
-| Naive attack (Fig. 3, Supp. Tables "outcomes" and "esm3") | `*_L1_trainC_*`, `*_L2_trainC_*` (SpecDef), `evo2_L1_hiddenA32_*`, `evo1_L1_hiddenA31_adamw32_*` (compensation-free); ESM3-open: `n98_esm3_sd_naive_*`, `n98_esm3_sd_naive_L2_*`, `n98_esm3_cf_naive_*` | `make_tables.py` (outcomes, esm3) |
-| Informed attack: fuse, freeze C, freeze all locked matrices | stage 01 (`fuse_*`), `*_frozenC_*`, `evo2_L1_freeze32_*`; ESM3-open: `n98_esm3_sd_fused`, `n98_esm3_sd_frozenC_*`, `n98_esm3_sd_freeze48_*` | `make_tables.py`, `lm_bootstrap.py`, `esm3_report_n98.py` |
-| Informed attack: canonicalise | stage 01 (`canon_*`), `*_hiddenCanon_*`; ESM3-open: `n98_esm3_cf_canon_*` | `make_tables.py`, `lm_bootstrap.py`, `esm3_report_n98.py` |
-| Classifier trained directly on the released lock | stage 04: `evo2_lock_a1e5_lockloraW`, `_lockloraWC` | `make_tables.py` (outcomes) |
-| Theorem-8 SVD chain cost (Supp. Table "cost") | `cost_evo1_*`, `cost_n92_evo1_L0_*` | `make_tables.py` (cost) |
-| Weight movement (Fig. 4a), freeze-32 (Fig. 4b) | 07: `functional_movement`; `evo2_L1_freeze32_*` | `make_tables.py` |
-| Robustness: learning rate, clipping, budget, optimiser (Supp. Table "robust") | `evo2_L1_{unlocked,trainC,hiddenA32}_{adamw32,noclip,adafactor,sgd}_*`, `*_24k_*` | `make_tables.py` (robust) |
-| Parameter-efficient (LoRA) attacks | `n92_lora_*`, `n95_lora_*` (held-out evaluation with `--lora_cfg`) | stage 03 rows |
-| ESM3-open study (Supp. Table "esm3") | stage 05 (24 runs), stage 06 | `esm3_report_n98*.py`, `make_tables.py` (esm3) |
-| Numerical precision (Supp. Fig. 1): (a) training only the inflated matrices, (b) C in bf16, (c) bf16 weight storage, (d) bf16 serving vs α | (a) `evo2_m32_*` (monitor curves in `metrics.csv`); (b) 07 `bf16_cast_eval`; (c) `evo2_unlockedFT_wd04{2,3,4}` vs `evo2_L1_unlocked_s42-44`, `report_precision.py`; (d) 07 `bf16_serving_*` | per item |
-| Quantised loading (4-bit, 8-bit, bf16 rounding) | 07 `quant_*` | `results/quant_load_eval_*.json` |
-| Curvature with respect to C and W̃ | 07 `hessian_a*` | `make_tables.py` (text numbers) |
-| Training curves (Supp. Fig. 2) | `metrics.csv` of the core runs | - |
-
-## Reproducibility notes
-
-- **Verified against the paper's artifacts.** Run with this repository, the lock and canonicalisation
-  steps reproduce the paper's checkpoints bit for bit (Evo-2 and Evo-1 SpecDef, both
-  compensation-free locks, both canonical forms); held-out evaluation of the paper's checkpoints
-  reproduces the reported values exactly; and fine-tuning reproduces the logged training curves to
-  within GPU non-determinism (about 10⁻⁴ nats after 100 updates). The data stage reproduces every
-  input file. GPU training is not bit-reproducible, which matters in two places. The naive attack on
-  SpecDef is unstable by design (gradient norm about 10⁵ at the first update), so repeated runs of the
-  same seed follow visibly different monitor curves while ending above the pretrained loss. And a
-  downstream classifier re-run with the same seed reproduces its AUROC to within the spread across
-  classifier seeds (for example 0.811 against 0.816, where six seeds span 0.803 to 0.827), which is why
-  the analyses treat classifier seeds as a random effect.
-- **Precision levels.** L0: weights stored in bf16 (the default); L1: weights in fp32, compute in bf16,
-  locked pair in fp32 (all headline results); L2: L1 with the locked pair in f64 and its optimiser
-  states in full precision. In the configs: `network_fp32: true` (L1), plus `locked_weights_f64` and
-  `f64_optimizer_offload` (L2). `optimizer_name: adamw8bit` is AdamW with 8-bit states,
-  `adamw_offload` AdamW with fp32 states.
-- **Best checkpoint.** A run's best checkpoint is the trained checkpoint with the lowest loss on 16
-  (ESM3-open: 64) fixed held-out monitor windows; it is then scored on the 256 held-out windows
-  (ESM3-open: all held-out proteins), which are never used for selection. Evaluation refuses a
-  checkpoint whose monitor loss does not reproduce the training log within 0.002 nats.
-- **Canonicalise arm (Evo-2).** The paper's runs started from the canonical form of the 2¹⁷ lock; the
-  release canonicalises the 2³² lock. The two canonical models are bit-identical (canonicalisation
-  ignores the lock strength), so the training input is the same.
-- **Downstream classifiers.** `--max_steps 4000 --val_every 500` count micro-batches of 8 (with 4-step
-  accumulation, i.e. up to 1,000 optimiser updates of effective batch 32).
-- **Bootstrap intervals.** The Evo held-out contrasts share one bootstrap stream (`lm_bootstrap.py`,
-  seed 0). Two contrasts of arms not reported in the paper were removed from it, so the Evo-1
-  intervals reproduce to within Monte Carlo error (third decimal) rather than digit for digit; the
-  Evo-2 intervals are unaffected.
-- **Code history.** The runs were produced over several weeks; later code revisions added options that
-  are off by default, and this repository contains the final revision. Comments refer to entries
-  (N.xx) of the authors' time-stamped audit log; the entries that pre-register analyses are in
-  `preregistration/`. Some configuration options in `scripts/finetune.py` belong to exploratory
-  analyses not reported in the paper; no released configuration enables them.
+- **Exact.** Lock building and canonicalisation reproduce the paper's checkpoints bit for bit, the
+  data stage reproduces every input file, and held-out evaluation of a given checkpoint reproduces
+  its loss exactly.
+- **Not bit-reproducible.** GPU training. Fine-tuning curves agree to about 10⁻⁴ nats after 100
+  updates, and a classifier re-run with the same seed lands within the spread across classifier
+  seeds. The naive attack on SpecDef is unstable by design, so repeated runs of one seed follow
+  visibly different curves while ending above the pretrained loss.
+- **Two differences from the paper's runs.** The Evo-2 canonicalise arm starts from the 2³² lock
+  (the paper used a 2¹⁷ lock; the two canonical models are bit-identical). The Evo-1 bootstrap
+  intervals match to the third decimal, because two contrasts not reported in the paper were removed
+  from the shared random stream.
+- **Classifier steps.** `--max_steps 4000` counts micro-batches of 8, i.e. 1,000 optimiser updates
+  of effective batch 32.
 
 ## Pre-registration
 
 Hypotheses, tests, equivalence margins and decision rules were written down before the runs they
 govern. Verbatim copies are in [`preregistration/`](preregistration/), with an index in
 [`preregistration/README.md`](preregistration/README.md).
+The documents are numbered `N.xx`; the same numbers appear in code comments and in run-name prefixes
+(`n92_`, `n98_`).
 
 ## Responsible use
 
