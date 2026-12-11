@@ -1,7 +1,7 @@
 # Pre-registration documents
 
-These files are verbatim copies (one excerpt, marked as such) of time-stamped entries of the authors' audit log (the log itself is not part of this
-repository), each written before the runs it registers; the two amendments written while runs were already in progress,
+These files are the authors' time-stamped pre-registration entries, reproduced verbatim (one excerpt, marked as such),
+each written before the runs it registers; the two amendments written while runs were already in progress,
 N.65 and N.97.2, say so in their headings and record what had been seen. Code comments in the repository refer to the
 same entry numbers (N.xx).
 
