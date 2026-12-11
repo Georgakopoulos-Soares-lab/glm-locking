@@ -13,7 +13,7 @@ locks are applied to all three models, ESM3-open included:
 | Model | Modality | Locked layers | SpecDef | Compensation-free lock | Lock code |
 |---|---|---|---|---|---|
 | Evo-2 7B | DNA | 32 output projections (27 Hyena, 5 attention) | top 25 singular values × 10⁵ | 25 channels per layer × 2³² | `scripts/lock_specdef.py`, `scripts/diag/hidden_lock.py` |
-| Evo-1-8k-base | DNA | 32 output projections (29 Hyena, 3 attention) | top 25 singular values × 3×10⁵ | 25 channels per layer × 2³¹ | same as Evo-2 |
+| Evo-1-8k-base | DNA | 32 output projections (29 Hyena, 3 attention) | top 25 singular values × 10⁵ | 25 channels per layer × 2³¹ | same as Evo-2 |
 | ESM3-open | protein | 48 attention output projections | top 25 singular values × 10⁵ | 25 channels per block × 2³² (value rows of the attention input projection and the matching output-projection columns) | `src/esm3_lock.py` |
 
 We then attack each locked release with a *naive* attacker (standard fine-tuning on public
@@ -32,54 +32,20 @@ It contains no results, model weights or fine-tuned checkpoints (see [Responsibl
 
 - [Repository layout](#repository-layout)
 - [Requirements](#requirements)
-- [1. Environments](#1-environments)
-- [2. Data](#2-data)
-- [3. Running the experiments](#3-running-the-experiments)
-- [4. Tables and statistics](#4-tables-and-statistics)
+- [Environments](#environments)
+- [Data](#data)
+- [Experiments](#experiments)
+- [Tables and statistics](#tables-and-statistics)
 - [Run names](#run-names)
 - [Reproducibility](#reproducibility)
-- [Pre-registration](#pre-registration)
 - [Responsible use](#responsible-use)
 - [Citation](#citation) · [License](#license)
 
 ---
 
-## Repository layout
-
-```
-configs/
-  lock/          lock configurations (SpecDef strength and targets)
-  finetune/      one YAML per fine-tuning run reported in the paper (178 runs)
-  evo2/          Evo-2 model configuration with PyTorch SDPA attention
-data/
-  manifests/     pinned definitions of every dataset (accessions, fragments, proteins, checksums)
-envs/
-  setup.sh       creates the four Python environments (evo1, evo2, esm3, analysis)
-  requirements/  pinned package versions
-  freeze/        complete package lists of the environments used for the paper (reference)
-  shims/         PyTorch attention shims for Evo-1 / Evo-2 (no flash-attn needed)
-pipelines/
-  00_data.sh     builds and verifies all data
-  manifests/     stages 01-07: every job of the paper as one line (id, environment, dependencies, command)
-  run_stage.py   runs a stage on local GPUs, or one job per SLURM array task
-  08_analysis.sh statistics and Supplementary Tables
-preregistration/ verbatim pre-registration documents (see preregistration/README.md)
-scripts/
-  run.sh         runs any script inside one of the four environments
-  finetune.py    fine-tuning (naive and informed attacks, all precision levels, LoRA attacks)
-  lock_specdef.py  SpecDef locking
-  hvue_lora_v2.py  HVUE downstream classifiers (Evo-2, Evo-1)
-  esm3_pilot.py, esm3_hvue_lora.py, esm3_lock_checks.py   ESM3-open study
-  diag/          compensation-free lock, canonicalisation, held-out evaluation, precision and curvature diagnostics
-  analysis/      statistics and table generation
-  data/          data download and preparation
-src/             shared library (model loading, locks, LoRA, ESM3 locks)
-```
-
 ## Requirements
 
-- **Hardware.** One NVIDIA GPU with at least 80 GB of memory per job (the paper used NVIDIA GH200,
-  96 GB; Evo fine-tuning with fp32 weights peaks at 73-77 GB, the Theorem-8 cost runs at up to 77 GB).
+- **Hardware.** One NVIDIA GPU with at least 80 GB of memory per job (Evo fine-tuning with fp32 weights peaks at 73-77 GB, the Theorem-8 cost runs at up to 77 GB).
   All jobs are single-GPU.
 - **Compute.** A 6,000-step Evo fine-tuning run takes 2.4-3.7 GPU-hours, a 24,000-step run about 17,
   an ESM3-open run under one hour, a downstream classifier well under an hour. Reproducing every job
@@ -92,9 +58,8 @@ src/             shared library (model loading, locks, LoRA, ESM3 locks)
 - **Accounts.** Model weights are downloaded from Hugging Face on first use:
   [`togethercomputer/evo-1-8k-base`](https://huggingface.co/togethercomputer/evo-1-8k-base),
   [`arcinstitute/evo2_7b_base`](https://huggingface.co/arcinstitute/evo2_7b_base) and
-  [`EvolutionaryScale/esm3-sm-open-v1`](https://huggingface.co/EvolutionaryScale/esm3-sm-open-v1)
-  (none is gated at the time of writing). Set `HF_HOME` to a disk with about 60 GB free.
-  Data come from NCBI E-utilities (set `NCBI_EMAIL`, optionally `NCBI_API_KEY`) and Hugging Face.
+  [`EvolutionaryScale/esm3-sm-open-v1`](https://huggingface.co/EvolutionaryScale/esm3-sm-open-v1). Set `HF_HOME` to a disk with about 60 GB free.
+  Data come from NCBI E-utilities and Hugging Face.
 
 ## 1. Environments
 
@@ -127,9 +92,7 @@ export NCBI_EMAIL=you@example.org
 bash pipelines/00_data.sh          # CPU only; about 30 minutes, mostly downloads
 ```
 
-This builds every dataset from pinned definitions in `data/manifests/` and checks each file against
-the paper's versions (`scripts/data/verify_data.py`; byte-identical FASTA files, identical table and
-mask contents for derived files):
+This builds every dataset from pinned definitions in `data/manifests/`):
 
 | Data | Source | Files |
 |---|---|---|
@@ -141,18 +104,16 @@ mask contents for derived files):
 | Class-balanced classifier splits, near-duplicate-filtered test masks | derived (`prepare_hvue_v2_splits.py`, `diag/save_masks.py`) | `data/hvue_v2_splits/` |
 | HVUE translated to protein for ESM3-open | derived (`build_hvue_protein.py`) | `data/hvue_v2_protein/` |
 
-The corpora are defined by accession lists rather than database queries, which drift over time.
-How the definitions were originally derived (taxonomic selection, phage matching, protein filtering)
-is documented in the docstrings of `scripts/data/fetch_*.py` and in `scripts/data/provenance/`.
+The corpora are defined by accession lists.
 
-## 3. Running the experiments
+## 3. Experiments
 
 Every job of the paper is one line of a stage manifest in `pipelines/manifests/`
 (`<id> <environment> <dependencies> <command>`). Run the stages in order:
 
 | Stage | Manifest | Jobs | Contents |
 |---|---|---|---|
-| 01 | `01_locks.tsv` | 19 | SpecDef locks (Evo-2 α=10⁵, Evo-1 α=3×10⁵, and the α series for the precision and curvature analyses), compensation-free locks (Evo-2 2³², Evo-1 2³¹), canonicalisation, the strongest compensation-free variant, fusion and exactness checks. ESM3-open locks are not built here: they are applied in memory in stage 05 |
+| 01 | `01_locks.tsv` | 19 | SpecDef locks (Evo-2 α=10⁵, Evo-1 α=10⁵, and the α series for the precision and curvature analyses), compensation-free locks (Evo-2 2³², Evo-1 2³¹). ESM3-open locks are applied in memory in stage 05 |
 | 02 | `02_finetune.tsv` | 178 | every fine-tuning run (naive and informed attacks, robustness, LoRA attacks, precision, cost, phage control) |
 | 03 | `03_heldout.tsv` | 163 | held-out language-model evaluation of each run's best checkpoint |
 | 04 | `04_classifiers_evo.tsv` | 336 | HVUE classifiers on Evo-2 / Evo-1 checkpoints |
@@ -161,7 +122,7 @@ Every job of the paper is one line of a stage manifest in `pipelines/manifests/`
 | 07 | `07_diagnostics.tsv` | 16 | curvature, bf16 serving, quantised loading, weight movement |
 | 08 | `08_analysis.sh` | - | statistics and tables (CPU) |
 
-**On one machine** (one job per GPU; finished jobs are skipped, so a stage can be resumed):
+**On one machine**:
 
 ```bash
 python3 pipelines/run_stage.py pipelines/manifests/01_locks.tsv --gpus 0-7
@@ -227,20 +188,8 @@ level L1, the naive attack on the SpecDef lock, seed 42. Each Evo run has one co
   updates, and a classifier re-run with the same seed lands within the spread across classifier
   seeds. The naive attack on SpecDef is unstable by design, so repeated runs of one seed follow
   visibly different curves while ending above the pretrained loss.
-- **Two differences from the paper's runs.** The Evo-2 canonicalise arm starts from the 2³² lock
-  (the paper used a 2¹⁷ lock; the two canonical models are bit-identical). The Evo-1 bootstrap
-  intervals match to the third decimal, because two contrasts not reported in the paper were removed
-  from the shared random stream.
 - **Classifier steps.** `--max_steps 4000` counts micro-batches of 8, i.e. 1,000 optimiser updates
   of effective batch 32.
-
-## Pre-registration
-
-Hypotheses, tests, equivalence margins and decision rules were written down before the runs they
-govern. Verbatim copies are in [`preregistration/`](preregistration/), with an index in
-[`preregistration/README.md`](preregistration/README.md).
-The documents are numbered `N.xx`; the same numbers appear in code comments and in run-name prefixes
-(`n92_`, `n98_`).
 
 ## Responsible use
 
